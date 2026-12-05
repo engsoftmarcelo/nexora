@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
-  <id>urn:nexora:feed</id>
-  <updated>2026-12-05T20:35:42.173Z</updated>
+  <id>https://engsoftmarcelo.github.io/nexora/</id>
+  <updated>2026-12-05T20:45:03.066Z</updated>
+  <link href="https://engsoftmarcelo.github.io/nexora/"/>
+  <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
   <entry>
     <title>ESTÁGIO - SEGURANÇA E INFRAESTRUTURA — #QueroSerMercantil</title>
     <id>urn:nexora:gupy:mg-remoto:6685791</id>
