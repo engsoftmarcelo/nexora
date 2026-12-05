@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nexora: estágios em tecnologia</title>
+  <id>urn:nexora:feed</id>
+  <updated>2026-12-05T20:35:42.173Z</updated>
+  <entry>
+    <title>ESTÁGIO - SEGURANÇA E INFRAESTRUTURA — #QueroSerMercantil</title>
+    <id>urn:nexora:gupy:mg-remoto:6685791</id>
+    <link href="https://estagiomercantil.gupy.io/job/eyJqb2JJZCI6NjY4NTc5MSwic291cmNlIjoibWNwX2NhbmRpZGF0ZSJ9?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Cloud Computing, Cibersegurança</summary>
+  </entry>
+  <entry>
+    <title>Estagiário de Sistemas — aberttasaúde</title>
+    <id>urn:nexora:gupy:mg-remoto:12991731</id>
+    <link href="https://aberttasaude.gupy.io/job/eyJqb2JJZCI6MTI5OTE3MzEsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Análise de Sistemas e Requisitos, Desenvolvimento de Software e Web · Python, Java, JavaScript, C#, SQL, Azure</summary>
+  </entry>
+  <entry>
+    <title>Estagiário em QA (Quality Assurance) — ANA LEITE CONSULTORIA E GESTAO LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:782994</id>
+    <link href="https://leadd.vagas.solides.com.br/vaga/782994?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Qualidade e Testes</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Firmware — ANA LEITE CONSULTORIA E GESTAO LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:649088</id>
+    <link href="https://leadd.vagas.solides.com.br/vaga/649088?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Sistemas Embarcados e IoT · C++</summary>
+  </entry>
+  <entry>
+    <title>Desenvolvedor(a) de Hardware - Segmento Energia Solar — ANA LEITE CONSULTORIA E GESTAO LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:641915</id>
+    <link href="https://leadd.vagas.solides.com.br/vaga/641915?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web</summary>
+  </entry>
+  <entry>
+    <title>Estagiário(a) de Automação Industrial — APTA SISTEMAS DE AUTOMACAO LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:952876</id>
+    <link href="https://aptasistemas.vagas.solides.com.br/vaga/952876?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Sistemas Embarcados e IoT</summary>
+  </entry>
+  <entry>
+    <title>Estágio de Automação Industrial — APTA SISTEMAS DE AUTOMACAO LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:857567</id>
+    <link href="https://aptasistemas.vagas.solides.com.br/vaga/857567?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Sistemas Embarcados e IoT</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Atendimento ao Cliente | Service Desk — AZAP SISTEMAS PARA LOGISTICA LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:943017</id>
+    <link href="https://recrutamentoazapfy.vagas.solides.com.br/vaga/943017?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Sustentação e Integrações</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Desenvolvimento de Software - IA e Automação — BEUMER LATINOAMERICANA EQUIPAMENTOS LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:906761</id>
+    <link href="https://beumergroup.vagas.solides.com.br/vaga/906761?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web, Inteligência Artificial</summary>
+  </entry>
+  <entry>
+    <title>Estagiário (a) de TI — BIOMM S.A.</title>
+    <id>urn:nexora:solides:bh-remoto:940091</id>
+    <link href="https://biomm.vagas.solides.com.br/vaga/940091?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Nova Lima, MG</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Tecnologia da Informação — BL FIBRA</title>
+    <id>urn:nexora:solides:bh-remoto:948107</id>
+    <link href="https://blfibra.vagas.solides.com.br/vaga/948107?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Desenvolvimento – Hub Geointeligência — BRANDT MEIO AMBIENTE LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:953020</id>
+    <link href="https://brandt.vagas.solides.com.br/vaga/953020?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Nova Lima, MG · Desenvolvimento de Software e Web</summary>
+  </entry>
+  <entry>
+    <title>Estágio PHP — BySat</title>
+    <id>urn:nexora:solides:bh-remoto:110305</id>
+    <link href="https://vagastibysat.vagas.solides.com.br/vaga/110305?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web · PHP, SQL</summary>
+  </entry>
+  <entry>
+    <title>Estagiário(a) - Privacidade de Dados — CIEE - Centro de Integração Empresa-Escola</title>
+    <id>urn:nexora:gupy:mg-remoto:12919585</id>
+    <link href="https://ciee.gupy.io/job/eyJqb2JJZCI6MTI5MTk1ODUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Brasil · Governança e Economia de TI</summary>
+  </entry>
+  <entry>
+    <title>Estagiário — CiX | Citizen Experience</title>
+    <id>urn:nexora:gupy:mg-remoto:12662405</id>
+    <link href="https://cixcitizenexperience.gupy.io/job/eyJqb2JJZCI6MTI2NjI0MDUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Ciência de Dados e Analytics · Power BI, Excel</summary>
+  </entry>
+  <entry>
+    <title>025/2026 (LAB)- Estágio — Inteligência Artificial e Desenvolvimento Full Stack — CONCERT TECHNOLOGIES S.A.</title>
+    <id>urn:nexora:solides:bh-remoto:939337</id>
+    <link href="https://concert.vagas.solides.com.br/vaga/939337?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web, Inteligência Artificial · Angular, .NET, Git</summary>
+  </entry>
+  <entry>
+    <title>Banco de Talentos — CONFIA TECNOLOGIA DA INFORMACAO S.A.</title>
+    <id>urn:nexora:solides:bh-remoto:754418</id>
+    <link href="https://confia.vagas.solides.com.br/vaga/754418?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Brasília, DF</summary>
+  </entry>
+  <entry>
+    <title>Estagiário TI - Desenvolvimento — Empresa confidencial</title>
+    <id>urn:nexora:solides:bh-remoto:694227</id>
+    <link href="https://solides.jobs/vacancies/694227?origem=portal"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Betim, MG · Desenvolvimento de Software e Web</summary>
+  </entry>
+  <entry>
+    <title>Estagiário de dados — Empresa confidencial</title>
+    <id>urn:nexora:solides:bh-remoto:350935</id>
+    <link href="https://solides.jobs/vacancies/350935?origem=portal"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Ciência de Dados e Analytics · SQL</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Tecnologia, Automação e IA — Faça parte do nosso time</title>
+    <id>urn:nexora:gupy:mg-remoto:12938763</id>
+    <link href="https://limalobatocolen.gupy.io/job/eyJqb2JJZCI6MTI5Mzg3NjMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Inteligência Artificial, Desenvolvimento de Software e Web · Python, JavaScript, HTML/CSS, C#, PHP, SQL</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Infraestrutura — Grupo Consciência</title>
+    <id>urn:nexora:solides:bh-remoto:961795</id>
+    <link href="https://grupoconsciencia.vagas.solides.com.br/vaga/961795?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Botucatu, SP · Cloud Computing</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Suporte TI — Grupo Fácil</title>
+    <id>urn:nexora:solides:bh-remoto:960159</id>
+    <link href="https://grupofacil.vagas.solides.com.br/vaga/960159?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>ESTAGIARIO - CENTRO DE SUSTENTACAO E SUPORTE TECNICO DE SISTEMAS — Grupo Orizonti</title>
+    <id>urn:nexora:gupy:mg-remoto:12943829</id>
+    <link href="https://grupoorizonti.gupy.io/job/eyJqb2JJZCI6MTI5NDM4MjksInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Sustentação e Integrações, Análise de Sistemas e Requisitos · SQL</summary>
+  </entry>
+  <entry>
+    <title>Estagiário de TI - Suporte — Head5 Engenharia Ltda</title>
+    <id>urn:nexora:solides:bh-remoto:956792</id>
+    <link href="https://head5.vagas.solides.com.br/vaga/956792?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Linux</summary>
+  </entry>
+  <entry>
+    <title>ESTAGIARIO NIVEL TECNICO - INFRAESTRUTURA E SEGURANÇA DA INFORMAÇÃO — Hospital Mater Dei S/a</title>
+    <id>urn:nexora:gupy:mg-remoto:12944394</id>
+    <link href="https://materdei.gupy.io/job/eyJqb2JJZCI6MTI5NDQzOTQsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Cibersegurança, Cloud Computing</summary>
+  </entry>
+  <entry>
+    <title>Estágio TI (Instrutor de Treinamento) — IACO SOLUCOES EM EDUCACAO &amp; TECNOLOGIA LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:900002</id>
+    <link href="https://grupoiaco.vagas.solides.com.br/vaga/900002?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>MIDC - Estágio em Redes Móveis (Não remunerado) — Inatel</title>
+    <id>urn:nexora:gupy:mg-remoto:12840357</id>
+    <link href="https://inatel.gupy.io/job/eyJqb2JJZCI6MTI4NDAzNTcsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Santa Rita do Sapucaí, MG · Cloud Computing</summary>
+  </entry>
+  <entry>
+    <title>CIDC - Estágio em Desenvolvimento de Software — Inatel</title>
+    <id>urn:nexora:gupy:mg-remoto:12881617</id>
+    <link href="https://inatel.gupy.io/job/eyJqb2JJZCI6MTI4ODE2MTcsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Santa Rita do Sapucaí, MG · Desenvolvimento de Software e Web · Python, Java, HTML/CSS, PHP</summary>
+  </entry>
+  <entry>
+    <title>CIDC - Estágio em Redes Móveis — Inatel</title>
+    <id>urn:nexora:gupy:mg-remoto:12598007</id>
+    <link href="https://inatel.gupy.io/job/eyJqb2JJZCI6MTI1OTgwMDcsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Santa Rita do Sapucaí, MG · Cloud Computing</summary>
+  </entry>
+  <entry>
+    <title>PDI HW/FW - Estágio em Desenvolvimento de Hardware/Software Embarcado — Inatel</title>
+    <id>urn:nexora:gupy:mg-remoto:12230685</id>
+    <link href="https://inatel.gupy.io/job/eyJqb2JJZCI6MTIyMzA2ODUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Santa Rita do Sapucaí, MG · Sistemas Embarcados e IoT, Desenvolvimento de Software e Web · C++, Excel</summary>
+  </entry>
+  <entry>
+    <title>Estagiário de Dados - Belo Horizonte/MG — INSTITUTO AQUILA DE GESTAO</title>
+    <id>urn:nexora:solides:bh-remoto:944622</id>
+    <link href="https://aquilaconsultoriaemgestao.vagas.solides.com.br/vaga/944622?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Ciência de Dados e Analytics · Excel</summary>
+  </entry>
+  <entry>
+    <title>Banco de Talentos - Estágio em Engenharia de Dados — INSTITUTO CORDIAL DE DESENVOLVIMENTO SOCIAL LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:829631</id>
+    <link href="https://institutocordial.vagas.solides.com.br/vaga/829631?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>São Paulo, SP · Engenharia de Dados</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Contabilidade: Dados e Inteligência Artificial — Instituto Infnet - Venha ser estagiário ou trainee!</title>
+    <id>urn:nexora:gupy:mg-remoto:12540405</id>
+    <link href="https://estagio-e-trainee-infnet.gupy.io/job/eyJqb2JJZCI6MTI1NDA0MDUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Brasil · Inteligência Artificial, Ciência de Dados e Analytics · Python, Excel</summary>
+  </entry>
+  <entry>
+    <title>Estágio TI — LeadeRH</title>
+    <id>urn:nexora:solides:bh-remoto:207651</id>
+    <link href="https://.solides.jobs/vacancies/207651?origem=portal"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>Estagiário de T.I — Meet Tecnologia</title>
+    <id>urn:nexora:solides:bh-remoto:893826</id>
+    <link href="https://meettecnologia.vagas.solides.com.br/vaga/893826?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>Banco de Talentos — Meet Tecnologia</title>
+    <id>urn:nexora:solides:bh-remoto:603048</id>
+    <link href="https://meettecnologia.vagas.solides.com.br/vaga/603048?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>Estagiário Engenharia de Automação — MPA AUTOMACAO E INTEGRACAO LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:962524</id>
+    <link href="https://mpaautomacao.vagas.solides.com.br/vaga/962524?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web</summary>
+  </entry>
+  <entry>
+    <title>Estagiário de Suporte em TI - Funcionários/Belo Horizonte — NC EMPREENDIMENTOS PARTICIPACOES S/A</title>
+    <id>urn:nexora:solides:bh-remoto:950161</id>
+    <link href="https://nefrotalents.vagas.solides.com.br/vaga/950161?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>121619 ESTAGIÁRIO (ENGENHARIAS, ANÁLISE DA DADOS, DESENVOLVIMENTO DE SISTEMAS) — Opus Construtech</title>
+    <id>urn:nexora:gupy:mg-remoto:12991601</id>
+    <link href="https://opusconstrutech.gupy.io/job/eyJqb2JJZCI6MTI5OTE2MDEsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Betim, MG · Desenvolvimento de Software e Web, Ciência de Dados e Analytics · Power BI, Excel</summary>
+  </entry>
+  <entry>
+    <title>Estágio Nível Médio - Infraestrutura de TI — Programa de Estágio Santa Casa BH</title>
+    <id>urn:nexora:gupy:mg-remoto:12808323</id>
+    <link href="https://programadeestagiosantacasabh.gupy.io/job/eyJqb2JJZCI6MTI4MDgzMjMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Cloud Computing</summary>
+  </entry>
+  <entry>
+    <title>Programa de Estágio Superior | Ipatinga/MG 1.2027 — Programas de Entrada Usiminas</title>
+    <id>urn:nexora:gupy:mg-remoto:12952380</id>
+    <link href="https://programasdeentradausiminas.gupy.io/job/eyJqb2JJZCI6MTI5NTIzODAsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Ipatinga, MG</summary>
+  </entry>
+  <entry>
+    <title>ESTAGIÁRIO DE TECNOLOGIA DA INFORMAÇÃO — Prumo Engenharia</title>
+    <id>urn:nexora:gupy:mg-remoto:12851706</id>
+    <link href="https://prumoengenharia.gupy.io/job/eyJqb2JJZCI6MTI4NTE3MDYsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Formiga, MG · Desenvolvimento de Software e Web · Excel</summary>
+  </entry>
+  <entry>
+    <title>Estagiário Google Cloud e Workspace (EXCLUSIVO PROGRAMA JOB FAIR) — Qi Network Soluções Tecnologicas Ltda</title>
+    <id>urn:nexora:solides:bh-remoto:953586</id>
+    <link href="https://qinetwork.vagas.solides.com.br/vaga/953586?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Florianópolis, SC · Cloud Computing · GCP</summary>
+  </entry>
+  <entry>
+    <title>ESTAGIARIO EM DESENVOLVIMENTO - BELO HORIZONTE — QUALITY COACH QUALIDADE E GESTAO LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:955156</id>
+    <link href="https://vgx.vagas.solides.com.br/vaga/955156?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Web Designer — RHBH GESTAO DE PESSOAS LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:895912</id>
+    <link href="https://rhbh.vagas.solides.com.br/vaga/895912?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web · Figma</summary>
+  </entry>
+  <entry>
+    <title>Estagiário(a) Engenharia Automação - Rock Processing — Sandvik Mining and Rock Technology</title>
+    <id>urn:nexora:gupy:mg-remoto:12937026</id>
+    <link href="https://sandvik.gupy.io/job/eyJqb2JJZCI6MTI5MzcwMjYsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web · Power BI</summary>
+  </entry>
+  <entry>
+    <title>Estágio Processos Administrativos (Tecnologia da Informação) — Santa Casa BH</title>
+    <id>urn:nexora:gupy:mg-remoto:12840155</id>
+    <link href="https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI4NDAxNTUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>Programa de Estágio Samarco — SELPE GENTE &amp; GESTÃO</title>
+    <id>urn:nexora:gupy:mg-remoto:12725953</id>
+    <link href="https://selpe.gupy.io/job/eyJqb2JJZCI6MTI3MjU5NTMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>Estágio TI — SEMEAR TECH</title>
+    <id>urn:nexora:solides:bh-remoto:725758</id>
+    <link href="https://.solides.jobs/vacancies/725758?origem=portal"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>Banco de Talentos - CRM [Remoto] — SHAKERS CONSULTORIA E-COMMERCE E MIDIA DIGITAL LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:387784</id>
+    <link href="https://shakersagencia.vagas.solides.com.br/vaga/387784?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>São Paulo, SP · Sustentação e Integrações</summary>
+  </entry>
+</feed>

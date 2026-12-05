@@ -1,0 +1,12 @@
+usuarios,item,BRL_mes,documentos_IA,emails,mensagens_whatsapp
+11,Infraestrutura e coleta (GitHub Actions em repositório público),0.00,200,0,330
+11,Banco e autenticação (não há: JSON versionado no repositório e sem login),0.00,200,0,330
+11,Armazenamento e backup (o próprio histórico do git),0.00,200,0,330
+11,Observabilidade (logs do Actions e página Fontes),0.00,200,0,330
+11,Hospedagem do site (GitHub Pages),0.00,200,0,330
+11,Classificação por regras (sem IA),0.00,200,0,330
+11,IA para casos ambíguos (opcional e desligada; 200 documentos a R$ 0.0022),0.44,200,0,330
+11,Alertas no Telegram (Bot API gratuita),0.00,200,0,330
+11,Email (não usado; substituído pelo Telegram),0.00,200,0,330
+11,Domínio .com.br (opcional; R$ 40 por ano),3.33,200,0,330
+11,WhatsApp oficial sensibilidade não cotação (330 mensagens a R$ 0.40; não recomendado),132.00,200,0,330

@@ -1,0 +1,16 @@
+{
+  "name": "nexora",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agregador pessoal de vagas de estágio em tecnologia (uso: eu + até 10 amigos).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "coletar": "node collector/run.ts",
+    "dev": "node scripts/serve.ts",
+    "test": "node --test",
+    "fonte": "node scripts/check-source.ts"
+  }
+}

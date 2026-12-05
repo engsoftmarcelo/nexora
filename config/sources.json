@@ -1,0 +1,70 @@
+{
+  "settings": {
+    "includeAbroad": false,
+    "closeAfterMisses": 3,
+    "keepClosedDays": 30,
+    "newDays": 7,
+    "manualDefaultDays": 45
+  },
+  "sources": [
+    { "provider": "greenhouse", "token": "btgpactual", "company": "BTG Pactual", "status": "active" },
+    { "provider": "greenhouse", "token": "inter", "company": "Inter", "status": "active" },
+    { "provider": "greenhouse", "token": "c6bank", "company": "C6 Bank", "status": "active" },
+    { "provider": "greenhouse", "token": "stone", "company": "Stone", "status": "active" },
+    { "provider": "greenhouse", "token": "xpinc", "company": "XP Inc.", "status": "active" },
+    { "provider": "greenhouse", "token": "agibank", "company": "Agibank", "status": "active" },
+    { "provider": "greenhouse", "token": "quintoandar", "company": "QuintoAndar", "status": "active" },
+    { "provider": "greenhouse", "token": "clara", "company": "Clara", "status": "active" },
+    { "provider": "greenhouse", "token": "gympass", "company": "Wellhub", "status": "active" },
+    { "provider": "greenhouse", "token": "ebanx", "company": "EBANX", "status": "active" },
+    { "provider": "greenhouse", "token": "vtex", "company": "VTEX", "status": "active" },
+    { "provider": "greenhouse", "token": "wildlifestudios", "company": "Wildlife Studios", "status": "active" },
+    { "provider": "greenhouse", "token": "jusbrasil", "company": "Jusbrasil", "status": "active" },
+    { "provider": "greenhouse", "token": "bees", "company": "BEES", "status": "active" },
+    { "provider": "greenhouse", "token": "abinbev", "company": "AB InBev", "status": "active" },
+    { "provider": "greenhouse", "token": "sumup", "company": "SumUp", "status": "active" },
+    { "provider": "greenhouse", "token": "getnet", "company": "Getnet", "status": "active" },
+    { "provider": "greenhouse", "token": "bancopan", "company": "Banco PAN", "status": "active" },
+    { "provider": "greenhouse", "token": "rdstation", "company": "RD Station", "status": "active" },
+    { "provider": "greenhouse", "token": "brex", "company": "Brex", "status": "active" },
+    { "provider": "greenhouse", "token": "datadog", "company": "Datadog", "status": "active" },
+    { "provider": "greenhouse", "token": "airbnb", "company": "Airbnb", "status": "active" },
+    { "provider": "greenhouse", "token": "databricks", "company": "Databricks", "status": "active" },
+    { "provider": "greenhouse", "token": "mongodb", "company": "MongoDB", "status": "active" },
+    { "provider": "greenhouse", "token": "stripe", "company": "Stripe", "status": "active" },
+    { "provider": "greenhouse", "token": "gitlab", "company": "GitLab", "status": "active" },
+    { "provider": "greenhouse", "token": "cloudflare", "company": "Cloudflare", "status": "active" },
+    { "provider": "greenhouse", "token": "elastic", "company": "Elastic", "status": "active" },
+    { "provider": "greenhouse", "token": "twilio", "company": "Twilio", "status": "active" },
+    { "provider": "greenhouse", "token": "canonical", "company": "Canonical", "status": "active" },
+    { "provider": "lever", "token": "ciandt", "company": "CI&T", "status": "active" },
+    { "provider": "lever", "token": "starkbank", "company": "Stark Bank", "status": "active" },
+    { "provider": "lever", "token": "swile", "company": "Swile", "status": "active" },
+    { "provider": "lever", "token": "loadsmart", "company": "Loadsmart", "status": "active" },
+    { "provider": "lever", "token": "neon", "company": "Neon", "status": "active" },
+    { "provider": "lever", "token": "spotify", "company": "Spotify", "status": "active" },
+    { "provider": "ashby", "token": "nubank", "company": "Nubank", "status": "active" },
+    { "provider": "ashby", "token": "tako", "company": "Tako", "status": "active" },
+    { "provider": "ashby", "token": "addi", "company": "Addi", "status": "active" },
+    { "provider": "smartrecruiters", "token": "BoschGroup", "company": "Bosch", "status": "active" },
+    { "provider": "smartrecruiters", "token": "Continental", "company": "Continental", "status": "active" },
+    { "provider": "smartrecruiters", "token": "Experian", "company": "Serasa Experian", "status": "active" },
+    { "provider": "workable", "token": "bask-health-1", "company": "Bask Health", "status": "active", "notes": "Estágios remotos de engenharia abertos ao Brasil, entre outros países." },
+    {
+      "provider": "gupy", "token": "mg-remoto", "company": "Busca: estágios em MG e remotos", "status": "active",
+      "notes": "MCP oficial de candidatos da Gupy. Ligado pelo dono em 05/12/2026; o pedido de autorização está em docs/pedidos-de-autorizacao.md.",
+      "searches": [
+        { "jobTypes": "vacancy_type_internship", "state": "Minas Gerais" },
+        { "jobTypes": "vacancy_type_internship", "workplaceTypes": "remote" }
+      ]
+    },
+    {
+      "provider": "solides", "token": "bh-remoto", "company": "Busca: estágios em BH, região e remotos", "status": "active",
+      "notes": "MCP Sólides Vagas, oficial e sem cadastro.",
+      "searches": [
+        { "contractsType": ["estagio"], "locations": ["Belo Horizonte - MG", "Contagem - MG", "Betim - MG", "Nova Lima - MG", "Lagoa Santa - MG", "Santa Luzia - MG", "Sabará - MG", "Vespasiano - MG", "Ibirité - MG", "Ribeirão das Neves - MG", "Pedro Leopoldo - MG"] },
+        { "contractsType": ["estagio"], "jobsType": ["remoto"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,628 @@
+{
+ "version": "1.0",
+ "swebokVersion": "SWEBOK V4.0a (IEEE Computer Society, 2025)",
+ "swebok": [
+  {
+   "n": 1,
+   "en": "Software Requirements",
+   "pt": "Requisitos de Software"
+  },
+  {
+   "n": 2,
+   "en": "Software Architecture",
+   "pt": "Arquitetura de Software"
+  },
+  {
+   "n": 3,
+   "en": "Software Design",
+   "pt": "Projeto de Software"
+  },
+  {
+   "n": 4,
+   "en": "Software Construction",
+   "pt": "Construção de Software"
+  },
+  {
+   "n": 5,
+   "en": "Software Testing",
+   "pt": "Testes de Software"
+  },
+  {
+   "n": 6,
+   "en": "Software Engineering Operations",
+   "pt": "Operações de Engenharia de Software"
+  },
+  {
+   "n": 7,
+   "en": "Software Maintenance",
+   "pt": "Manutenção de Software"
+  },
+  {
+   "n": 8,
+   "en": "Software Configuration Management",
+   "pt": "Gerência de Configuração de Software"
+  },
+  {
+   "n": 9,
+   "en": "Software Engineering Management",
+   "pt": "Gerência de Engenharia de Software"
+  },
+  {
+   "n": 10,
+   "en": "Software Engineering Process",
+   "pt": "Processo de Engenharia de Software"
+  },
+  {
+   "n": 11,
+   "en": "Software Engineering Models and Methods",
+   "pt": "Modelos e Métodos de Engenharia de Software"
+  },
+  {
+   "n": 12,
+   "en": "Software Quality",
+   "pt": "Qualidade de Software"
+  },
+  {
+   "n": 13,
+   "en": "Software Security",
+   "pt": "Segurança de Software"
+  },
+  {
+   "n": 14,
+   "en": "Software Engineering Professional Practice",
+   "pt": "Prática Profissional de Engenharia de Software"
+  },
+  {
+   "n": 15,
+   "en": "Software Engineering Economics",
+   "pt": "Economia de Engenharia de Software"
+  },
+  {
+   "n": 16,
+   "en": "Computing Foundations",
+   "pt": "Fundamentos de Computação"
+  },
+  {
+   "n": 17,
+   "en": "Mathematical Foundations",
+   "pt": "Fundamentos Matemáticos"
+  },
+  {
+   "n": 18,
+   "en": "Engineering Foundations",
+   "pt": "Fundamentos de Engenharia"
+  }
+ ],
+ "categories": [
+  {
+   "id": "software",
+   "name": "Desenvolvimento de Software e Web",
+   "description": "Back-end, front-end e full stack: construir, integrar e manter aplicações.",
+   "activities": "Implementar funcionalidades, corrigir bugs, escrever testes, revisar pull requests.",
+   "swebok": [
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "specializations": [
+    {
+     "id": "frontend",
+     "name": "Front-end"
+    },
+    {
+     "id": "backend",
+     "name": "Back-end"
+    },
+    {
+     "id": "fullstack",
+     "name": "Full stack"
+    }
+   ]
+  },
+  {
+   "id": "mobile",
+   "name": "Desenvolvimento Mobile",
+   "description": "Aplicativos Android, iOS e multiplataforma.",
+   "activities": "Construir telas, integrar APIs, publicar versões nas lojas.",
+   "swebok": [
+    3,
+    4,
+    5
+   ],
+   "specializations": [
+    {
+     "id": "android",
+     "name": "Android"
+    },
+    {
+     "id": "ios",
+     "name": "iOS"
+    },
+    {
+     "id": "multiplataforma",
+     "name": "Multiplataforma"
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "Inteligência Artificial",
+   "description": "Machine learning, IA generativa, NLP, visão computacional e engenharia de IA.",
+   "activities": "Treinar e avaliar modelos, integrar LLMs, montar pipelines de inferência.",
+   "swebok": [
+    16,
+    17,
+    4,
+    6
+   ],
+   "specializations": [
+    {
+     "id": "ml",
+     "name": "Machine Learning"
+    },
+    {
+     "id": "deep-learning",
+     "name": "Deep Learning"
+    },
+    {
+     "id": "ia-generativa",
+     "name": "IA Generativa"
+    },
+    {
+     "id": "nlp",
+     "name": "NLP"
+    },
+    {
+     "id": "visao-computacional",
+     "name": "Visão Computacional"
+    },
+    {
+     "id": "mlops",
+     "name": "MLOps"
+    }
+   ]
+  },
+  {
+   "id": "eng-dados",
+   "name": "Engenharia de Dados",
+   "description": "Pipelines, ETL/ELT, plataformas de dados, bancos e streaming.",
+   "activities": "Construir pipelines, modelar tabelas, garantir qualidade e disponibilidade dos dados.",
+   "swebok": [
+    16,
+    4,
+    6
+   ],
+   "specializations": [
+    {
+     "id": "etl",
+     "name": "ETL/ELT"
+    },
+    {
+     "id": "pipelines",
+     "name": "Pipelines"
+    },
+    {
+     "id": "plataforma-dados",
+     "name": "Plataformas de dados"
+    },
+    {
+     "id": "streaming",
+     "name": "Streaming"
+    },
+    {
+     "id": "qualidade-dados",
+     "name": "Data quality"
+    }
+   ]
+  },
+  {
+   "id": "ciencia-dados",
+   "name": "Ciência de Dados e Analytics",
+   "description": "Análise de dados, estatística, experimentação e BI técnico.",
+   "activities": "Escrever consultas, montar dashboards, analisar experimentos.",
+   "swebok": [
+    17,
+    16
+   ],
+   "specializations": [
+    {
+     "id": "analise-dados",
+     "name": "Análise de dados"
+    },
+    {
+     "id": "bi",
+     "name": "BI técnico"
+    },
+    {
+     "id": "estatistica",
+     "name": "Estatística"
+    },
+    {
+     "id": "experimentacao",
+     "name": "Experimentação"
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "name": "Cloud Computing",
+   "description": "Infraestrutura em nuvem, arquitetura de soluções, migração e serviços gerenciados.",
+   "activities": "Provisionar recursos, documentar arquiteturas, apoiar migrações.",
+   "swebok": [
+    6,
+    2
+   ],
+   "specializations": [
+    {
+     "id": "infra-cloud",
+     "name": "Infraestrutura cloud"
+    },
+    {
+     "id": "arquitetura",
+     "name": "Arquitetura de soluções"
+    },
+    {
+     "id": "serverless",
+     "name": "Serverless"
+    },
+    {
+     "id": "migracao",
+     "name": "Migração"
+    }
+   ]
+  },
+  {
+   "id": "devops",
+   "name": "DevOps e Confiabilidade",
+   "description": "CI/CD, SRE, engenharia de plataforma e observabilidade.",
+   "activities": "Manter pipelines de deploy, monitorar serviços, automatizar infraestrutura, analisar incidentes.",
+   "swebok": [
+    6,
+    8,
+    7
+   ],
+   "specializations": [
+    {
+     "id": "cicd",
+     "name": "CI/CD"
+    },
+    {
+     "id": "sre",
+     "name": "SRE"
+    },
+    {
+     "id": "plataforma",
+     "name": "Plataforma"
+    },
+    {
+     "id": "observabilidade",
+     "name": "Observabilidade"
+    },
+    {
+     "id": "iac",
+     "name": "Infraestrutura como código"
+    }
+   ]
+  },
+  {
+   "id": "seguranca",
+   "name": "Cibersegurança",
+   "description": "AppSec, DevSecOps, SOC, IAM, segurança em nuvem e testes de segurança.",
+   "activities": "Triar alertas, revisar vulnerabilidades, apoiar hardening e testes.",
+   "swebok": [
+    13,
+    6
+   ],
+   "specializations": [
+    {
+     "id": "appsec",
+     "name": "AppSec"
+    },
+    {
+     "id": "devsecops",
+     "name": "DevSecOps"
+    },
+    {
+     "id": "soc",
+     "name": "SOC"
+    },
+    {
+     "id": "iam",
+     "name": "IAM"
+    },
+    {
+     "id": "cloud-sec",
+     "name": "Segurança cloud"
+    },
+    {
+     "id": "pentest",
+     "name": "Testes de segurança"
+    }
+   ]
+  },
+  {
+   "id": "qa",
+   "name": "Qualidade e Testes",
+   "description": "QA manual, automação, testes de API, desempenho e acessibilidade.",
+   "activities": "Escrever casos de teste, automatizar cenários, reportar defeitos.",
+   "swebok": [
+    5,
+    12
+   ],
+   "specializations": [
+    {
+     "id": "automacao-testes",
+     "name": "Automação de testes"
+    },
+    {
+     "id": "qa-manual",
+     "name": "QA manual"
+    },
+    {
+     "id": "testes-api",
+     "name": "Testes de API"
+    },
+    {
+     "id": "desempenho",
+     "name": "Desempenho"
+    }
+   ]
+  },
+  {
+   "id": "embarcados",
+   "name": "Sistemas Embarcados e IoT",
+   "description": "Firmware, IoT, robótica e software industrial.",
+   "activities": "Programar dispositivos, analisar telemetria, validar protótipos.",
+   "swebok": [
+    18,
+    4,
+    16
+   ],
+   "specializations": [
+    {
+     "id": "firmware",
+     "name": "Firmware"
+    },
+    {
+     "id": "iot",
+     "name": "IoT"
+    },
+    {
+     "id": "robotica",
+     "name": "Robótica"
+    },
+    {
+     "id": "automotivo",
+     "name": "Automotivo"
+    },
+    {
+     "id": "industrial",
+     "name": "Software industrial"
+    }
+   ]
+  },
+  {
+   "id": "jogos",
+   "name": "Jogos e Computação Gráfica",
+   "description": "Gameplay, engines, gráficos e ferramentas.",
+   "activities": "Programar mecânicas, otimizar renderização, criar ferramentas para artistas.",
+   "swebok": [
+    4,
+    3,
+    16
+   ],
+   "specializations": [
+    {
+     "id": "gameplay",
+     "name": "Gameplay"
+    },
+    {
+     "id": "engines",
+     "name": "Engines"
+    },
+    {
+     "id": "graficos",
+     "name": "Gráficos"
+    },
+    {
+     "id": "tech-art",
+     "name": "Tech art"
+    }
+   ]
+  },
+  {
+   "id": "sistemas",
+   "name": "Análise de Sistemas e Requisitos",
+   "description": "Requisitos, análise de negócios de TI e integração funcional.",
+   "activities": "Escrever histórias de usuário e critérios de aceitação, mapear fluxos, apoiar entrevistas.",
+   "swebok": [
+    1,
+    3,
+    9
+   ],
+   "specializations": [
+    {
+     "id": "requisitos",
+     "name": "Requisitos"
+    },
+    {
+     "id": "negocios-ti",
+     "name": "Negócios de TI"
+    },
+    {
+     "id": "integracao-funcional",
+     "name": "Integração funcional"
+    }
+   ]
+  },
+  {
+   "id": "produto",
+   "name": "Produto e Experiência Técnica",
+   "description": "Produto digital, UX engineering e prototipagem técnica.",
+   "activities": "Apoiar discovery, priorizar backlog, prototipar e acompanhar métricas de produto.",
+   "swebok": [
+    1,
+    3
+   ],
+   "specializations": [
+    {
+     "id": "produto-digital",
+     "name": "Produto digital"
+    },
+    {
+     "id": "ux",
+     "name": "UX"
+    },
+    {
+     "id": "prototipagem",
+     "name": "Prototipagem"
+    }
+   ]
+  },
+  {
+   "id": "sustentacao",
+   "name": "Sustentação e Integrações",
+   "description": "Suporte a aplicações, manutenção, APIs e ERP/CRM técnico.",
+   "activities": "Investigar bugs em produção, consultar logs, manter integrações e documentar soluções.",
+   "swebok": [
+    7,
+    6,
+    4
+   ],
+   "specializations": [
+    {
+     "id": "suporte-aplicacoes",
+     "name": "Suporte a aplicações"
+    },
+    {
+     "id": "integracoes",
+     "name": "Integrações"
+    },
+    {
+     "id": "erp-crm",
+     "name": "ERP/CRM técnico"
+    },
+    {
+     "id": "service-desk",
+     "name": "Service desk"
+    }
+   ]
+  },
+  {
+   "id": "projetos",
+   "name": "Projetos e Processos de Tecnologia",
+   "description": "PMO de TI, delivery, agilidade e melhoria de processos.",
+   "activities": "Atualizar indicadores, riscos e cronogramas; apoiar cerimônias ágeis.",
+   "swebok": [
+    9,
+    10
+   ],
+   "specializations": [
+    {
+     "id": "pmo-ti",
+     "name": "PMO de TI"
+    },
+    {
+     "id": "agilidade",
+     "name": "Agilidade"
+    },
+    {
+     "id": "processos",
+     "name": "Processos"
+    }
+   ]
+  },
+  {
+   "id": "pesquisa",
+   "name": "Pesquisa, Algoritmos e Otimização",
+   "description": "P&D, otimização, pesquisa operacional, simulação e métodos formais.",
+   "activities": "Modelar problemas, implementar algoritmos, rodar experimentos.",
+   "swebok": [
+    11,
+    17,
+    16
+   ],
+   "specializations": [
+    {
+     "id": "otimizacao",
+     "name": "Otimização"
+    },
+    {
+     "id": "pd",
+     "name": "P&D"
+    },
+    {
+     "id": "simulacao",
+     "name": "Simulação"
+    },
+    {
+     "id": "quant",
+     "name": "Quant"
+    },
+    {
+     "id": "metodos-formais",
+     "name": "Métodos formais"
+    }
+   ]
+  },
+  {
+   "id": "governanca",
+   "name": "Governança e Economia de TI",
+   "description": "FinOps, governança de TI e de dados, privacidade e riscos de tecnologia.",
+   "activities": "Analisar consumo de nuvem, mapear controles, apoiar processos de privacidade.",
+   "swebok": [
+    15,
+    9,
+    14,
+    13
+   ],
+   "specializations": [
+    {
+     "id": "finops",
+     "name": "FinOps"
+    },
+    {
+     "id": "governanca-ti",
+     "name": "Governança de TI"
+    },
+    {
+     "id": "privacidade",
+     "name": "Privacidade"
+    },
+    {
+     "id": "governanca-dados",
+     "name": "Governança de dados"
+    },
+    {
+     "id": "riscos-ti",
+     "name": "Riscos de TI"
+    }
+   ]
+  },
+  {
+   "id": "documentacao",
+   "name": "Documentação e Comunidades Técnicas",
+   "description": "Technical writing, documentação de APIs e DevRel.",
+   "activities": "Documentar APIs, escrever tutoriais, apoiar a comunidade de desenvolvedores.",
+   "swebok": [
+    14
+   ],
+   "specializations": [
+    {
+     "id": "technical-writing",
+     "name": "Technical writing"
+    },
+    {
+     "id": "docs-api",
+     "name": "Documentação de APIs"
+    },
+    {
+     "id": "devrel",
+     "name": "DevRel"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexora · estágios de tecnologia</title>
+  <meta name="description" content="Estágios de tecnologia no Brasil, coletados de quadros de vagas públicos e atualizados quatro vezes por dia.">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F5F3EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" title="Nexora: estágios novos" href="data/feed.xml">
+  <link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/martian-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <div class="brand">
+        <a class="wordmark" href="#/vagas"><span class="wordmark-gutter" aria-hidden="true">+</span>nexora</a>
+        <p class="tagline">estágios de tecnologia, direto das fontes</p>
+      </div>
+      <nav class="tabs" aria-label="Seções">
+        <a href="#/vagas" data-route="vagas">Vagas</a>
+        <a href="#/areas" data-route="areas">Áreas</a>
+        <a href="#/salvas" data-route="salvas">Salvas<span class="tab-count" data-saved-count hidden></span></a>
+        <a href="#/fontes" data-route="fontes">Fontes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="wrap" tabindex="-1">
+    <div id="view" aria-busy="true">
+      <p class="loading">Carregando vagas…</p>
+    </div>
+    <noscript>
+      <p class="note">O Nexora usa JavaScript para listar e filtrar as vagas. Os dados brutos estão em <a href="data/jobs.json">data/jobs.json</a>.</p>
+    </noscript>
+  </main>
+
+  <footer class="wrap colophon">
+    <p>O Nexora é um projeto pessoal, sem fins comerciais. As vagas vêm das APIs públicas de Greenhouse, Lever, Ashby, SmartRecruiters e Workable e da busca oficial para candidatos da Gupy e da Sólides. O texto completo fica na página original de cada vaga. A classificação é automática e pode errar: confira sempre a vaga original.</p>
+    <p class="colophon-data" data-colophon></p>
+  </footer>
+</body>
+</html>

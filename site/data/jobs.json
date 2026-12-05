@@ -1,0 +1,4629 @@
+{
+ "generatedAt": "2026-12-05T20:35:42.173Z",
+ "rulesVersion": "2026-12-05.2",
+ "taxonomyVersion": "1.0",
+ "postings": [
+  {
+   "id": "gupy:mg-remoto:6685791",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "#QueroSerMercantil",
+   "title": "ESTÁGIO - SEGURANÇA E INFRAESTRUTURA",
+   "url": "https://estagiomercantil.gupy.io/job/eyJqb2JJZCI6NjY4NTc5MSwic291cmNlIjoibWNwX2NhbmRpZGF0ZSJ9?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "cloud",
+    "seguranca"
+   ],
+   "specializations": [],
+   "evidence": {
+    "cloud": [
+     "infraestrutura"
+    ],
+    "seguranca": [
+     "segurança"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1944,
+    "text": "Bolsa de R$1.944,56"
+   },
+   "formacao": null,
+   "cursos": [
+    "Engenharia Elétrica",
+    "Matemática",
+    "Engenharia de Produção"
+   ],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2024-01-29T20:02:14.370Z",
+   "confidence": "media",
+   "review": [
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12991731",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "aberttasaúde",
+   "title": "Estagiário de Sistemas",
+   "url": "https://aberttasaude.gupy.io/job/eyJqb2JJZCI6MTI5OTE3MzEsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [
+    "sistemas",
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "sistemas": [
+     "sistemas"
+    ],
+    "software": [
+     "desenvolvimento de software",
+     "programação",
+     "apis",
+     "javascript",
+     "java",
+     "c#"
+    ]
+   },
+   "techs": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "C#",
+    "SQL",
+    "Azure",
+    "Git"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação",
+    "Sistemas de Informação",
+    "Análise e Desenv. de Sistemas"
+   ],
+   "correlatos": true,
+   "deadline": "2027-01-09T02:59:00.000Z",
+   "postedAt": "2026-12-04T21:22:54.046Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:782994",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "ANA LEITE CONSULTORIA E GESTAO LTDA",
+   "title": "Estagiário em QA (Quality Assurance)",
+   "url": "https://leadd.vagas.solides.com.br/vaga/782994?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [
+    "qa"
+   ],
+   "specializations": [],
+   "evidence": {
+    "qa": [
+     "qa",
+     "quality assurance"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-01-30T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:649088",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "ANA LEITE CONSULTORIA E GESTAO LTDA",
+   "title": "Estágio em Firmware",
+   "url": "https://leadd.vagas.solides.com.br/vaga/649088?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "embarcados"
+   ],
+   "specializations": [
+    "firmware"
+   ],
+   "evidence": {
+    "embarcados": [
+     "firmware",
+     "sistemas embarcados",
+     "microcontroladores",
+     "stm32",
+     "c/c++",
+     "c++"
+    ]
+   },
+   "techs": [
+    "C++"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Ciência da Computação"
+   ],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2025-06-30T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:641915",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "ANA LEITE CONSULTORIA E GESTAO LTDA",
+   "title": "Desenvolvedor(a) de Hardware - Segmento Energia Solar",
+   "url": "https://leadd.vagas.solides.com.br/vaga/641915?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "desenvolvedor"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2025-06-17T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "título sem \"estágio\"; tipo de contratação da fonte indica estágio",
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:952876",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "APTA SISTEMAS DE AUTOMACAO LTDA",
+   "title": "Estagiário(a) de Automação Industrial",
+   "url": "https://aptasistemas.vagas.solides.com.br/vaga/952876?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "embarcados"
+   ],
+   "specializations": [
+    "industrial"
+   ],
+   "evidence": {
+    "embarcados": [
+     "automação industrial"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1621,
+    "text": "Até R$ 1621"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-13T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:857567",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "APTA SISTEMAS DE AUTOMACAO LTDA",
+   "title": "Estágio de Automação Industrial",
+   "url": "https://aptasistemas.vagas.solides.com.br/vaga/857567?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "embarcados"
+   ],
+   "specializations": [
+    "industrial"
+   ],
+   "evidence": {
+    "embarcados": [
+     "automação industrial"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1621,
+    "text": "Até R$ 1621"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-05-29T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:943017",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "AZAP SISTEMAS PARA LOGISTICA LTDA",
+   "title": "Estágio em Atendimento ao Cliente | Service Desk",
+   "url": "https://recrutamentoazapfy.vagas.solides.com.br/vaga/943017?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "sustentacao"
+   ],
+   "specializations": [
+    "service-desk"
+   ],
+   "evidence": {
+    "sustentacao": [
+     "service desk"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1100,
+    "text": "Até R$ 1100"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-10-22T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:906761",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "BEUMER LATINOAMERICANA EQUIPAMENTOS LTDA",
+   "title": "Estágio em Desenvolvimento de Software - IA e Automação",
+   "url": "https://beumergroup.vagas.solides.com.br/vaga/906761?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [
+    "software",
+    "ia"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "desenvolvimento de software",
+     "automação"
+    ],
+    "ia": [
+     "AI/IA",
+     "inteligência artificial"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-08-18T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:940091",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "BIOMM S.A.",
+   "title": "Estagiário (a) de TI",
+   "url": "https://biomm.vagas.solides.com.br/vaga/940091?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Nova Lima, MG",
+     "city": "Nova Lima",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Nova Lima, MG",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-10-19T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:948107",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "BL FIBRA",
+   "title": "Estágio em Tecnologia da Informação",
+   "url": "https://blfibra.vagas.solides.com.br/vaga/948107?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-03T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:953020",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "BRANDT MEIO AMBIENTE LTDA",
+   "title": "Estágio em Desenvolvimento – Hub Geointeligência",
+   "url": "https://brandt.vagas.solides.com.br/vaga/953020?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Nova Lima, MG",
+     "city": "Nova Lima",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Nova Lima, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "desenvolvimento",
+     "programação"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1297,
+    "text": "Até R$ 1297"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-13T12:00:00.000Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:110305",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "BySat",
+   "title": "Estágio PHP",
+   "url": "https://vagastibysat.vagas.solides.com.br/vaga/110305?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "php",
+     "back-end",
+     "banco de dados",
+     "sql"
+    ]
+   },
+   "techs": [
+    "PHP",
+    "SQL"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2021-12-06T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12919585",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "CIEE - Centro de Integração Empresa-Escola",
+   "title": "Estagiário(a) - Privacidade de Dados",
+   "url": "https://ciee.gupy.io/job/eyJqb2JJZCI6MTI5MTk1ODUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Brasil",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Brasil",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "governanca"
+   ],
+   "specializations": [
+    "privacidade"
+   ],
+   "evidence": {
+    "governanca": [
+     "privacidade de dados",
+     "lgpd",
+     "privacidade",
+     "proteção de dados"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": "2027-02-02T02:59:00.000Z",
+   "postedAt": "2026-11-27T18:39:24.293Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12662405",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "CiX | Citizen Experience",
+   "title": "Estagiário",
+   "url": "https://cixcitizenexperience.gupy.io/job/eyJqb2JJZCI6MTI2NjI0MDUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "ciencia-dados"
+   ],
+   "specializations": [
+    "analise-dados"
+   ],
+   "evidence": {
+    "ciencia-dados": [
+     "ciência de dados",
+     "análise de dados",
+     "estatística",
+     "power bi",
+     "dashboards"
+    ]
+   },
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Requisitos e qualificaçõesRequisitos: • Cursando a partir do 3º período de Administração, Engenharia de Produção, Processos Gerenciais, Sistemas de Informação, Ciência de Dados,…",
+   "cursos": [
+    "Sistemas de Informação",
+    "Estatística",
+    "Ciência de Dados",
+    "Engenharia de Produção"
+   ],
+   "correlatos": true,
+   "deadline": "2026-12-11T02:59:00.000Z",
+   "postedAt": "2026-10-01T18:29:17.411Z",
+   "confidence": "media",
+   "review": [
+    "área inferida só pela descrição"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:939337",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "CONCERT TECHNOLOGIES S.A.",
+   "title": "025/2026 (LAB)- Estágio — Inteligência Artificial e Desenvolvimento Full Stack",
+   "url": "https://concert.vagas.solides.com.br/vaga/939337?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "software",
+    "ia"
+   ],
+   "specializations": [
+    "fullstack"
+   ],
+   "evidence": {
+    "software": [
+     "desenvolvimento full stack",
+     "programação",
+     "full stack",
+     "angular",
+     ".net",
+     "git"
+    ],
+    "ia": [
+     "inteligência artificial"
+    ]
+   },
+   "techs": [
+    "Angular",
+    ".NET",
+    "Git"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Ter pelo menos 1 ano de curso restante até a formatura.",
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-10-15T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:754418",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "CONFIA TECNOLOGIA DA INFORMACAO S.A.",
+   "title": "Banco de Talentos",
+   "url": "https://confia.vagas.solides.com.br/vaga/754418?applicationSource=solides-mcp",
+   "kind": "banco_talentos",
+   "places": [
+    {
+     "label": "Brasília, DF",
+     "city": "Brasília",
+     "uf": "DF",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Brasília, DF",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2025-12-10T12:00:00.000Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida",
+    "título sem \"estágio\"; tipo de contratação da fonte indica estágio"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:694227",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "Empresa confidencial",
+   "title": "Estagiário TI - Desenvolvimento",
+   "url": "https://solides.jobs/vacancies/694227?origem=portal",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Betim, MG",
+     "city": "Betim",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Betim, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "desenvolvimento",
+     "programação",
+     "banco de dados"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2025-09-06T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:350935",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "Empresa confidencial",
+   "title": "Estagiário de dados",
+   "url": "https://solides.jobs/vacancies/350935?origem=portal",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "ciencia-dados"
+   ],
+   "specializations": [],
+   "evidence": {
+    "ciencia-dados": [
+     "dados",
+     "sql"
+    ]
+   },
+   "techs": [
+    "SQL"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1100,
+    "text": "Até R$ 1100"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2024-01-29T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12938763",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Faça parte do nosso time",
+   "title": "Estágio em Tecnologia, Automação e IA",
+   "url": "https://limalobatocolen.gupy.io/job/eyJqb2JJZCI6MTI5Mzg3NjMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [
+    "ia",
+    "software"
+   ],
+   "specializations": [
+    "frontend"
+   ],
+   "evidence": {
+    "ia": [
+     "AI/IA",
+     "ia generativa"
+    ],
+    "software": [
+     "automação",
+     "programação",
+     "código",
+     "apis",
+     "javascript",
+     "c#"
+    ]
+   },
+   "techs": [
+    "Python",
+    "JavaScript",
+    "HTML/CSS",
+    "C#",
+    "PHP",
+    "SQL",
+    "Git",
+    "Power BI",
+    "Excel"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Ciência da Computação",
+    "Sistemas de Informação",
+    "Análise e Desenv. de Sistemas"
+   ],
+   "correlatos": true,
+   "deadline": "2027-01-24T02:59:00.000Z",
+   "postedAt": "2026-11-24T19:03:11.708Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:961795",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "Grupo Consciência",
+   "title": "Estágio em Infraestrutura",
+   "url": "https://grupoconsciencia.vagas.solides.com.br/vaga/961795?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Botucatu, SP",
+     "city": "Botucatu",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Botucatu, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "cloud"
+   ],
+   "specializations": [],
+   "evidence": {
+    "cloud": [
+     "infraestrutura",
+     "redes"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1000,
+    "text": "Até R$ 1000"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-12-02T12:00:00.000Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:960159",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "Grupo Fácil",
+   "title": "Estágio em Suporte TI",
+   "url": "https://grupofacil.vagas.solides.com.br/vaga/960159?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-29T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12943829",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Grupo Orizonti",
+   "title": "ESTAGIARIO - CENTRO DE SUSTENTACAO E SUPORTE TECNICO DE SISTEMAS",
+   "url": "https://grupoorizonti.gupy.io/job/eyJqb2JJZCI6MTI5NDM4MjksInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "sustentacao",
+    "sistemas"
+   ],
+   "specializations": [
+    "suporte-aplicacoes"
+   ],
+   "evidence": {
+    "sustentacao": [
+     "sustentação",
+     "suporte técnico",
+     "chamados"
+    ],
+    "sistemas": [
+     "sistemas",
+     "levantamento de requisitos"
+    ]
+   },
+   "techs": [
+    "SQL"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Ciência da Computação",
+    "Sistemas de Informação",
+    "Tecnologia da Informação"
+   ],
+   "correlatos": true,
+   "deadline": "2027-01-25T02:59:00.000Z",
+   "postedAt": "2026-11-26T19:47:58.444Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:956792",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "Head5 Engenharia Ltda",
+   "title": "Estagiário de TI - Suporte",
+   "url": "https://head5.vagas.solides.com.br/vaga/956792?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [
+    "Linux"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-23T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12944394",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Hospital Mater Dei S/a",
+   "title": "ESTAGIARIO NIVEL TECNICO - INFRAESTRUTURA E SEGURANÇA DA INFORMAÇÃO",
+   "url": "https://materdei.gupy.io/job/eyJqb2JJZCI6MTI5NDQzOTQsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "seguranca",
+    "cloud"
+   ],
+   "specializations": [],
+   "evidence": {
+    "seguranca": [
+     "segurança da informação"
+    ],
+    "cloud": [
+     "infraestrutura"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 851,
+    "text": "Bolsa: R$ 851,04"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": true,
+   "deadline": "2027-01-25T02:59:00.000Z",
+   "postedAt": "2026-11-25T18:11:54.566Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:900002",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "IACO SOLUCOES EM EDUCACAO & TECNOLOGIA LTDA",
+   "title": "Estágio TI (Instrutor de Treinamento)",
+   "url": "https://grupoiaco.vagas.solides.com.br/vaga/900002?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-08-09T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12840357",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Inatel",
+   "title": "MIDC - Estágio em Redes Móveis (Não remunerado)",
+   "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI4NDAzNTcsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Santa Rita do Sapucaí, MG",
+     "city": "Santa Rita do Sapucaí",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Santa Rita do Sapucaí, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "cloud"
+   ],
+   "specializations": [],
+   "evidence": {
+    "cloud": [
+     "redes"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": true,
+   "deadline": "2027-01-05T02:59:00.000Z",
+   "postedAt": "2026-11-17T14:42:28.790Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12881617",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Inatel",
+   "title": "CIDC - Estágio em Desenvolvimento de Software",
+   "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI4ODE2MTcsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Santa Rita do Sapucaí, MG",
+     "city": "Santa Rita do Sapucaí",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Santa Rita do Sapucaí, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [
+    "frontend"
+   ],
+   "evidence": {
+    "software": [
+     "desenvolvimento de software",
+     "java",
+     "php",
+     "html",
+     "css"
+    ]
+   },
+   "techs": [
+    "Python",
+    "Java",
+    "HTML/CSS",
+    "PHP"
+   ],
+   "english": {
+    "need": "requisito",
+    "level": "avançado"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": "2027-02-12T02:59:00.000Z",
+   "postedAt": "2026-11-16T19:23:34.950Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12598007",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Inatel",
+   "title": "CIDC - Estágio em Redes Móveis",
+   "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI1OTgwMDcsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Santa Rita do Sapucaí, MG",
+     "city": "Santa Rita do Sapucaí",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Santa Rita do Sapucaí, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "cloud"
+   ],
+   "specializations": [],
+   "evidence": {
+    "cloud": [
+     "redes"
+    ]
+   },
+   "techs": [],
+   "english": {
+    "need": "requisito",
+    "level": "intermediário"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": true,
+   "deadline": "2026-12-31T02:59:00.000Z",
+   "postedAt": "2026-10-01T14:49:16.083Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12230685",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Inatel",
+   "title": "PDI HW/FW - Estágio em Desenvolvimento de Hardware/Software Embarcado",
+   "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTIyMzA2ODUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Santa Rita do Sapucaí, MG",
+     "city": "Santa Rita do Sapucaí",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Santa Rita do Sapucaí, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "embarcados",
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "embarcados": [
+     "software embarcado",
+     "microcontroladores",
+     "c/c++",
+     "c++"
+    ],
+    "software": [
+     "desenvolvimento",
+     "desenvolvimento de software",
+     "programação"
+    ]
+   },
+   "techs": [
+    "C++",
+    "Excel"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Ciência da Computação",
+    "Engenharia da Computação",
+    "Sistemas de Informação",
+    "Engenharia Elétrica"
+   ],
+   "correlatos": true,
+   "deadline": "2027-01-01T02:59:00.000Z",
+   "postedAt": "2026-08-26T14:42:56.575Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:944622",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "INSTITUTO AQUILA DE GESTAO",
+   "title": "Estagiário de Dados - Belo Horizonte/MG",
+   "url": "https://aquilaconsultoriaemgestao.vagas.solides.com.br/vaga/944622?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [
+    "ciencia-dados"
+   ],
+   "specializations": [],
+   "evidence": {
+    "ciencia-dados": [
+     "dados",
+     "análise de dados"
+    ]
+   },
+   "techs": [
+    "Excel"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1500,
+    "text": "Até R$ 1500"
+   },
+   "formacao": "É necessário estar cursando Ciência da Computação, Engenharias, Administração ou áreas correlatas, com previsão de formatura entre 12/2027...",
+   "cursos": [
+    "Ciência da Computação"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-10-26T12:00:00.000Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:829631",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "INSTITUTO CORDIAL DE DESENVOLVIMENTO SOCIAL LTDA",
+   "title": "Banco de Talentos - Estágio em Engenharia de Dados",
+   "url": "https://institutocordial.vagas.solides.com.br/vaga/829631?applicationSource=solides-mcp",
+   "kind": "banco_talentos",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "eng-dados"
+   ],
+   "specializations": [],
+   "evidence": {
+    "eng-dados": [
+     "engenharia de dados"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-04-14T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12540405",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Instituto Infnet - Venha ser estagiário ou trainee!",
+   "title": "Estágio em Contabilidade: Dados e Inteligência Artificial",
+   "url": "https://estagio-e-trainee-infnet.gupy.io/job/eyJqb2JJZCI6MTI1NDA0MDUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Brasil",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Brasil",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "ia",
+    "ciencia-dados"
+   ],
+   "specializations": [],
+   "evidence": {
+    "ia": [
+     "inteligência artificial"
+    ],
+    "ciencia-dados": [
+     "dados",
+     "ciência de dados",
+     "python",
+     "looker",
+     "dashboards"
+    ]
+   },
+   "techs": [
+    "Python",
+    "Excel"
+   ],
+   "english": {
+    "need": "desejavel",
+    "level": "avançado"
+   },
+   "lang": "pt",
+   "stipend": {
+    "min": 1900,
+    "text": "Bolsa auxílio de R$1.900,00"
+   },
+   "formacao": null,
+   "cursos": [
+    "Ciência de Dados"
+   ],
+   "correlatos": false,
+   "deadline": "2026-12-22T02:59:00.000Z",
+   "postedAt": "2026-09-21T12:08:13.756Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:207651",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "LeadeRH",
+   "title": "Estágio TI",
+   "url": "https://.solides.jobs/vacancies/207651?origem=portal",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2023-01-03T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada",
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:893826",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "Meet Tecnologia",
+   "title": "Estagiário de T.I",
+   "url": "https://meettecnologia.vagas.solides.com.br/vaga/893826?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1200,
+    "text": "Até R$ 1200"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-07-28T12:00:00.000Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:603048",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "Meet Tecnologia",
+   "title": "Banco de Talentos",
+   "url": "https://meettecnologia.vagas.solides.com.br/vaga/603048?applicationSource=solides-mcp",
+   "kind": "banco_talentos",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2025-04-15T12:00:00.000Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida",
+    "título sem \"estágio\"; tipo de contratação da fonte indica estágio",
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:962524",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "MPA AUTOMACAO E INTEGRACAO LTDA",
+   "title": "Estagiário Engenharia de Automação",
+   "url": "https://mpaautomacao.vagas.solides.com.br/vaga/962524?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "automação"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-12-03T12:00:00.000Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:950161",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "NC EMPREENDIMENTOS PARTICIPACOES S/A",
+   "title": "Estagiário de Suporte em TI - Funcionários/Belo Horizonte",
+   "url": "https://nefrotalents.vagas.solides.com.br/vaga/950161?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-08T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12991601",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Opus Construtech",
+   "title": "121619 ESTAGIÁRIO (ENGENHARIAS, ANÁLISE DA DADOS, DESENVOLVIMENTO DE SISTEMAS)",
+   "url": "https://opusconstrutech.gupy.io/job/eyJqb2JJZCI6MTI5OTE2MDEsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Betim, MG",
+     "city": "Betim",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Betim, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software",
+    "ciencia-dados"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "desenvolvimento de sistemas"
+    ],
+    "ciencia-dados": [
+     "dados",
+     "ciência de dados",
+     "análise de dados",
+     "power bi",
+     "visualização de dados"
+    ]
+   },
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Engenharia de Controle e Automação",
+    "Ciência de Dados",
+    "Engenharia de Produção"
+   ],
+   "correlatos": true,
+   "deadline": "2026-12-22T02:59:00.000Z",
+   "postedAt": "2026-12-04T21:08:47.396Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12808323",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Programa de Estágio Santa Casa BH",
+   "title": "Estágio Nível Médio - Infraestrutura de TI",
+   "url": "https://programadeestagiosantacasabh.gupy.io/job/eyJqb2JJZCI6MTI4MDgzMjMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "cloud"
+   ],
+   "specializations": [],
+   "evidence": {
+    "cloud": [
+     "infraestrutura de ti"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 800,
+    "text": "Bolsa: R$800,00"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": "2026-12-19T02:59:00.000Z",
+   "postedAt": "2026-11-03T13:43:14.870Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12952380",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Programas de Entrada Usiminas",
+   "title": "Programa de Estágio Superior | Ipatinga/MG 1.2027",
+   "url": "https://programasdeentradausiminas.gupy.io/job/eyJqb2JJZCI6MTI5NTIzODAsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "programa",
+   "places": [
+    {
+     "label": "Ipatinga, MG",
+     "city": "Ipatinga",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Ipatinga, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Ciência da Computação"
+   ],
+   "correlatos": false,
+   "deadline": "2026-12-24T02:59:00.000Z",
+   "postedAt": "2026-11-26T22:09:21.291Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12851706",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Prumo Engenharia",
+   "title": "ESTAGIÁRIO DE TECNOLOGIA DA INFORMAÇÃO",
+   "url": "https://prumoengenharia.gupy.io/job/eyJqb2JJZCI6MTI4NTE3MDYsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Formiga, MG",
+     "city": "Formiga",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Formiga, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "programação",
+     "engenharia de software",
+     "banco de dados"
+    ]
+   },
+   "techs": [
+    "Excel"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Requisitos e qualificações Estar regularmente matriculado a partir do 2º semestre em curso superior de Tecnologia da Informação ou áreas correlatas, como Ciência da Computação,…",
+   "cursos": [],
+   "correlatos": false,
+   "deadline": "2027-01-06T02:59:00.000Z",
+   "postedAt": "2026-11-10T17:16:09.432Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:953586",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "Qi Network Soluções Tecnologicas Ltda",
+   "title": "Estagiário Google Cloud e Workspace (EXCLUSIVO PROGRAMA JOB FAIR)",
+   "url": "https://qinetwork.vagas.solides.com.br/vaga/953586?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Florianópolis, SC",
+     "city": "Florianópolis",
+     "uf": "SC",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Florianópolis, SC",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "cloud"
+   ],
+   "specializations": [
+    "infra-cloud"
+   ],
+   "evidence": {
+    "cloud": [
+     "cloud",
+     "google cloud"
+    ]
+   },
+   "techs": [
+    "GCP"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 2000,
+    "text": "Até R$ 2000"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-16T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:955156",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "QUALITY COACH QUALIDADE E GESTAO LTDA",
+   "title": "ESTAGIARIO EM DESENVOLVIMENTO - BELO HORIZONTE",
+   "url": "https://vgx.vagas.solides.com.br/vaga/955156?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "desenvolvimento"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-18T12:00:00.000Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:895912",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "RHBH GESTAO DE PESSOAS LTDA",
+   "title": "Estágio em Web Designer",
+   "url": "https://rhbh.vagas.solides.com.br/vaga/895912?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "web"
+    ]
+   },
+   "techs": [
+    "Figma"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1800,
+    "text": "Até R$ 1800"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-08-03T12:00:00.000Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12937026",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Sandvik Mining and Rock Technology",
+   "title": "Estagiário(a) Engenharia Automação - Rock Processing",
+   "url": "https://sandvik.gupy.io/job/eyJqb2JJZCI6MTI5MzcwMjYsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "automação"
+    ]
+   },
+   "techs": [
+    "Power BI"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Engenharia Elétrica",
+    "Engenharia de Controle e Automação"
+   ],
+   "correlatos": false,
+   "deadline": "2026-12-09T02:59:00.000Z",
+   "postedAt": "2026-11-24T16:08:31.693Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12840155",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Santa Casa BH",
+   "title": "Estágio Processos Administrativos (Tecnologia da Informação)",
+   "url": "https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI4NDAxNTUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1000,
+    "text": "Bolsa: R$1.000,00"
+   },
+   "formacao": "Ministrar treinamentos Internos relacionados aos processos de qualidade;- Acompanhamento e monitoramento dos retornos quanto a auditorias internas e externas;- Revisão,…",
+   "cursos": [],
+   "correlatos": false,
+   "deadline": "2027-01-05T02:59:00.000Z",
+   "postedAt": "2026-11-05T13:10:52.725Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12725953",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "SELPE GENTE & GESTÃO",
+   "title": "Programa de Estágio Samarco",
+   "url": "https://selpe.gupy.io/job/eyJqb2JJZCI6MTI3MjU5NTMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "programa",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Ciência da Computação",
+    "Sistemas de Informação",
+    "Ciência de Dados",
+    "Engenharia de Produção"
+   ],
+   "correlatos": false,
+   "deadline": "2026-12-14T02:59:00.000Z",
+   "postedAt": "2026-10-14T19:48:20.784Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:725758",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "SEMEAR TECH",
+   "title": "Estágio TI",
+   "url": "https://.solides.jobs/vacancies/725758?origem=portal",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Para que você possa participar da seleção é preciso: Estar cursando superior em áreas de Tecnologia da informação, à partir do 2º período.",
+   "cursos": [
+    "Tecnologia da Informação"
+   ],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2025-10-23T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada",
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:387784",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "SHAKERS CONSULTORIA E-COMMERCE E MIDIA DIGITAL LTDA",
+   "title": "Banco de Talentos - CRM [Remoto]",
+   "url": "https://shakersagencia.vagas.solides.com.br/vaga/387784?applicationSource=solides-mcp",
+   "kind": "banco_talentos",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "sustentacao"
+   ],
+   "specializations": [
+    "erp-crm"
+   ],
+   "evidence": {
+    "sustentacao": [
+     "crm"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2024-04-11T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "título sem \"estágio\"; tipo de contratação da fonte indica estágio",
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:387861",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "SHAKERS CONSULTORIA E-COMMERCE E MIDIA DIGITAL LTDA",
+   "title": "Banco de Talentos - Front End [Remoto]",
+   "url": "https://shakersagencia.vagas.solides.com.br/vaga/387861?applicationSource=solides-mcp",
+   "kind": "banco_talentos",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "software"
+   ],
+   "specializations": [
+    "frontend"
+   ],
+   "evidence": {
+    "software": [
+     "front-end"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2024-04-11T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "título sem \"estágio\"; tipo de contratação da fonte indica estágio",
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:751903",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "SL91 SALVADOR PARALELA - CONCEITO EM VENDAS LTDA",
+   "title": "ESTÁGIO EM DESENVOLVIMENTO - NODES.JS",
+   "url": "https://sl91.vagas.solides.com.br/vaga/751903?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Salvador, BA",
+     "city": "Salvador",
+     "uf": "BA",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Salvador, BA",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "desenvolvimento",
+     "node.js"
+    ]
+   },
+   "techs": [
+    "JavaScript",
+    "Node.js"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 800,
+    "text": "Até R$ 800"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2025-12-05T12:00:00.000Z",
+   "confidence": "media",
+   "review": [
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:624644",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "SL91 SALVADOR PARALELA - CONCEITO EM VENDAS LTDA",
+   "title": "ESTÁGIO DESENVOLVIMENTO ÊNFASE EM AGENTES DE IA E AUTOMAÇÃO",
+   "url": "https://sl91.vagas.solides.com.br/vaga/624644?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Salvador, BA",
+     "city": "Salvador",
+     "uf": "BA",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Salvador, BA",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "software",
+    "ia"
+   ],
+   "specializations": [
+    "ia-generativa"
+   ],
+   "evidence": {
+    "software": [
+     "desenvolvimento",
+     "automação",
+     "programação",
+     "apis",
+     "javascript",
+     "bancos de dados"
+    ],
+    "ia": [
+     "AI/IA",
+     "ia generativa",
+     "agentes de ia"
+    ]
+   },
+   "techs": [
+    "Python",
+    "JavaScript"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 800,
+    "text": "Até R$ 800"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2025-05-21T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:622312",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "SL91 SALVADOR PARALELA - CONCEITO EM VENDAS LTDA",
+   "title": "ESTÁGIO DESENVOLVIMENTO FRONT-END",
+   "url": "https://sl91.vagas.solides.com.br/vaga/622312?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Salvador, BA",
+     "city": "Salvador",
+     "uf": "BA",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Salvador, BA",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "software"
+   ],
+   "specializations": [
+    "frontend"
+   ],
+   "evidence": {
+    "software": [
+     "desenvolvimento front-end",
+     "apis",
+     "front-end"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 800,
+    "text": "Até R$ 800"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2025-05-19T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:614463",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "SL91 SALVADOR PARALELA - CONCEITO EM VENDAS LTDA",
+   "title": "ESTÁGIO DESENVOLVIMENTO MOBILE ANDROID",
+   "url": "https://sl91.vagas.solides.com.br/vaga/614463?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Salvador, BA",
+     "city": "Salvador",
+     "uf": "BA",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Salvador, BA",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "mobile"
+   ],
+   "specializations": [
+    "android"
+   ],
+   "evidence": {
+    "mobile": [
+     "android",
+     "desenvolvimento mobile",
+     "kotlin",
+     "android studio"
+    ]
+   },
+   "techs": [
+    "Java",
+    "Kotlin",
+    "Git"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 800,
+    "text": "Até R$ 800"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2025-05-06T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [
+    "anúncio publicado há mais de um ano"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:864860",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "STRINGHINI VAREJO INTELIGENTE",
+   "title": "ESTAGIARIO DE ANOTAÇÃO DE DADOS - HOME OFFICE",
+   "url": "https://stringhini.vagas.solides.com.br/vaga/864860?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Porto Alegre, RS",
+     "city": "Porto Alegre",
+     "uf": "RS",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Porto Alegre, RS",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "ciencia-dados"
+   ],
+   "specializations": [],
+   "evidence": {
+    "ciencia-dados": [
+     "dados"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1000,
+    "text": "Até R$ 1000"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-06-11T12:00:00.000Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:958430",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "TECNOL SISTEMAS DE AUTOMACAO S/A",
+   "title": "Estágio em Desenvolvimento de Software",
+   "url": "https://sistemastecnol.vagas.solides.com.br/vaga/958430?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Nova Lima, MG",
+     "city": "Nova Lima",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Nova Lima, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "desenvolvimento de software",
+     "programação",
+     ".net",
+     "php"
+    ]
+   },
+   "techs": [
+    ".NET",
+    "PHP"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1500,
+    "text": "Até R$ 1500"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-25T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12771214",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Valenet Carreiras",
+   "title": "[Tecnologia] Estagiário de DevOps",
+   "url": "https://valenetcarreiras.gupy.io/job/eyJqb2JJZCI6MTI3NzEyMTQsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Itabira, MG",
+     "city": "Itabira",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Itabira, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "devops"
+   ],
+   "specializations": [
+    "cicd"
+   ],
+   "evidence": {
+    "devops": [
+     "devops",
+     "ci/cd",
+     "entrega contínua",
+     "docker",
+     "containers",
+     "monitoramento"
+    ]
+   },
+   "techs": [
+    "Python",
+    "Docker",
+    "Linux",
+    "Git",
+    "CI/CD"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Ciência da Computação",
+    "Engenharia da Computação",
+    "Sistemas de Informação",
+    "Tecnologia da Informação",
+    "Redes de Computadores"
+   ],
+   "correlatos": true,
+   "deadline": "2026-12-22T02:59:00.000Z",
+   "postedAt": "2026-11-06T20:22:22.628Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12751168",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "VEM SER #GENTEALGAR",
+   "title": "Estagiário(a) de Inteligência de Negócios / Business Intelligence / Analytics / IA - Marketing",
+   "url": "https://algar.gupy.io/job/eyJqb2JJZCI6MTI3NTExNjgsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Uberlândia, MG",
+     "city": "Uberlândia",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Uberlândia, MG",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [
+    "ciencia-dados",
+    "ia"
+   ],
+   "specializations": [
+    "analise-dados",
+    "bi"
+   ],
+   "evidence": {
+    "ciencia-dados": [
+     "business intelligence",
+     "analytics",
+     "ciência de dados",
+     "estatística",
+     "dashboards"
+    ],
+    "ia": [
+     "AI/IA"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Requisitos e qualificaçõesEnsino superior em andamento, preferencialmente até o 4º período, em cursos como:Administração;Economia;Estatística;Ciência de Dados;Sistemas de…",
+   "cursos": [
+    "Ciência da Computação",
+    "Engenharia da Computação",
+    "Sistemas de Informação",
+    "Estatística",
+    "Ciência de Dados"
+   ],
+   "correlatos": true,
+   "deadline": "2026-12-20T02:59:00.000Z",
+   "postedAt": "2026-10-20T12:01:55.592Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:938595",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "Vonex Telecom",
+   "title": "Estágio de TI - Desenvolvimento",
+   "url": "https://rhvonex.vagas.solides.com.br/vaga/938595?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "desenvolvimento"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1300,
+    "text": "Até R$ 1300"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-10-14T12:00:00.000Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:916460",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "VX LABOR & PAYROLL SERVICOS PROFISSIONAIS LTDA",
+   "title": "Estagiário de Tecnologia — Soluções com IA",
+   "url": "https://vxlp.vagas.solides.com.br/vaga/916460?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "ia",
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "ia": [
+     "AI/IA",
+     "inteligência artificial",
+     "ia generativa"
+    ],
+    "software": [
+     "programação",
+     "api rest",
+     "javascript",
+     "git",
+     "sql"
+    ]
+   },
+   "techs": [
+    "Python",
+    "JavaScript",
+    "SQL",
+    "Git",
+    "Excel",
+    "REST"
+   ],
+   "english": {
+    "need": "requisito"
+   },
+   "lang": "pt",
+   "stipend": {
+    "min": 1600,
+    "text": "Até R$ 1600"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-09-04T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:931078",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "WAE TECNOLOGIA LTDA",
+   "title": "Estágio em Implantação de Sistemas",
+   "url": "https://waetecnologia.vagas.solides.com.br/vaga/931078?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "sistemas",
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "sistemas": [
+     "sistemas",
+     "levantamento de requisitos"
+    ],
+    "software": [
+     "programação",
+     "engenharia de software",
+     "banco de dados",
+     "sql"
+    ]
+   },
+   "techs": [
+    "SQL"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1200,
+    "text": "Até R$ 1200"
+   },
+   "formacao": null,
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação",
+    "Sistemas de Informação",
+    "Análise e Desenv. de Sistemas"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-09-30T12:00:00.000Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:888932",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "WAE TECNOLOGIA LTDA",
+   "title": "Estágio em Infraestrutura",
+   "url": "https://waetecnologia.vagas.solides.com.br/vaga/888932?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "cloud"
+   ],
+   "specializations": [
+    "infra-cloud"
+   ],
+   "evidence": {
+    "cloud": [
+     "infraestrutura",
+     "cloud",
+     "aws",
+     "google cloud",
+     "redes",
+     "linux"
+    ]
+   },
+   "techs": [
+    "AWS",
+    "GCP",
+    "Linux"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1200,
+    "text": "Até R$ 1200"
+   },
+   "formacao": null,
+   "cursos": [
+    "Ciência da Computação",
+    "Engenharia da Computação",
+    "Análise e Desenv. de Sistemas",
+    "Redes de Computadores"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-07-21T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:871115",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "WAE TECNOLOGIA LTDA",
+   "title": "Banco de talentos",
+   "url": "https://waetecnologia.vagas.solides.com.br/vaga/871115?applicationSource=solides-mcp",
+   "kind": "banco_talentos",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1200,
+    "text": "Até R$ 1200"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-06-22T12:00:00.000Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida",
+    "título sem \"estágio\"; tipo de contratação da fonte indica estágio"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:859738",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "WAE TECNOLOGIA LTDA",
+   "title": "Estágio em BI e Ciência de Dados",
+   "url": "https://waetecnologia.vagas.solides.com.br/vaga/859738?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "ciencia-dados"
+   ],
+   "specializations": [],
+   "evidence": {
+    "ciencia-dados": [
+     "ciência de dados",
+     "bi",
+     "estatística",
+     "python",
+     "sql",
+     "power bi"
+    ]
+   },
+   "techs": [
+    "Python",
+    "SQL",
+    "Power BI",
+    "Excel"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1200,
+    "text": "Até R$ 1200"
+   },
+   "formacao": null,
+   "cursos": [
+    "Engenharia da Computação",
+    "Sistemas de Informação",
+    "Matemática",
+    "Estatística",
+    "Ciência de Dados"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-06-02T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:857965",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "WAE TECNOLOGIA LTDA",
+   "title": "Estágio em Integração de sistemas",
+   "url": "https://waetecnologia.vagas.solides.com.br/vaga/857965?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "sustentacao"
+   ],
+   "specializations": [
+    "integracoes"
+   ],
+   "evidence": {
+    "sustentacao": [
+     "integração de sistemas"
+    ]
+   },
+   "techs": [
+    "Python",
+    "SQL",
+    "Excel"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1200,
+    "text": "Até R$ 1200"
+   },
+   "formacao": "Cursos aceitos: Graduação em Ciência da Computação, Engenharia de Software, Sistemas de Informação, Análise e Desenvolvimento de Sistemas ou áreas correlatas (a partir do 3º…",
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação",
+    "Sistemas de Informação",
+    "Análise e Desenv. de Sistemas"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-05-29T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:857982",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "WAE TECNOLOGIA LTDA",
+   "title": "Estágio em Desenvolvimento",
+   "url": "https://waetecnologia.vagas.solides.com.br/vaga/857982?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "software"
+   ],
+   "specializations": [
+    "frontend"
+   ],
+   "evidence": {
+    "software": [
+     "desenvolvimento",
+     "programação",
+     "apis",
+     "javascript",
+     "html",
+     "css"
+    ]
+   },
+   "techs": [
+    "JavaScript",
+    "HTML/CSS",
+    "SQL"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1200,
+    "text": "Até R$ 1200"
+   },
+   "formacao": "Cursos aceitos: Ciência da Computação, Engenharia de Software, Sistemas de Informação, o u áreas correlatas (a partir do 3º semestre);",
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação",
+    "Sistemas de Informação"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-05-29T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12908783",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "WayCarbon",
+   "title": "Estágio em Product Design - Vaga afirmativa para pessoas negras",
+   "url": "https://waycarbon.gupy.io/job/eyJqb2JJZCI6MTI5MDg3ODMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Brasil",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Brasil",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "produto"
+   ],
+   "specializations": [
+    "ux",
+    "prototipagem"
+   ],
+   "evidence": {
+    "produto": [
+     "product design",
+     "discovery",
+     "figma",
+     "protótipos",
+     "wireframes",
+     "design system"
+    ]
+   },
+   "techs": [
+    "Figma"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1750,
+    "text": "Bolsa Estágio de R$1.750,00"
+   },
+   "formacao": null,
+   "cursos": [
+    "Sistemas de Informação"
+   ],
+   "correlatos": true,
+   "deadline": "2027-01-19T02:59:00.000Z",
+   "postedAt": "2026-11-30T14:04:11.587Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12990594",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "WEG - Estágio",
+   "title": "BETIM – PROGRAMA DE ESTÁGIO 2027.1 [ENGENHARIA]",
+   "url": "https://wegestagio.gupy.io/job/eyJqb2JJZCI6MTI5OTA1OTQsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "programa",
+   "places": [
+    {
+     "label": "Betim, MG",
+     "city": "Betim",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Betim, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Tecnologia da Informação",
+    "Engenharia Elétrica",
+    "Engenharia de Controle e Automação",
+    "Engenharia de Produção"
+   ],
+   "correlatos": true,
+   "deadline": "2027-01-16T02:59:00.000Z",
+   "postedAt": "2026-12-04T19:02:08.506Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "workable:bask-health-1:F0E122E877",
+   "provider": "workable",
+   "tenant": "bask-health-1",
+   "company": "Bask Health",
+   "title": "AI Engineering Intern",
+   "url": "https://apply.workable.com/j/F0E122E877",
+   "applyUrl": "https://apply.workable.com/j/F0E122E877/apply",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Brasil",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Brasil",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "ia"
+   ],
+   "specializations": [
+    "ia-generativa"
+   ],
+   "evidence": {
+    "ia": [
+     "ai engineering",
+     "AI/IA",
+     "artificial intelligence",
+     "machine learning",
+     "language models",
+     "llm"
+    ]
+   },
+   "techs": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "React",
+    "Next.js",
+    "SQL",
+    "AWS",
+    "Git",
+    "LLMs",
+    "REST"
+   ],
+   "english": null,
+   "lang": "en",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação"
+   ],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-12T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T19:44:33.658Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "workable:bask-health-1:98DB106D88",
+   "provider": "workable",
+   "tenant": "bask-health-1",
+   "company": "Bask Health",
+   "title": "Backend Engineering Intern",
+   "url": "https://apply.workable.com/j/98DB106D88",
+   "applyUrl": "https://apply.workable.com/j/98DB106D88/apply",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Brasil",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Brasil",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "software"
+   ],
+   "specializations": [
+    "frontend",
+    "backend"
+   ],
+   "evidence": {
+    "software": [
+     "back-end",
+     "coding",
+     "apis",
+     "full stack",
+     "react",
+     "next.js"
+    ]
+   },
+   "techs": [
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "React",
+    "Next.js",
+    "SQL",
+    "PostgreSQL",
+    "MySQL",
+    "AWS",
+    "Git"
+   ],
+   "english": null,
+   "lang": "en",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação",
+    "Engenharia da Computação"
+   ],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-11T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T19:44:33.658Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "workable:bask-health-1:9C2964C7CD",
+   "provider": "workable",
+   "tenant": "bask-health-1",
+   "company": "Bask Health",
+   "title": "Frontend Engineering Intern",
+   "url": "https://apply.workable.com/j/9C2964C7CD",
+   "applyUrl": "https://apply.workable.com/j/9C2964C7CD/apply",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Brasil",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Brasil",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "software"
+   ],
+   "specializations": [
+    "frontend"
+   ],
+   "evidence": {
+    "software": [
+     "front-end",
+     "coding",
+     "apis",
+     "back-end",
+     "react",
+     "next.js"
+    ]
+   },
+   "techs": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "HTML/CSS",
+    "Git",
+    "CI/CD",
+    "Figma"
+   ],
+   "english": null,
+   "lang": "en",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-11-12T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T19:44:33.658Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "workable:bask-health-1:71AEBBCADE",
+   "provider": "workable",
+   "tenant": "bask-health-1",
+   "company": "Bask Health",
+   "title": "Machine Learning Engineering Intern",
+   "url": "https://apply.workable.com/j/71AEBBCADE",
+   "applyUrl": "https://apply.workable.com/j/71AEBBCADE/apply",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Brasil",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Brasil",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "ia",
+    "ciencia-dados"
+   ],
+   "specializations": [
+    "ml",
+    "deep-learning",
+    "analise-dados"
+   ],
+   "evidence": {
+    "ia": [
+     "machine learning",
+     "artificial intelligence",
+     "deep learning",
+     "neural networks",
+     "pytorch",
+     "tensorflow"
+    ],
+    "ciencia-dados": [
+     "data science",
+     "analytics",
+     "statistics",
+     "python",
+     "pandas",
+     "numpy"
+    ]
+   },
+   "techs": [
+    "Python",
+    "SQL",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Git",
+    "pandas",
+    "scikit-learn",
+    "PyTorch",
+    "TensorFlow"
+   ],
+   "english": null,
+   "lang": "en",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação",
+    "Matemática",
+    "Estatística",
+    "Ciência de Dados"
+   ],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-12T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T19:44:33.658Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "workable:bask-health-1:1C108B16E2",
+   "provider": "workable",
+   "tenant": "bask-health-1",
+   "company": "Bask Health",
+   "title": "Product Engineering Intern",
+   "url": "https://apply.workable.com/j/1C108B16E2",
+   "applyUrl": "https://apply.workable.com/j/1C108B16E2/apply",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Brasil",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Brasil",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "produto",
+    "software"
+   ],
+   "specializations": [
+    "frontend",
+    "backend"
+   ],
+   "evidence": {
+    "produto": [
+     "product",
+     "figma",
+     "usability"
+    ],
+    "software": [
+     "coding",
+     "apis",
+     "back-end",
+     "front-end",
+     "react",
+     "next.js"
+    ]
+   },
+   "techs": [
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "React",
+    "Next.js",
+    "HTML/CSS",
+    "SQL",
+    "AWS",
+    "Git",
+    "Figma"
+   ],
+   "english": null,
+   "lang": "en",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-11-11T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T19:44:33.658Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "workable:bask-health-1:E81C7F7D3B",
+   "provider": "workable",
+   "tenant": "bask-health-1",
+   "company": "Bask Health",
+   "title": "Software Engineering Intern",
+   "url": "https://apply.workable.com/j/E81C7F7D3B",
+   "applyUrl": "https://apply.workable.com/j/E81C7F7D3B/apply",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Brasil",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Brasil",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "software"
+   ],
+   "specializations": [
+    "frontend",
+    "backend"
+   ],
+   "evidence": {
+    "software": [
+     "software engineering",
+     "coding",
+     "apis",
+     "back-end",
+     "front-end",
+     "react"
+    ]
+   },
+   "techs": [
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "React",
+    "Next.js",
+    "SQL",
+    "AWS",
+    "Git",
+    "CI/CD"
+   ],
+   "english": null,
+   "lang": "en",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-11-11T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T19:44:33.658Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "greenhouse:btgpactual:6133602004",
+   "provider": "greenhouse",
+   "tenant": "btgpactual",
+   "company": "BTG Pactual",
+   "title": "Estágio Short Job | Automation - Discovery",
+   "url": "https://carreiras.btgpactual.com/vagas?gh_jid=6133602004",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    },
+    {
+     "label": "Rio de Janeiro, RJ",
+     "city": "Rio de Janeiro",
+     "uf": "RJ",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP · Rio de Janeiro, RJ",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "automation"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-08-03T15:18:47-04:00",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T15:38:51.283Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "greenhouse:btgpactual:6188501004",
+   "provider": "greenhouse",
+   "tenant": "btgpactual",
+   "company": "BTG Pactual",
+   "title": "Estágio Short Job | Automation - Discovery (1 semestre de 2027)",
+   "url": "https://carreiras.btgpactual.com/vagas?gh_jid=6188501004",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    },
+    {
+     "label": "Rio de Janeiro, RJ",
+     "city": "Rio de Janeiro",
+     "uf": "RJ",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP · Rio de Janeiro, RJ",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "automation"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-09-10T14:23:42-04:00",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T15:38:51.283Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "greenhouse:btgpactual:6133390004",
+   "provider": "greenhouse",
+   "tenant": "btgpactual",
+   "company": "BTG Pactual",
+   "title": "Estágio Short Job | Automation - Development",
+   "url": "https://carreiras.btgpactual.com/vagas?gh_jid=6133390004",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    },
+    {
+     "label": "Rio de Janeiro, RJ",
+     "city": "Rio de Janeiro",
+     "uf": "RJ",
+     "country": "BR"
+    },
+    {
+     "label": "Remoto (Brasil)",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP · Rio de Janeiro, RJ · Remoto (Brasil)",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "development",
+     "automation",
+     "sistemas distribuídos",
+     "deploy",
+     "automações"
+    ]
+   },
+   "techs": [
+    "AWS"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-08-03T13:53:03-04:00",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T15:38:06.098Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "greenhouse:btgpactual:6188507004",
+   "provider": "greenhouse",
+   "tenant": "btgpactual",
+   "company": "BTG Pactual",
+   "title": "Estágio Short Job | Automation - Development (1 semestre de 2027)",
+   "url": "https://carreiras.btgpactual.com/vagas?gh_jid=6188507004",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Brasil",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Brasil",
+   "scope": "brasil",
+   "workplace": null,
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "development",
+     "automation",
+     "automações"
+    ]
+   },
+   "techs": [
+    "AWS"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Sistemas de Informação"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-09-10T14:28:20-04:00",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T15:38:06.098Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "greenhouse:bees:8963701002",
+   "provider": "greenhouse",
+   "tenant": "bees",
+   "company": "BEES",
+   "title": "Product & Transformation Intern",
+   "url": "https://job-boards.greenhouse.io/bees/jobs/8963701002",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "produto"
+   ],
+   "specializations": [],
+   "evidence": {
+    "produto": [
+     "product",
+     "product management"
+    ]
+   },
+   "techs": [
+    "Python",
+    "SQL",
+    "Power BI",
+    "Excel"
+   ],
+   "english": {
+    "need": "requisito",
+    "level": "avançado"
+   },
+   "lang": "en",
+   "stipend": null,
+   "formacao": "Expected graduation: December 2027 or 2028",
+   "cursos": [],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-11-26T14:21:58-05:00",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T15:35:32.748Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000160701744",
+   "provider": "smartrecruiters",
+   "tenant": "BoschGroup",
+   "company": "Bosch",
+   "title": "VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PcD) - ESTÁGIO SUPERIOR - TECH",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160701744-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech",
+   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000160701744-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech?oga=true",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Campinas, SP",
+     "city": "Campinas",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Campinas, SP",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": {
+    "need": "desejavel",
+    "level": "fluente"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Julho/2028.",
+   "cursos": [
+    "Ciência da Computação",
+    "Engenharia da Computação",
+    "Sistemas de Informação"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-11-09T19:29:40.161Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-05T15:35:32.748Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "greenhouse:brex:8935242002",
+   "provider": "greenhouse",
+   "tenant": "brex",
+   "company": "Brex",
+   "title": "Software Engineer, Internship - 2027",
+   "url": "https://www.brex.com/careers/8935242002?gh_jid=8935242002",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": null,
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "software engineer",
+     "back-end",
+     "java",
+     "software engineering",
+     "sql"
+    ]
+   },
+   "techs": [
+    "Python",
+    "Java",
+    "Kotlin",
+    "SQL"
+   ],
+   "english": {
+    "need": "requisito",
+    "level": "avançado"
+   },
+   "lang": "en",
+   "stipend": null,
+   "formacao": "Graduating from a BA/BS program in 2027 - Computer Science or Computer Engineering or Software Engineering",
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação",
+    "Engenharia da Computação"
+   ],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-11-09T14:47:56-05:00",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T15:35:32.748Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "greenhouse:c6bank:4303200005",
+   "provider": "greenhouse",
+   "tenant": "c6bank",
+   "company": "C6 Bank",
+   "title": "Banco de Talentos | Pessoa Estagiária",
+   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4303200005",
+   "kind": "banco_talentos",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": null,
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2023-09-13T10:51:06-04:00",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida"
+   ],
+   "firstSeenAt": "2026-12-05T15:35:32.748Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "smartrecruiters:Continental:743999880982223",
+   "provider": "smartrecruiters",
+   "tenant": "Continental",
+   "company": "Continental",
+   "title": "Banco de Talentos - Estágios",
+   "url": "https://jobs.smartrecruiters.com/Continental/743999880982223-banco-de-talentos-estagios",
+   "applyUrl": "https://jobs.smartrecruiters.com/Continental/743999880982223-banco-de-talentos-estagios?oga=true",
+   "kind": "banco_talentos",
+   "places": [
+    {
+     "label": "Jundiaí, SP",
+     "city": "Jundiaí",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Jundiaí, SP",
+   "scope": "brasil",
+   "workplace": null,
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2023-01-25T18:12:32.767Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida"
+   ],
+   "firstSeenAt": "2026-12-05T15:35:32.748Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "greenhouse:inter:4612312005",
+   "provider": "greenhouse",
+   "tenant": "inter",
+   "company": "Inter",
+   "title": "[BANCO DE TALENTOS] OPORTUNIDADES DE ESTÁGIO | INTER",
+   "url": "https://boards.greenhouse.io/inter/jobs/4612312005?gh_jid=4612312005",
+   "kind": "banco_talentos",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    },
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG · São Paulo, SP",
+   "scope": "brasil",
+   "workplace": null,
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2025-09-24T16:06:34-04:00",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida"
+   ],
+   "firstSeenAt": "2026-12-05T15:35:32.748Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "greenhouse:vtex:6279873004",
+   "provider": "greenhouse",
+   "tenant": "vtex",
+   "company": "VTEX",
+   "title": "Data Intern",
+   "url": "https://job-boards.greenhouse.io/vtex/jobs/6279873004",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "ciencia-dados"
+   ],
+   "specializations": [],
+   "evidence": {
+    "ciencia-dados": [
+     "data",
+     "statistics"
+    ]
+   },
+   "techs": [],
+   "english": {
+    "need": "requisito"
+   },
+   "lang": "en",
+   "stipend": null,
+   "formacao": "Currently enrolled in a university program, with graduation at least 1 year away.",
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-12-03T13:58:44-05:00",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T15:35:32.748Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "greenhouse:wildlifestudios:8944410002",
+   "provider": "greenhouse",
+   "tenant": "wildlifestudios",
+   "company": "Wildlife Studios",
+   "title": "Tech Art Intern",
+   "url": "https://job-boards.greenhouse.io/wildlifestudios/jobs/8944410002",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": null,
+   "areas": [
+    "jogos"
+   ],
+   "specializations": [
+    "engines",
+    "tech-art"
+   ],
+   "evidence": {
+    "jogos": [
+     "tech art",
+     "unity",
+     "game engine",
+     "shaders",
+     "technical art",
+     "game development"
+    ]
+   },
+   "techs": [
+    "Python",
+    "C#",
+    "Unity"
+   ],
+   "english": {
+    "need": "requisito",
+    "level": "intermediário"
+   },
+   "lang": "en",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Ciência da Computação"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-11-17T08:14:36-05:00",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T15:35:32.748Z",
+   "lastSeenAt": "2026-12-05T20:35:42.173Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  }
+ ]
+}

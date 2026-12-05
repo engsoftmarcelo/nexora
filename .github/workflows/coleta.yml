@@ -1,0 +1,90 @@
+# Coleta as vagas, guarda o estado no repositório e publica o site no GitHub Pages.
+# Pré-requisito: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+# Segredos opcionais (Settings → Secrets and variables → Actions): TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, ALERTS_JSON.
+
+name: Coleta e publicação
+
+on:
+  schedule:
+    # 06:23, 10:23, 14:23 e 18:23 em Brasília (UTC-3). Minuto quebrado para fugir do pico das horas cheias.
+    - cron: '23 9,13,17,21 * * *'
+  workflow_dispatch:
+    inputs:
+      alertas:
+        description: Enviar alertas no Telegram para vagas novas
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'collector/**'
+      - 'config/**'
+      - '.github/workflows/coleta.yml'
+
+permissions:
+  contents: write # commitar site/data e state
+  pages: write
+  id-token: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Testes do classificador
+        run: node --test
+
+      - id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Coletar vagas
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ALERTS_JSON: ${{ secrets.ALERTS_JSON }}
+          EVENTO: ${{ github.event_name }}
+          ALERTAS: ${{ inputs.alertas }}
+        run: |
+          if [ "$EVENTO" = "workflow_dispatch" ] && [ "$ALERTAS" = "false" ]; then
+            node collector/run.ts --sem-alertas
+          else
+            node collector/run.ts
+          fi
+
+      - name: Guardar os dados no repositório
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/data state
+          if git diff --cached --quiet; then
+            echo 'Nada mudou nos dados.'
+            exit 0
+          fi
+          git commit -m "coleta: $(date -u '+%Y-%m-%d %H:%M') UTC"
+          for tentativa in 1 2 3; do
+            git push && exit 0
+            git pull --rebase
+          done
+          exit 1
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v5
