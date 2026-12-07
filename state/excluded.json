@@ -28,6 +28,13 @@
   "reason": "área não técnica no título (\"atendimento\")"
  },
  {
+  "id": "gupy:mg-remoto:12994387",
+  "company": "#QueroSerMercantil",
+  "title": "Estágio | Compliance",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"compliance\")"
+ },
+ {
   "id": "gupy:mg-remoto:12808533",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência - Teófilo Otoni / MG",
@@ -35,10 +42,38 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "gupy:mg-remoto:12996590",
+  "company": "#QueroSerMercantil",
+  "title": "Estágio em Agência | Belo Horizonte / MG | PA Abílio Machado",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:12996506",
+  "company": "#QueroSerMercantil",
+  "title": "Estágio em Agência | Ituiutaba / MG",
+  "location": "Ituiutaba, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:12996532",
+  "company": "#QueroSerMercantil",
+  "title": "Estágio em Agência | São João Del Rei / MG",
+  "location": "São João Del Rei, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12669195",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | Teófilo Otoni / MG",
   "location": "Teófilo Otoni, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:12998023",
+  "company": "#QueroSerMercantil",
+  "title": "Estágio em Agência | Uberaba / MG | PA Av Leopoldino",
+  "location": "Uberaba, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
@@ -595,13 +630,6 @@
   "reason": "área não técnica no título (\"logística\")"
  },
  {
-  "id": "gupy:mg-remoto:12876213",
-  "company": "Britvic Brasil",
-  "title": "Estágio em Utilidades e Projetos",
-  "location": "Araguari, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "greenhouse:btgpactual:6263985004",
   "company": "BTG Pactual",
   "title": "Estagiário | Mesa de Renda Fixa (títulos públicos) - Necton",
@@ -684,13 +712,6 @@
   "title": "Estagiário(a) de Customer Success (CS)",
   "location": "Recife/PE",
   "reason": "área não técnica no título (\"customer success\")"
- },
- {
-  "id": "solides:bh-remoto:917112",
-  "company": "CARNEIROS TEMPORADA VIAGENS E TURISMO LTDA",
-  "title": "Estagiário(a) de Marketing",
-  "location": "Recife/PE",
-  "reason": "área não técnica no título (\"marketing\")"
  },
  {
   "id": "gupy:mg-remoto:12871201",
@@ -833,6 +854,13 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "gupy:mg-remoto:12917435",
+  "company": "ComBio",
+  "title": "Estágio Administrativo",
+  "location": "Três Marias, Minas Gerais",
+  "reason": "área não técnica no título (\"administrativo\")"
+ },
+ {
   "id": "solides:bh-remoto:924855",
   "company": "CONCEITO ENGENHARIA LTDA",
   "title": "Estagiário de Desenvolvimento",
@@ -887,6 +915,13 @@
   "title": "Estágio em Vendas ",
   "location": "Jundiaí, , Brazil",
   "reason": "área não técnica no título (\"vendas\")"
+ },
+ {
+  "id": "solides:bh-remoto:963452",
+  "company": "Contrei",
+  "title": "ESTAGIARIO (A) ENFERMAGEM / SUPERIOR",
+  "location": "Belo Horizonte/MG",
+  "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
   "id": "solides:bh-remoto:951068",
@@ -1288,6 +1323,27 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
+  "id": "solides:bh-remoto:963416",
+  "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
+  "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
+  "location": "Volta Redonda/RJ",
+  "reason": "área não técnica no título (\"comercial\")"
+ },
+ {
+  "id": "solides:bh-remoto:963469",
+  "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
+  "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
+  "location": "Volta Redonda/RJ",
+  "reason": "área não técnica no título (\"comercial\")"
+ },
+ {
+  "id": "solides:bh-remoto:963420",
+  "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
+  "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
+  "location": "Volta Redonda/RJ",
+  "reason": "área não técnica no título (\"comercial\")"
+ },
+ {
   "id": "solides:bh-remoto:858317",
   "company": "ESCALA ENGENHARIA LTDA",
   "title": "Estágio em Engenharia Elétrica",
@@ -1302,9 +1358,23 @@
   "reason": "área não técnica no título (\"vendas\")"
  },
  {
+  "id": "gupy:mg-remoto:12973276",
+  "company": "Estágio MTC",
+  "title": "Estágio de Artes | Espaço da Criança",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12661946",
   "company": "Estágio MTC",
   "title": "Estágio de Engenharia",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:12862336",
+  "company": "Estágio MTC",
+  "title": "Estágio de Musculação",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
@@ -1328,6 +1398,13 @@
   "title": "Estagiário de Contabilidade - Lavras MG - Vaga também para PcD",
   "location": "Lavras, Minas Gerais",
   "reason": "área não técnica no título (\"contabilidade\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12999409",
+  "company": "Faça parte do time Mercantil",
+  "title": "Estágio | Atendimento de Redes Sociais",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"redes sociais\")"
  },
  {
   "id": "solides:bh-remoto:840662",
@@ -1377,13 +1454,6 @@
   "title": "Estágio de RH",
   "location": "Contagem/MG",
   "reason": "área não técnica no título (\"rh\")"
- },
- {
-  "id": "solides:bh-remoto:956052",
-  "company": "FOCUS AD INTERVENCAO COMPORTAMENTAL LTDA",
-  "title": "VAGA DE ESTÁGIO DE EDUCAÇÃO FÍSICA",
-  "location": "Natal/RN",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:4816059",
@@ -2569,11 +2639,25 @@
   "reason": "área não técnica no título (\"rh\")"
  },
  {
+  "id": "gupy:mg-remoto:12994798",
+  "company": "nola",
+  "title": "Estagiário de Suporte (CS)",
+  "location": "Brasil",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12961013",
   "company": "Nomus",
   "title": "Estágio em Marketing",
   "location": "Brasil",
   "reason": "área não técnica no título (\"marketing\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12994193",
+  "company": "Novas oportunidades na Onfly!",
+  "title": "Summer Undergraduate",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "solides:bh-remoto:953723",
@@ -2700,13 +2784,6 @@
   "title": "Estágio Técnico em Eletrotécnica/Eletromecânica",
   "location": "Contagem, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12840843",
-  "company": "Oportunidades de Estágio VINCI Energies",
-  "title": "Estágio Técnico_ TST/Meio Ambiente/Qualidade",
-  "location": "Contagem, Minas Gerais",
-  "reason": "área não técnica no título (\"qualidade\")"
  },
  {
   "id": "gupy:mg-remoto:12956470",
@@ -3239,6 +3316,13 @@
   "title": "Estagiário de Nutrição | Hospital Biocor",
   "location": "Nova Lima, Minas Gerais",
   "reason": "área não técnica no título (\"nutrição\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12997876",
+  "company": "Rede Mário Penna",
+  "title": "ESTAGIÁRIO - ARQUITETURA E URBANISMO",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"arquitetura e urbanismo\")"
  },
  {
   "id": "gupy:mg-remoto:12872727",
@@ -3878,6 +3962,13 @@
   "reason": "área não técnica no título (\"fp&a\")"
  },
  {
+  "id": "greenhouse:sumup:8969828002",
+  "company": "SumUp",
+  "title": "SumUp Next - Estágio em Operações",
+  "location": "São Paulo, Brazil",
+  "reason": "área não técnica no título (\"operações\")"
+ },
+ {
   "id": "gupy:mg-remoto:12982008",
   "company": "Tailor Media",
   "title": "Estágio| Social Media & Creative Content",
@@ -3992,9 +4083,9 @@
  {
   "id": "gupy:mg-remoto:12927136",
   "company": "Vagas Grupo Sabin",
-  "title": "Estágio - RECEPÇÃO / COLETA & TECNICO DE ENFERMAGEM",
+  "title": "Estágio - RECEPÇÃO",
   "location": "Uberlândia, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:12948922",
@@ -4002,6 +4093,13 @@
   "title": "Programa de Estágio - Estagiário Manutenção Elétrica Itamonte Mg",
   "location": "Itamonte, Minas Gerais",
   "reason": "área não técnica no título (\"elétrica\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12823966",
+  "company": "Valenet Carreiras",
+  "title": "[Central de Relacionamento] Estagiário de Contact Center",
+  "location": "Itabira, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:12936206",
@@ -4233,13 +4331,6 @@
   "title": "Growth & User Acquisition Intern ",
   "location": "São Paulo",
   "reason": "área não técnica no título (\"growth\")"
- },
- {
-  "id": "greenhouse:wildlifestudios:8889415002",
-  "company": "Wildlife Studios",
-  "title": "Social Media Intern ",
-  "location": "São Paulo, São Paulo, Brazil",
-  "reason": "área não técnica no título (\"social media\")"
  },
  {
   "id": "greenhouse:xpinc:8639452002",
