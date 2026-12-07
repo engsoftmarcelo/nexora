@@ -1057,13 +1057,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:10354302",
-  "company": "Efí Bank",
-  "title": "Pessoa Estagiária de Política e Modelagem de Crédito e Cobrança",
-  "location": "Brasil",
-  "reason": "área não técnica no título (\"crédito\")"
- },
- {
   "id": "solides:bh-remoto:927167",
   "company": "Eficácia Farmácia de Manipulação",
   "title": "ESTÁGIO EM ADMINISTRAÇÃO – SETOR FINANCEIRO",
@@ -2618,13 +2611,6 @@
   "reason": "área não técnica no título (\"recursos humanos\")"
  },
  {
-  "id": "gupy:mg-remoto:12850328",
-  "company": "Nube - Vagas",
-  "title": "Nube | Oportunidade de Estágio na Área de Atendimento ao Cliente - 353999",
-  "location": "Varginha, Minas Gerais",
-  "reason": "área não técnica no título (\"atendimento\")"
- },
- {
   "id": "solides:bh-remoto:905352",
   "company": "Núcleo De Diagnóstico E Tratamento Em Urologia",
   "title": "Banco de Talentos",
@@ -3423,13 +3409,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:12746948",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Superior - Enfermagem - Especialidades Clínicas (TARDE)",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
   "id": "gupy:mg-remoto:12851037",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior - Faculdade de Saúde Santa Casa BH",
@@ -3554,13 +3533,6 @@
   "title": "ESTAGIÁRIO(A) DE ATRAÇÃO E SELEÇÃO - EDIFÍCIO SEDE - BELO HORIZONTE/MG",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:11824954",
-  "company": "Sesc em Minas Gerais",
-  "title": "SPE-340-26 - ESTAGIÁRIO(A) EM ENFERMAGEM - SESC CENTRO DE EXCELÊNCIA EM SAÚDE - BELO HORIZONTE/MG",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
   "id": "solides:bh-remoto:387874",
