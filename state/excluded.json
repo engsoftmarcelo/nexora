@@ -161,6 +161,13 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "solides:bh-remoto:964296",
+  "company": "Alis RH",
+  "title": "Estágio Comercial",
+  "location": "Belo Horizonte/MG",
+  "reason": "área não técnica no título (\"comercial\")"
+ },
+ {
   "id": "gupy:mg-remoto:12323224",
   "company": "ALLOS",
   "title": "Pessoa Estagiaria Comercial",
@@ -208,6 +215,13 @@
   "title": "Estagiario de obras",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"obras\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13006258",
+  "company": "Ambev",
+  "title": "ESTAGIARIO (A) II",
+  "location": "Extrema, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:11989840",
@@ -341,6 +355,13 @@
   "title": "Estagiário Financeiro Administrativo",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"financeiro\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13003821",
+  "company": "Ativa GR",
+  "title": "Estagiário(a) de Direito",
+  "location": "Brasil",
+  "reason": "área não técnica no título (\"direito\")"
  },
  {
   "id": "gupy:mg-remoto:12700948",
@@ -714,6 +735,13 @@
   "reason": "área não técnica no título (\"customer success\")"
  },
  {
+  "id": "solides:bh-remoto:917112",
+  "company": "CARNEIROS TEMPORADA VIAGENS E TURISMO LTDA",
+  "title": "Estagiário(a) de Marketing",
+  "location": "Recife/PE",
+  "reason": "área não técnica no título (\"marketing\")"
+ },
+ {
   "id": "gupy:mg-remoto:12871201",
   "company": "Carreira Faculdade de Saúde Santa Casa BH",
   "title": "Estágio Nível Médio - Técnico de Enfermagem - Posso Ajudar - Ambulatório De Terapia Antineoplasica Adulto",
@@ -805,6 +833,13 @@
   "reason": "área não técnica no título (\"farmácia\")"
  },
  {
+  "id": "solides:bh-remoto:964531",
+  "company": "CHIPUS MICROELETRONICA S.A.",
+  "title": "Estagiário - Projetos de Circuitos Integrados Digitais",
+  "location": "Florianópolis/SC",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12949848",
   "company": "CIEE - Centro de Integração Empresa-Escola",
   "title": "Estagiário(a) - Central de Operações-Conv de estudantes",
@@ -866,13 +901,6 @@
   "title": "Estagiário de Desenvolvimento",
   "location": "Belo Horizonte/MG",
   "reason": "título ambíguo e descrição sem termos técnicos"
- },
- {
-  "id": "solides:bh-remoto:909745",
-  "company": "CONCEITO ENGENHARIA LTDA",
-  "title": "Estagiário de Engenharia",
-  "location": "Belo Horizonte/MG",
-  "reason": "programa sem sinal de tecnologia (portal aberto)"
  },
  {
   "id": "solides:bh-remoto:882823",
@@ -1323,13 +1351,6 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
-  "id": "solides:bh-remoto:963416",
-  "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
-  "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
-  "location": "Volta Redonda/RJ",
-  "reason": "área não técnica no título (\"comercial\")"
- },
- {
   "id": "solides:bh-remoto:963469",
   "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
   "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
@@ -1337,7 +1358,7 @@
   "reason": "área não técnica no título (\"comercial\")"
  },
  {
-  "id": "solides:bh-remoto:963420",
+  "id": "solides:bh-remoto:963416",
   "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
   "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
   "location": "Volta Redonda/RJ",
@@ -1575,13 +1596,6 @@
   "reason": "programa sem sinal de tecnologia (portal aberto)"
  },
  {
-  "id": "gupy:mg-remoto:11941997",
-  "company": "Geopixel",
-  "title": "Estágio em Geoprocessamento",
-  "location": "Brasil",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:12920157",
   "company": "Geração D - Dexco",
   "title": "Estagiária (o) Superior - Florestal",
@@ -1699,6 +1713,13 @@
   "title": "ESTAGIÁRIO DIREITO | GRUPO CARBEL",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"direito\")"
+ },
+ {
+  "id": "solides:bh-remoto:964123",
+  "company": "GRUPO MF PARIS ALIMENTOS",
+  "title": "Estágio da Qualidade",
+  "location": "Contagem/MG",
+  "reason": "área não técnica no título (\"qualidade\")"
  },
  {
   "id": "gupy:mg-remoto:12584011",
@@ -2772,13 +2793,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12666011",
-  "company": "Oportunidades de Estágio VINCI Energies",
-  "title": "Estágio Engenharia Elétrica/Propostas Técnicas",
-  "location": "Contagem, Minas Gerais",
-  "reason": "área não técnica no título (\"elétrica\")"
- },
- {
   "id": "gupy:mg-remoto:12961550",
   "company": "Oportunidades de Estágio VINCI Energies",
   "title": "Estágio Técnico em Eletrotécnica/Eletromecânica",
@@ -2973,6 +2987,13 @@
   "title": "Estágio Design Gráfico",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"design gráfico\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12951249",
+  "company": "Pif Paf Alimentos Estágio",
+  "title": "Estagiário(a) de Operações de Folha",
+  "location": "Visconde do Rio Branco, Minas Gerais",
+  "reason": "área não técnica no título (\"operações\")"
  },
  {
   "id": "gupy:mg-remoto:12097412",
@@ -3663,7 +3684,7 @@
  {
   "id": "solides:bh-remoto:959003",
   "company": "Silva E Freitas Sociedade De Advogados",
-  "title": "Estagiário de Direito - Home office",
+  "title": "Estagiário de Direito",
   "location": "Montes Claros/MG",
   "reason": "área não técnica no título (\"direito\")"
  },
@@ -3988,13 +4009,6 @@
   "title": "ESTÁGIO - TI LOGÍSTICA",
   "location": "Contagem, Minas Gerais",
   "reason": "área não técnica no título (\"logística\")"
- },
- {
-  "id": "gupy:mg-remoto:12701618",
-  "company": "The Great Schools Platform",
-  "title": "Estágio Contábil",
-  "location": "Brasil",
-  "reason": "área não técnica no título (\"contábil\")"
  },
  {
   "id": "solides:bh-remoto:960544",

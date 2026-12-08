@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-07T23:04:08.479Z</updated>
+  <updated>2026-12-08T21:28:08.103Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
+  <entry>
+    <title>Estágio Técnico (Plataforma Elevatória) — Trabalhe na Mills</title>
+    <id>urn:nexora:gupy:mg-remoto:12465115</id>
+    <link href="https://mills.gupy.io/job/eyJqb2JJZCI6MTI0NjUxMTUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-08T21:28:08.103Z</updated>
+    <summary>Uberlândia, MG · DevOps e Confiabilidade</summary>
+  </entry>
   <entry>
     <title>ESTÁGIO - SEGURANÇA E INFRAESTRUTURA — #QueroSerMercantil</title>
     <id>urn:nexora:gupy:mg-remoto:6685791</id>
@@ -347,12 +354,5 @@
     <link href="https://.solides.jobs/vacancies/725758?origem=portal"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Belo Horizonte, MG</summary>
-  </entry>
-  <entry>
-    <title>Banco de Talentos - Front End [Remoto] — SHAKERS CONSULTORIA E-COMMERCE E MIDIA DIGITAL LTDA</title>
-    <id>urn:nexora:solides:bh-remoto:387861</id>
-    <link href="https://shakersagencia.vagas.solides.com.br/vaga/387861?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>São Paulo, SP · Desenvolvimento de Software e Web</summary>
   </entry>
 </feed>
