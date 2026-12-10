@@ -1,8 +1,268 @@
 {
- "generatedAt": "2026-12-08T21:28:08.103Z",
+ "generatedAt": "2026-12-10T00:14:17.000Z",
  "rulesVersion": "2026-12-05.2",
  "taxonomyVersion": "1.0",
  "postings": [
+  {
+   "id": "smartrecruiters:BoschGroup:744000166216769",
+   "provider": "smartrecruiters",
+   "tenant": "BoschGroup",
+   "company": "Bosch",
+   "title": "VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PcD) - ESTÁGIO SUPERIOR - TECH (36823/36818)",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166216769-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech-36823-36818-",
+   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166216769-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech-36823-36818-?oga=true",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Campinas, SP",
+     "city": "Campinas",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Campinas, SP",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": {
+    "need": "desejavel",
+    "level": "fluente"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
+   "cursos": [
+    "Ciência da Computação",
+    "Engenharia da Computação",
+    "Sistemas de Informação"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-12-09T12:30:45.206Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-10T00:14:17.000Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000166211921",
+   "provider": "smartrecruiters",
+   "tenant": "BoschGroup",
+   "company": "Bosch",
+   "title": "PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS TECH",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166211921-programa-de-estagio-superior-fevereiro-2027-areas-tech",
+   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166211921-programa-de-estagio-superior-fevereiro-2027-areas-tech?oga=true",
+   "kind": "programa",
+   "places": [
+    {
+     "label": "Campinas, SP",
+     "city": "Campinas",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Campinas, SP",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": {
+    "need": "desejavel",
+    "level": "fluente"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
+   "cursos": [],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-12-09T12:05:07.871Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-10T00:14:17.000Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000166212239",
+   "provider": "smartrecruiters",
+   "tenant": "BoschGroup",
+   "company": "Bosch",
+   "title": "PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS ADMINISTRATIVAS",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166212239-programa-de-estagio-superior-fevereiro-2027-areas-administrativas",
+   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166212239-programa-de-estagio-superior-fevereiro-2027-areas-administrativas?oga=true",
+   "kind": "programa",
+   "places": [
+    {
+     "label": "Campinas, SP",
+     "city": "Campinas",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Campinas, SP",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": {
+    "need": "desejavel",
+    "level": "fluente"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
+   "cursos": [],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-12-09T12:02:26.332Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida"
+   ],
+   "firstSeenAt": "2026-12-10T00:14:17.000Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000166211900",
+   "provider": "smartrecruiters",
+   "tenant": "BoschGroup",
+   "company": "Bosch",
+   "title": "PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS EM ENGENHARIA",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166211900-programa-de-estagio-superior-fevereiro-2027-areas-em-engenharia-",
+   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166211900-programa-de-estagio-superior-fevereiro-2027-areas-em-engenharia-?oga=true",
+   "kind": "programa",
+   "places": [
+    {
+     "label": "Campinas, SP",
+     "city": "Campinas",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Campinas, SP",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": {
+    "need": "desejavel",
+    "level": "fluente"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-12-09T12:01:33.456Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida"
+   ],
+   "firstSeenAt": "2026-12-10T00:14:17.000Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12930760",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Inatel",
+   "title": "PDI SW - Estágio em Desenvolvimento de Software",
+   "url": "https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5MzA3NjAsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Santa Rita do Sapucaí, MG",
+     "city": "Santa Rita do Sapucaí",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Santa Rita do Sapucaí, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [
+    "frontend"
+   ],
+   "evidence": {
+    "software": [
+     "desenvolvimento de software",
+     "programação",
+     "react",
+     "angular",
+     "node.js",
+     "javascript"
+    ]
+   },
+   "techs": [
+    "JavaScript",
+    "Node.js",
+    "React",
+    "React Native",
+    "Angular",
+    "HTML/CSS",
+    "SQL",
+    "MySQL",
+    "Git"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Sistemas de Informação"
+   ],
+   "correlatos": true,
+   "deadline": "2027-01-23T02:59:00.000Z",
+   "postedAt": "2026-12-09T12:22:40.744Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-10T00:14:17.000Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
   {
    "id": "gupy:mg-remoto:12465115",
    "provider": "gupy",
@@ -45,7 +305,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-08T21:28:08.103Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -103,7 +363,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -170,7 +430,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -216,7 +476,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -274,7 +534,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -322,7 +582,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -372,7 +632,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -422,60 +682,10 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
-  },
-  {
-   "id": "solides:bh-remoto:943017",
-   "provider": "solides",
-   "tenant": "bh-remoto",
-   "company": "AZAP SISTEMAS PARA LOGISTICA LTDA",
-   "title": "Estágio em Atendimento ao Cliente | Service Desk",
-   "url": "https://recrutamentoazapfy.vagas.solides.com.br/vaga/943017?applicationSource=solides-mcp",
-   "kind": "vaga",
-   "places": [
-    {
-     "label": "Belo Horizonte, MG",
-     "city": "Belo Horizonte",
-     "uf": "MG",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "Belo Horizonte, MG",
-   "scope": "brasil",
-   "workplace": "presencial",
-   "areas": [
-    "sustentacao"
-   ],
-   "specializations": [
-    "service-desk"
-   ],
-   "evidence": {
-    "sustentacao": [
-     "service desk"
-    ]
-   },
-   "techs": [],
-   "english": null,
-   "lang": "pt",
-   "stipend": {
-    "min": 1100,
-    "text": "Até R$ 1100"
-   },
-   "formacao": null,
-   "cursos": [],
-   "correlatos": false,
-   "deadline": null,
-   "postedAt": "2026-10-22T12:00:00.000Z",
-   "confidence": "alta",
-   "review": [],
-   "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-07T02:42:02.274Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 2
   },
   {
    "id": "solides:bh-remoto:906761",
@@ -523,7 +733,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -564,7 +774,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -605,7 +815,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -654,7 +864,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -707,7 +917,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -755,7 +965,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -816,7 +1026,7 @@
     "área inferida só pela descrição"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -876,7 +1086,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -918,7 +1128,7 @@
     "título sem \"estágio\"; tipo de contratação da fonte indica estágio"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -967,7 +1177,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1020,7 +1230,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1091,7 +1301,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1140,7 +1350,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1181,7 +1391,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1241,7 +1451,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1284,7 +1494,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1336,7 +1546,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1377,7 +1587,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1422,7 +1632,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1481,7 +1691,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1529,7 +1739,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1591,7 +1801,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1644,7 +1854,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1689,7 +1899,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1751,7 +1961,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1793,7 +2003,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1837,7 +2047,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1880,7 +2090,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1925,7 +2135,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1966,7 +2176,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2026,7 +2236,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2074,7 +2284,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2117,7 +2327,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2169,7 +2379,7 @@
    "lastSeenAt": "2026-12-08T21:28:08.103Z",
    "closedAt": null,
    "status": "aberta",
-   "missing": 0
+   "missing": 1
   },
   {
    "id": "solides:bh-remoto:953586",
@@ -2219,7 +2429,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2264,7 +2474,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2314,7 +2524,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2367,7 +2577,7 @@
    "lastSeenAt": "2026-12-08T21:28:08.103Z",
    "closedAt": null,
    "status": "aberta",
-   "missing": 0
+   "missing": 1
   },
   {
    "id": "gupy:mg-remoto:12840155",
@@ -2408,7 +2618,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2454,7 +2664,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2498,7 +2708,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2548,7 +2758,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2598,7 +2808,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2652,7 +2862,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2718,7 +2928,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2772,7 +2982,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2831,7 +3041,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2879,7 +3089,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2933,7 +3143,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2997,7 +3207,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3059,7 +3269,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3107,7 +3317,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3174,7 +3384,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3237,7 +3447,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3301,7 +3511,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3346,7 +3556,7 @@
     "título sem \"estágio\"; tipo de contratação da fonte indica estágio"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3410,7 +3620,66 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:857965",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "WAE TECNOLOGIA LTDA",
+   "title": "Estágio em Integração de sistemas",
+   "url": "https://waetecnologia.vagas.solides.com.br/vaga/857965?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "sustentacao"
+   ],
+   "specializations": [
+    "integracoes"
+   ],
+   "evidence": {
+    "sustentacao": [
+     "integração de sistemas"
+    ]
+   },
+   "techs": [
+    "Python",
+    "SQL",
+    "Excel"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1200,
+    "text": "Até R$ 1200"
+   },
+   "formacao": "Cursos aceitos: Graduação em Ciência da Computação, Engenharia de Software, Sistemas de Informação, Análise e Desenvolvimento de Sistemas ou áreas correlatas (a partir do 3º…",
+   "cursos": [
+    "Engenharia de Software",
+    "Ciência da Computação",
+    "Sistemas de Informação",
+    "Análise e Desenv. de Sistemas"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-05-29T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3473,66 +3742,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 0
-  },
-  {
-   "id": "solides:bh-remoto:857965",
-   "provider": "solides",
-   "tenant": "bh-remoto",
-   "company": "WAE TECNOLOGIA LTDA",
-   "title": "Estágio em Integração de sistemas",
-   "url": "https://waetecnologia.vagas.solides.com.br/vaga/857965?applicationSource=solides-mcp",
-   "kind": "vaga",
-   "places": [
-    {
-     "label": "São Paulo, SP",
-     "city": "São Paulo",
-     "uf": "SP",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "São Paulo, SP",
-   "scope": "brasil",
-   "workplace": "remoto",
-   "areas": [
-    "sustentacao"
-   ],
-   "specializations": [
-    "integracoes"
-   ],
-   "evidence": {
-    "sustentacao": [
-     "integração de sistemas"
-    ]
-   },
-   "techs": [
-    "Python",
-    "SQL",
-    "Excel"
-   ],
-   "english": null,
-   "lang": "pt",
-   "stipend": {
-    "min": 1200,
-    "text": "Até R$ 1200"
-   },
-   "formacao": "Cursos aceitos: Graduação em Ciência da Computação, Engenharia de Software, Sistemas de Informação, Análise e Desenvolvimento de Sistemas ou áreas correlatas (a partir do 3º…",
-   "cursos": [
-    "Engenharia de Software",
-    "Ciência da Computação",
-    "Sistemas de Informação",
-    "Análise e Desenv. de Sistemas"
-   ],
-   "correlatos": true,
-   "deadline": null,
-   "postedAt": "2026-05-29T12:00:00.000Z",
-   "confidence": "alta",
-   "review": [],
-   "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3590,7 +3800,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3636,7 +3846,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3702,7 +3912,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3769,7 +3979,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3832,7 +4042,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3911,7 +4121,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3983,7 +4193,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4048,7 +4258,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4099,7 +4309,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:51.283Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4150,7 +4360,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:51.283Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4211,7 +4421,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:06.098Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4260,7 +4470,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:06.098Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4314,7 +4524,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4366,7 +4576,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4427,7 +4637,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4468,7 +4678,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4510,7 +4720,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4557,7 +4767,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4605,7 +4815,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4667,10 +4877,61 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:943017",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "AZAP SISTEMAS PARA LOGISTICA LTDA",
+   "title": "Estágio em Atendimento ao Cliente | Service Desk",
+   "url": "https://recrutamentoazapfy.vagas.solides.com.br/vaga/943017?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "sustentacao"
+   ],
+   "specializations": [
+    "service-desk"
+   ],
+   "evidence": {
+    "sustentacao": [
+     "service desk"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": {
+    "min": 1100,
+    "text": "Até R$ 1100"
+   },
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-10-22T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-07T02:42:02.274Z",
+   "closedAt": "2026-12-10T00:14:17.000Z",
+   "status": "encerrada",
+   "missing": 3,
+   "closedReason": "saiu da listagem da fonte"
   }
  ]
 }

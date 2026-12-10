@@ -2,9 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-08T21:28:08.103Z</updated>
+  <updated>2026-12-10T00:14:17.000Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
+  <entry>
+    <title>VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PcD) - ESTÁGIO SUPERIOR - TECH (36823/36818) — Bosch</title>
+    <id>urn:nexora:smartrecruiters:BoschGroup:744000166216769</id>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166216769-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech-36823-36818-"/>
+    <updated>2026-12-10T00:14:17.000Z</updated>
+    <summary>Campinas, SP · Power BI, Excel</summary>
+  </entry>
+  <entry>
+    <title>PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS TECH — Bosch</title>
+    <id>urn:nexora:smartrecruiters:BoschGroup:744000166211921</id>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166211921-programa-de-estagio-superior-fevereiro-2027-areas-tech"/>
+    <updated>2026-12-10T00:14:17.000Z</updated>
+    <summary>Campinas, SP · Power BI, Excel</summary>
+  </entry>
+  <entry>
+    <title>PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS ADMINISTRATIVAS — Bosch</title>
+    <id>urn:nexora:smartrecruiters:BoschGroup:744000166212239</id>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166212239-programa-de-estagio-superior-fevereiro-2027-areas-administrativas"/>
+    <updated>2026-12-10T00:14:17.000Z</updated>
+    <summary>Campinas, SP · Power BI, Excel</summary>
+  </entry>
+  <entry>
+    <title>PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS EM ENGENHARIA — Bosch</title>
+    <id>urn:nexora:smartrecruiters:BoschGroup:744000166211900</id>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166211900-programa-de-estagio-superior-fevereiro-2027-areas-em-engenharia-"/>
+    <updated>2026-12-10T00:14:17.000Z</updated>
+    <summary>Campinas, SP · Power BI, Excel</summary>
+  </entry>
+  <entry>
+    <title>PDI SW - Estágio em Desenvolvimento de Software — Inatel</title>
+    <id>urn:nexora:gupy:mg-remoto:12930760</id>
+    <link href="https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5MzA3NjAsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-10T00:14:17.000Z</updated>
+    <summary>Santa Rita do Sapucaí, MG · Desenvolvimento de Software e Web · JavaScript, Node.js, React, React Native, Angular, HTML/CSS</summary>
+  </entry>
   <entry>
     <title>Estágio Técnico (Plataforma Elevatória) — Trabalhe na Mills</title>
     <id>urn:nexora:gupy:mg-remoto:12465115</id>
@@ -60,13 +95,6 @@
     <link href="https://aptasistemas.vagas.solides.com.br/vaga/857567?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Belo Horizonte, MG · Sistemas Embarcados e IoT</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Atendimento ao Cliente | Service Desk — AZAP SISTEMAS PARA LOGISTICA LTDA</title>
-    <id>urn:nexora:solides:bh-remoto:943017</id>
-    <link href="https://recrutamentoazapfy.vagas.solides.com.br/vaga/943017?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG · Sustentação e Integrações</summary>
   </entry>
   <entry>
     <title>Estágio em Desenvolvimento de Software - IA e Automação — BEUMER LATINOAMERICANA EQUIPAMENTOS LTDA</title>
@@ -326,33 +354,5 @@
     <link href="https://rhbh.vagas.solides.com.br/vaga/895912?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web · Figma</summary>
-  </entry>
-  <entry>
-    <title>Estagiário(a) Engenharia Automação - Rock Processing — Sandvik Mining and Rock Technology</title>
-    <id>urn:nexora:gupy:mg-remoto:12937026</id>
-    <link href="https://sandvik.gupy.io/job/eyJqb2JJZCI6MTI5MzcwMjYsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web · Power BI</summary>
-  </entry>
-  <entry>
-    <title>Estágio Processos Administrativos (Tecnologia da Informação) — Santa Casa BH</title>
-    <id>urn:nexora:gupy:mg-remoto:12840155</id>
-    <link href="https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI4NDAxNTUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG</summary>
-  </entry>
-  <entry>
-    <title>Programa de Estágio Samarco — SELPE GENTE &amp; GESTÃO</title>
-    <id>urn:nexora:gupy:mg-remoto:12725953</id>
-    <link href="https://selpe.gupy.io/job/eyJqb2JJZCI6MTI3MjU5NTMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG</summary>
-  </entry>
-  <entry>
-    <title>Estágio TI — SEMEAR TECH</title>
-    <id>urn:nexora:solides:bh-remoto:725758</id>
-    <link href="https://.solides.jobs/vacancies/725758?origem=portal"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG</summary>
   </entry>
 </feed>
