@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-10T00:14:17.000Z</updated>
+  <updated>2026-12-11T02:46:29.197Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
+  <entry>
+    <title>Estágio Data Science — Unisoma Computacao Ltda</title>
+    <id>urn:nexora:solides:bh-remoto:965526</id>
+    <link href="https://unisoma.vagas.solides.com.br/vaga/965526?applicationSource=solides-mcp"/>
+    <updated>2026-12-11T02:46:29.197Z</updated>
+    <summary>Campinas, SP · Ciência de Dados e Analytics</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Qualidade (QA) - Vaga afirmativa para pessoas negras — WayCarbon</title>
+    <id>urn:nexora:gupy:mg-remoto:12924173</id>
+    <link href="https://waycarbon.gupy.io/job/eyJqb2JJZCI6MTI5MjQxNzMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-11T02:46:29.197Z</updated>
+    <summary>Brasil · Qualidade e Testes, Desenvolvimento de Software e Web · Python, JavaScript, TypeScript, SQL, Git, CI/CD</summary>
+  </entry>
   <entry>
     <title>VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PcD) - ESTÁGIO SUPERIOR - TECH (36823/36818) — Bosch</title>
     <id>urn:nexora:smartrecruiters:BoschGroup:744000166216769</id>
@@ -340,19 +354,5 @@
     <link href="https://qinetwork.vagas.solides.com.br/vaga/953586?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Florianópolis, SC · Cloud Computing · GCP</summary>
-  </entry>
-  <entry>
-    <title>ESTAGIARIO EM DESENVOLVIMENTO - BELO HORIZONTE — QUALITY COACH QUALIDADE E GESTAO LTDA</title>
-    <id>urn:nexora:solides:bh-remoto:955156</id>
-    <link href="https://vgx.vagas.solides.com.br/vaga/955156?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Web Designer — RHBH GESTAO DE PESSOAS LTDA</title>
-    <id>urn:nexora:solides:bh-remoto:895912</id>
-    <link href="https://rhbh.vagas.solides.com.br/vaga/895912?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web · Figma</summary>
   </entry>
 </feed>
