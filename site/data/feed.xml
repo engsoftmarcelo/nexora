@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-11T02:46:29.197Z</updated>
+  <updated>2026-12-12T02:38:57.285Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
   <entry>
@@ -342,17 +342,17 @@
     <summary>Ipatinga, MG</summary>
   </entry>
   <entry>
-    <title>ESTAGIÁRIO DE TECNOLOGIA DA INFORMAÇÃO — Prumo Engenharia</title>
-    <id>urn:nexora:gupy:mg-remoto:12851706</id>
-    <link href="https://prumoengenharia.gupy.io/job/eyJqb2JJZCI6MTI4NTE3MDYsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Formiga, MG · Desenvolvimento de Software e Web · Excel</summary>
-  </entry>
-  <entry>
     <title>Estagiário Google Cloud e Workspace (EXCLUSIVO PROGRAMA JOB FAIR) — Qi Network Soluções Tecnologicas Ltda</title>
     <id>urn:nexora:solides:bh-remoto:953586</id>
     <link href="https://qinetwork.vagas.solides.com.br/vaga/953586?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Florianópolis, SC · Cloud Computing · GCP</summary>
+  </entry>
+  <entry>
+    <title>ESTAGIARIO EM DESENVOLVIMENTO - BELO HORIZONTE — QUALITY COACH QUALIDADE E GESTAO LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:955156</id>
+    <link href="https://vgx.vagas.solides.com.br/vaga/955156?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web</summary>
   </entry>
 </feed>
