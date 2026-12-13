@@ -1386,13 +1386,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12661946",
-  "company": "Estágio MTC",
-  "title": "Estágio de Engenharia",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:12862336",
   "company": "Estágio MTC",
   "title": "Estágio de Musculação",
@@ -2455,13 +2448,6 @@
   "title": "Banco de Talentos",
   "location": "Belo Horizonte/MG",
   "reason": "programa sem sinal de tecnologia (portal aberto)"
- },
- {
-  "id": "gupy:mg-remoto:12713674",
-  "company": "MedSênior",
-  "title": "ESTAGIÁRIO DE ENFERMAGEM (NÍVEL SUPERIOR)",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
   "id": "solides:bh-remoto:825393",

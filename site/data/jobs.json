@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T02:38:57.285Z",
+ "generatedAt": "2026-12-13T01:20:49.165Z",
  "rulesVersion": "2026-12-05.2",
  "taxonomyVersion": "1.0",
  "postings": [
@@ -54,7 +54,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-11T02:46:29.197Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -131,7 +131,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-11T02:46:29.197Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -183,7 +183,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -231,7 +231,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -279,7 +279,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -327,7 +327,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -391,57 +391,10 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
-  },
-  {
-   "id": "gupy:mg-remoto:12465115",
-   "provider": "gupy",
-   "tenant": "mg-remoto",
-   "company": "Trabalhe na Mills",
-   "title": "Estágio Técnico (Plataforma Elevatória)",
-   "url": "https://mills.gupy.io/job/eyJqb2JJZCI6MTI0NjUxMTUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
-   "kind": "vaga",
-   "places": [
-    {
-     "label": "Uberlândia, MG",
-     "city": "Uberlândia",
-     "uf": "MG",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "Uberlândia, MG",
-   "scope": "brasil",
-   "workplace": "presencial",
-   "areas": [
-    "devops"
-   ],
-   "specializations": [],
-   "evidence": {
-    "devops": [
-     "plataforma"
-    ]
-   },
-   "techs": [],
-   "english": null,
-   "lang": "pt",
-   "stipend": null,
-   "formacao": null,
-   "cursos": [
-    "Engenharia de Controle e Automação"
-   ],
-   "correlatos": false,
-   "deadline": "2026-12-31T02:59:00.000Z",
-   "postedAt": "2026-09-11T16:17:44.695Z",
-   "confidence": "media",
-   "review": [],
-   "firstSeenAt": "2026-12-08T21:28:08.103Z",
-   "lastSeenAt": "2026-12-10T00:14:17.000Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 2
   },
   {
    "id": "gupy:mg-remoto:6685791",
@@ -496,7 +449,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -563,7 +516,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -609,7 +562,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -667,7 +620,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -715,7 +668,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -765,7 +718,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -815,7 +768,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -866,7 +819,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -907,7 +860,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -948,7 +901,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -997,7 +950,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1050,7 +1003,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1098,71 +1051,10 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
-  },
-  {
-   "id": "gupy:mg-remoto:12662405",
-   "provider": "gupy",
-   "tenant": "mg-remoto",
-   "company": "CiX | Citizen Experience",
-   "title": "Estagiário",
-   "url": "https://cixcitizenexperience.gupy.io/job/eyJqb2JJZCI6MTI2NjI0MDUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
-   "kind": "vaga",
-   "places": [
-    {
-     "label": "Belo Horizonte, MG",
-     "city": "Belo Horizonte",
-     "uf": "MG",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "Belo Horizonte, MG",
-   "scope": "brasil",
-   "workplace": "presencial",
-   "areas": [
-    "ciencia-dados"
-   ],
-   "specializations": [
-    "analise-dados"
-   ],
-   "evidence": {
-    "ciencia-dados": [
-     "ciência de dados",
-     "análise de dados",
-     "estatística",
-     "power bi",
-     "dashboards"
-    ]
-   },
-   "techs": [
-    "Power BI",
-    "Excel"
-   ],
-   "english": null,
-   "lang": "pt",
-   "stipend": null,
-   "formacao": "Requisitos e qualificaçõesRequisitos: • Cursando a partir do 3º período de Administração, Engenharia de Produção, Processos Gerenciais, Sistemas de Informação, Ciência de Dados,…",
-   "cursos": [
-    "Sistemas de Informação",
-    "Estatística",
-    "Ciência de Dados",
-    "Engenharia de Produção"
-   ],
-   "correlatos": true,
-   "deadline": "2026-12-11T02:59:00.000Z",
-   "postedAt": "2026-10-01T18:29:17.411Z",
-   "confidence": "media",
-   "review": [
-    "área inferida só pela descrição"
-   ],
-   "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-10T00:14:17.000Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 2
   },
   {
    "id": "solides:bh-remoto:939337",
@@ -1219,7 +1111,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1262,7 +1154,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1311,7 +1203,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1364,7 +1256,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1435,7 +1327,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1487,7 +1379,7 @@
    "lastSeenAt": "2026-12-11T02:46:29.197Z",
    "closedAt": null,
    "status": "aberta",
-   "missing": 1
+   "missing": 2
   },
   {
    "id": "solides:bh-remoto:960159",
@@ -1525,7 +1417,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1585,7 +1477,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1628,7 +1520,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1680,7 +1572,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1721,7 +1613,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1766,7 +1658,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1825,7 +1717,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1873,7 +1765,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1935,7 +1827,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1988,7 +1880,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2033,7 +1925,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2095,7 +1987,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2137,7 +2029,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2181,7 +2073,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2224,7 +2116,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2269,7 +2161,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2310,7 +2202,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2370,7 +2262,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2418,7 +2310,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2461,7 +2353,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2514,7 +2406,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2559,7 +2451,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2609,7 +2501,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2653,7 +2545,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2699,7 +2591,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2743,7 +2635,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2793,7 +2685,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2843,7 +2735,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2897,7 +2789,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2963,7 +2855,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3017,7 +2909,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3076,7 +2968,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3124,7 +3016,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3178,7 +3070,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3242,72 +3134,10 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
-  },
-  {
-   "id": "gupy:mg-remoto:12751168",
-   "provider": "gupy",
-   "tenant": "mg-remoto",
-   "company": "VEM SER #GENTEALGAR",
-   "title": "Estagiário(a) de Inteligência de Negócios / Business Intelligence / Analytics / IA - Marketing",
-   "url": "https://algar.gupy.io/job/eyJqb2JJZCI6MTI3NTExNjgsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
-   "kind": "vaga",
-   "places": [
-    {
-     "label": "Uberlândia, MG",
-     "city": "Uberlândia",
-     "uf": "MG",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "Uberlândia, MG",
-   "scope": "brasil",
-   "workplace": "hibrido",
-   "areas": [
-    "ciencia-dados",
-    "ia"
-   ],
-   "specializations": [
-    "analise-dados",
-    "bi"
-   ],
-   "evidence": {
-    "ciencia-dados": [
-     "business intelligence",
-     "analytics",
-     "ciência de dados",
-     "estatística",
-     "dashboards"
-    ],
-    "ia": [
-     "AI/IA"
-    ]
-   },
-   "techs": [],
-   "english": null,
-   "lang": "pt",
-   "stipend": null,
-   "formacao": "Requisitos e qualificaçõesEnsino superior em andamento, preferencialmente até o 4º período, em cursos como:Administração;Economia;Estatística;Ciência de Dados;Sistemas de…",
-   "cursos": [
-    "Ciência da Computação",
-    "Engenharia da Computação",
-    "Sistemas de Informação",
-    "Estatística",
-    "Ciência de Dados"
-   ],
-   "correlatos": true,
-   "deadline": "2026-12-20T02:59:00.000Z",
-   "postedAt": "2026-10-20T12:01:55.592Z",
-   "confidence": "alta",
-   "review": [],
-   "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-10T00:14:17.000Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 2
   },
   {
    "id": "solides:bh-remoto:938595",
@@ -3352,7 +3182,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3419,7 +3249,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3482,7 +3312,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3546,7 +3376,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3591,7 +3421,7 @@
     "título sem \"estágio\"; tipo de contratação da fonte indica estágio"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3655,7 +3485,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3714,7 +3544,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3777,7 +3607,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3835,7 +3665,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3881,7 +3711,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3947,7 +3777,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4014,7 +3844,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4077,7 +3907,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4156,7 +3986,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4228,7 +4058,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4293,7 +4123,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4344,7 +4174,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:51.283Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4395,7 +4225,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:51.283Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4456,7 +4286,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:06.098Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4505,7 +4335,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:06.098Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4559,7 +4389,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4611,7 +4441,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4672,7 +4502,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4713,7 +4543,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4755,7 +4585,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4802,58 +4632,10 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
-  },
-  {
-   "id": "greenhouse:vtex:6279873004",
-   "provider": "greenhouse",
-   "tenant": "vtex",
-   "company": "VTEX",
-   "title": "Data Intern",
-   "url": "https://job-boards.greenhouse.io/vtex/jobs/6279873004",
-   "kind": "vaga",
-   "places": [
-    {
-     "label": "São Paulo, SP",
-     "city": "São Paulo",
-     "uf": "SP",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "São Paulo, SP",
-   "scope": "brasil",
-   "workplace": "presencial",
-   "areas": [
-    "ciencia-dados"
-   ],
-   "specializations": [],
-   "evidence": {
-    "ciencia-dados": [
-     "data",
-     "statistics"
-    ]
-   },
-   "techs": [],
-   "english": {
-    "need": "requisito"
-   },
-   "lang": "en",
-   "stipend": null,
-   "formacao": "Currently enrolled in a university program, with graduation at least 1 year away.",
-   "cursos": [],
-   "correlatos": false,
-   "deadline": null,
-   "postedAt": "2026-12-03T13:58:44-05:00",
-   "confidence": "media",
-   "review": [],
-   "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-10T00:14:17.000Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 2
   },
   {
    "id": "greenhouse:wildlifestudios:8944410002",
@@ -4912,10 +4694,58 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-12T02:38:57.285Z",
+   "lastSeenAt": "2026-12-13T01:20:49.165Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
+  },
+  {
+   "id": "gupy:mg-remoto:12465115",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "Trabalhe na Mills",
+   "title": "Estágio Técnico (Plataforma Elevatória)",
+   "url": "https://mills.gupy.io/job/eyJqb2JJZCI6MTI0NjUxMTUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Uberlândia, MG",
+     "city": "Uberlândia",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Uberlândia, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "devops"
+   ],
+   "specializations": [],
+   "evidence": {
+    "devops": [
+     "plataforma"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [
+    "Engenharia de Controle e Automação"
+   ],
+   "correlatos": false,
+   "deadline": "2026-12-31T02:59:00.000Z",
+   "postedAt": "2026-09-11T16:17:44.695Z",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-08T21:28:08.103Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
+   "closedAt": "2026-12-13T01:20:49.165Z",
+   "status": "encerrada",
+   "missing": 3,
+   "closedReason": "saiu da listagem da fonte"
   },
   {
    "id": "solides:bh-remoto:943017",
@@ -4964,6 +4794,68 @@
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
    "lastSeenAt": "2026-12-07T02:42:02.274Z",
    "closedAt": "2026-12-10T00:14:17.000Z",
+   "status": "encerrada",
+   "missing": 3,
+   "closedReason": "saiu da listagem da fonte"
+  },
+  {
+   "id": "gupy:mg-remoto:12662405",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "CiX | Citizen Experience",
+   "title": "Estagiário",
+   "url": "https://cixcitizenexperience.gupy.io/job/eyJqb2JJZCI6MTI2NjI0MDUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Belo Horizonte, MG",
+     "city": "Belo Horizonte",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Belo Horizonte, MG",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "ciencia-dados"
+   ],
+   "specializations": [
+    "analise-dados"
+   ],
+   "evidence": {
+    "ciencia-dados": [
+     "ciência de dados",
+     "análise de dados",
+     "estatística",
+     "power bi",
+     "dashboards"
+    ]
+   },
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Requisitos e qualificaçõesRequisitos: • Cursando a partir do 3º período de Administração, Engenharia de Produção, Processos Gerenciais, Sistemas de Informação, Ciência de Dados,…",
+   "cursos": [
+    "Sistemas de Informação",
+    "Estatística",
+    "Ciência de Dados",
+    "Engenharia de Produção"
+   ],
+   "correlatos": true,
+   "deadline": "2026-12-11T02:59:00.000Z",
+   "postedAt": "2026-10-01T18:29:17.411Z",
+   "confidence": "media",
+   "review": [
+    "área inferida só pela descrição"
+   ],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
+   "closedAt": "2026-12-13T01:20:49.165Z",
    "status": "encerrada",
    "missing": 3,
    "closedReason": "saiu da listagem da fonte"
@@ -5065,6 +4957,118 @@
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
    "lastSeenAt": "2026-12-08T21:28:08.103Z",
    "closedAt": "2026-12-12T02:38:57.285Z",
+   "status": "encerrada",
+   "missing": 3,
+   "closedReason": "saiu da listagem da fonte"
+  },
+  {
+   "id": "gupy:mg-remoto:12751168",
+   "provider": "gupy",
+   "tenant": "mg-remoto",
+   "company": "VEM SER #GENTEALGAR",
+   "title": "Estagiário(a) de Inteligência de Negócios / Business Intelligence / Analytics / IA - Marketing",
+   "url": "https://algar.gupy.io/job/eyJqb2JJZCI6MTI3NTExNjgsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Uberlândia, MG",
+     "city": "Uberlândia",
+     "uf": "MG",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Uberlândia, MG",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [
+    "ciencia-dados",
+    "ia"
+   ],
+   "specializations": [
+    "analise-dados",
+    "bi"
+   ],
+   "evidence": {
+    "ciencia-dados": [
+     "business intelligence",
+     "analytics",
+     "ciência de dados",
+     "estatística",
+     "dashboards"
+    ],
+    "ia": [
+     "AI/IA"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Requisitos e qualificaçõesEnsino superior em andamento, preferencialmente até o 4º período, em cursos como:Administração;Economia;Estatística;Ciência de Dados;Sistemas de…",
+   "cursos": [
+    "Ciência da Computação",
+    "Engenharia da Computação",
+    "Sistemas de Informação",
+    "Estatística",
+    "Ciência de Dados"
+   ],
+   "correlatos": true,
+   "deadline": "2026-12-20T02:59:00.000Z",
+   "postedAt": "2026-10-20T12:01:55.592Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-05T20:35:42.173Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
+   "closedAt": "2026-12-13T01:20:49.165Z",
+   "status": "encerrada",
+   "missing": 3,
+   "closedReason": "saiu da listagem da fonte"
+  },
+  {
+   "id": "greenhouse:vtex:6279873004",
+   "provider": "greenhouse",
+   "tenant": "vtex",
+   "company": "VTEX",
+   "title": "Data Intern",
+   "url": "https://job-boards.greenhouse.io/vtex/jobs/6279873004",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "ciencia-dados"
+   ],
+   "specializations": [],
+   "evidence": {
+    "ciencia-dados": [
+     "data",
+     "statistics"
+    ]
+   },
+   "techs": [],
+   "english": {
+    "need": "requisito"
+   },
+   "lang": "en",
+   "stipend": null,
+   "formacao": "Currently enrolled in a university program, with graduation at least 1 year away.",
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-12-03T13:58:44-05:00",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T15:35:32.748Z",
+   "lastSeenAt": "2026-12-10T00:14:17.000Z",
+   "closedAt": "2026-12-13T01:20:49.165Z",
    "status": "encerrada",
    "missing": 3,
    "closedReason": "saiu da listagem da fonte"
