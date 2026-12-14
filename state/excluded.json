@@ -14,13 +14,6 @@
   "reason": "área não técnica no título (\"atendimento\")"
  },
  {
-  "id": "gupy:mg-remoto:12994387",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio | Compliance",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"compliance\")"
- },
- {
   "id": "gupy:mg-remoto:12808533",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência - Teófilo Otoni / MG",
@@ -3150,13 +3143,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:12986381",
-  "company": "Programa de inicio de carreira Pharlab - Semeando Talentos",
-  "title": "Estágio Pharlab - Áreas Administrativas",
-  "location": "Lagoa da Prata, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:12952350",
   "company": "Programas de Entrada Usiminas",
   "title": "Programa de Estágio Superior | Belo Horizonte/MG 1.2027",
@@ -4035,13 +4021,6 @@
   "id": "gupy:mg-remoto:12679792",
   "company": "Tambasa Atacadistas",
   "title": "ESTÁGIO - LOGÍSTICA G2",
-  "location": "Contagem, Minas Gerais",
-  "reason": "área não técnica no título (\"logística\")"
- },
- {
-  "id": "gupy:mg-remoto:12724768",
-  "company": "Tambasa Atacadistas",
-  "title": "ESTÁGIO - TI LOGÍSTICA",
   "location": "Contagem, Minas Gerais",
   "reason": "área não técnica no título (\"logística\")"
  },

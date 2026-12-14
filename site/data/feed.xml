@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-13T01:20:49.165Z</updated>
+  <updated>2026-12-14T01:10:51.847Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
   <entry>
@@ -181,13 +181,6 @@
     <summary>Belo Horizonte, MG · Inteligência Artificial, Desenvolvimento de Software e Web · Python, JavaScript, HTML/CSS, C#, PHP, SQL</summary>
   </entry>
   <entry>
-    <title>Estágio em Infraestrutura — Grupo Consciência</title>
-    <id>urn:nexora:solides:bh-remoto:961795</id>
-    <link href="https://grupoconsciencia.vagas.solides.com.br/vaga/961795?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Botucatu, SP · Cloud Computing</summary>
-  </entry>
-  <entry>
     <title>Estágio em Suporte TI — Grupo Fácil</title>
     <id>urn:nexora:solides:bh-remoto:960159</id>
     <link href="https://grupofacil.vagas.solides.com.br/vaga/960159?applicationSource=solides-mcp"/>
@@ -352,6 +345,13 @@
     <title>Estágio Processos Administrativos (Tecnologia da Informação) — Santa Casa BH</title>
     <id>urn:nexora:gupy:mg-remoto:12840155</id>
     <link href="https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI4NDAxNTUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>Programa de Estágio Samarco — SELPE GENTE &amp; GESTÃO</title>
+    <id>urn:nexora:gupy:mg-remoto:12725953</id>
+    <link href="https://selpe.gupy.io/job/eyJqb2JJZCI6MTI3MjU5NTMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Belo Horizonte, MG</summary>
   </entry>
