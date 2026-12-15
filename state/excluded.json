@@ -42,6 +42,13 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "gupy:mg-remoto:13028713",
+  "company": "#QueroSerMercantil",
+  "title": "Estágio em Agência | Montes Claros / MG | PA Rua Padre Augusto",
+  "location": "Montes Claros, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12996532",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | São João Del Rei / MG",
@@ -207,13 +214,6 @@
   "company": "Ambev",
   "title": "ESTAGIARIO (A) II",
   "location": "Extrema, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:11989840",
-  "company": "Amcham Carreiras",
-  "title": "Estágio - Belo Horizonte",
-  "location": "Nova Lima, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
@@ -462,25 +462,18 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "gupy:mg-remoto:13027011",
+  "company": "Belgo Arames",
+  "title": "Estagiário de Vendas - Setor do Agronegócio",
+  "location": "Contagem, Minas Gerais",
+  "reason": "área não técnica no título (\"vendas\")"
+ },
+ {
   "id": "gupy:mg-remoto:12803526",
   "company": "Belgo Arames",
   "title": "Estagiário(a) de Projetos Elétricos",
   "location": "Itaúna, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12532338",
-  "company": "Belgo Arames",
-  "title": "Estágio Administrativo - Área da Comunicação",
-  "location": "Contagem, Minas Gerais",
-  "reason": "área não técnica no título (\"comunicação\")"
- },
- {
-  "id": "gupy:mg-remoto:12617457",
-  "company": "Belgo Arames",
-  "title": "Estágio Técnico Administrativo - Área da Manutenção Civil",
-  "location": "Contagem, Minas Gerais",
-  "reason": "área não técnica no título (\"civil\")"
  },
  {
   "id": "solides:bh-remoto:754097",
@@ -616,16 +609,16 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "smartrecruiters:BoschGroup:744000166212680",
+  "id": "smartrecruiters:BoschGroup:744000167033099",
   "company": "Bosch",
-  "title": "ESTÁGIO SUPERIOR - SOROCABA (36480) ",
+  "title": "ESTÁGIO SUPERIOR COMUNICAÇÃO INTERNA - SOROCABA (36845) ",
   "location": "Sorocaba, SP",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
+  "reason": "área não técnica no título (\"comunicação\")"
  },
  {
-  "id": "smartrecruiters:BoschGroup:744000166211275",
+  "id": "smartrecruiters:BoschGroup:744000167033129",
   "company": "Bosch",
-  "title": "ESTÁGIO SUPERIOR - SOROCABA (36845) ",
+  "title": "ESTÁGIO SUPERIOR ENGENHARIA - SOROCABA (36480) ",
   "location": "Sorocaba, SP",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
@@ -635,13 +628,6 @@
   "title": "VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PcD) - ESTÁGIO SUPERIOR - ADMINISTRATIVO - GESTÃO DE DESPESAS DE VIAGENS ",
   "location": "Campinas, SP",
   "reason": "área não técnica no título (\"administrativo\")"
- },
- {
-  "id": "gupy:mg-remoto:12729052",
-  "company": "Brasil PCH S.A.",
-  "title": "Estagiário(a) de Direito - Jurídico Interno",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"jurídico\")"
  },
  {
   "id": "greenhouse:brex:8936631002",
@@ -833,13 +819,6 @@
   "reason": "área não técnica no título (\"farmácia\")"
  },
  {
-  "id": "solides:bh-remoto:964531",
-  "company": "CHIPUS MICROELETRONICA S.A.",
-  "title": "Estagiário - Projetos de Circuitos Integrados Digitais",
-  "location": "Florianópolis/SC",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13003606",
   "company": "CIEE - Centro de Integração Empresa-Escola",
   "title": "Estagiário(a) - Central de Operações",
@@ -936,13 +915,6 @@
   "title": "Estagiário(a) de Marketing e Vendas",
   "location": "Brasil",
   "reason": "área não técnica no título (\"marketing\")"
- },
- {
-  "id": "smartrecruiters:Continental:744000153791821",
-  "company": "Continental",
-  "title": "Estágio eCommerce e Transformação Digital",
-  "location": "Jundiaí, SP",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "smartrecruiters:Continental:744000166237447",
@@ -1344,14 +1316,14 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
-  "id": "solides:bh-remoto:963469",
+  "id": "solides:bh-remoto:963416",
   "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
   "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
   "location": "Volta Redonda/RJ",
   "reason": "área não técnica no título (\"comercial\")"
  },
  {
-  "id": "solides:bh-remoto:963416",
+  "id": "solides:bh-remoto:963469",
   "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
   "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
   "location": "Volta Redonda/RJ",
@@ -1391,13 +1363,6 @@
   "title": "Estágio de tênis - GESP",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12954314",
-  "company": "Estante Mágica",
-  "title": "Estágio em Pré-Vendas / Comercial (100% Remoto)",
-  "location": "Brasil",
-  "reason": "área não técnica no título (\"vendas\")"
  },
  {
   "id": "gupy:mg-remoto:12887967",
@@ -1687,10 +1652,38 @@
   "reason": "área não técnica no título (\"qualidade\")"
  },
  {
+  "id": "gupy:mg-remoto:13026968",
+  "company": "GRUPO MINAS VERDE",
+  "title": "Estagiário de Estoque - Piumhi/MG - Vaga também para PcD",
+  "location": "Piumhi, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12990301",
   "company": "GRUPO MINAS VERDE",
   "title": "Estagiário de Inteligência de Mercado - Lavras MG - Vaga também para PcD",
   "location": "Lavras, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:12919518",
+  "company": "Grupo Orizonti",
+  "title": "ESTAGIARIO - AMBULATORIO DE ONCOLOGIA",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:12919513",
+  "company": "Grupo Orizonti",
+  "title": "ESTAGIARIO - AMBULATORIO DE ONCOLOGIA",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:12989206",
+  "company": "Grupo Orizonti",
+  "title": "ESTAGIARIO - BREAST CENTER - CASA DELAS",
+  "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
@@ -1699,6 +1692,13 @@
   "title": "ESTAGIARIO - FARMÁCIA CLINICA",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"farmácia\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12986819",
+  "company": "Grupo Orizonti",
+  "title": "ESTAGIARIO - MEDICINA NUCLEAR",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"medicina\")"
  },
  {
   "id": "gupy:mg-remoto:12958387",
@@ -1960,13 +1960,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12867911",
-  "company": "Hospital Metropolitano Dr. Célio de Castro",
-  "title": "Estagiário(a) - Comunicação",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"comunicação\")"
- },
- {
   "id": "gupy:mg-remoto:12999583",
   "company": "Hospital São Francisco",
   "title": "Estagiário -CTI I - unidade Concórdia",
@@ -2000,13 +1993,6 @@
   "title": "Estágio em Engenharia Clinica - Unidade Concódia",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "solides:bh-remoto:955974",
-  "company": "HUB FORMATURAS CX LTDA",
-  "title": "Estagiário(a) de Social Media",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"social media\")"
  },
  {
   "id": "solides:bh-remoto:139726",
@@ -2247,6 +2233,13 @@
   "reason": "área não técnica no título (\"customer experience\")"
  },
  {
+  "id": "greenhouse:inter:4759964005",
+  "company": "Inter",
+  "title": "INTERN | ONBOARDING OPERATIONS BR MG",
+  "location": "Belo Horizonte, MG",
+  "reason": "área não técnica no título (\"operations\")"
+ },
+ {
   "id": "greenhouse:inter:4731335005",
   "company": "Inter",
   "title": "INTERN | RISK - STRATEGY & GIR MG",
@@ -2448,6 +2441,20 @@
   "title": "Estágio em Direito (Petições)",
   "location": "Brasília/DF",
   "reason": "área não técnica no título (\"direito\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13025826",
+  "company": "Mercedes-Benz Caminhões & Ônibus",
+  "title": "PROGRAMA DE ESTÁGIO 2027 - JUIZ DE FORA",
+  "location": "Juiz de Fora, Minas Gerais",
+  "reason": "programa sem sinal de tecnologia (portal aberto)"
+ },
+ {
+  "id": "gupy:mg-remoto:12549037",
+  "company": "Metrô BH | Grupo Comporte",
+  "title": "Estágio em Engenharia Elétrica",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"elétrica\")"
  },
  {
   "id": "solides:bh-remoto:220372",
@@ -2947,18 +2954,11 @@
   "reason": "área não técnica no título (\"design gráfico\")"
  },
  {
-  "id": "gupy:mg-remoto:12951249",
+  "id": "gupy:mg-remoto:12951389",
   "company": "Pif Paf Alimentos Estágio",
-  "title": "Estagiário(a) de Operações de Folha",
-  "location": "Visconde do Rio Branco, Minas Gerais",
-  "reason": "área não técnica no título (\"operações\")"
- },
- {
-  "id": "gupy:mg-remoto:12951433",
-  "company": "Pif Paf Alimentos Estágio",
-  "title": "Estagiário(a) em Garantia da Qualidade",
-  "location": "Visconde do Rio Branco, Minas Gerais",
-  "reason": "área não técnica no título (\"qualidade\")"
+  "title": "Estagiário(a) de Produção de Campo",
+  "location": "Patrocínio, Minas Gerais",
+  "reason": "área não técnica no título (\"produção\")"
  },
  {
   "id": "solides:bh-remoto:881080",
@@ -2998,7 +2998,7 @@
  {
   "id": "solides:bh-remoto:849364",
   "company": "PRIX CONSTRUTORA LTDA",
-  "title": "ESTAGIÁRIO DE ENGENHARIA - OBRA | BH, EXCLUSIVE BON VIVANT 39",
+  "title": "ESTAGIÁRIO DE ENGENHARIA - OBRA | BH, SANTA AMÉLIA",
   "location": "Belo Horizonte/MG",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
@@ -3071,13 +3071,6 @@
   "title": "VITTA | PROGRAMA ESCALADA - ESTÁGIO EM ENGENHARIA CIVIL",
   "location": "Uberaba, Minas Gerais",
   "reason": "área não técnica no título (\"civil\")"
- },
- {
-  "id": "gupy:mg-remoto:12802946",
-  "company": "Programa de Estágio MRV&CO",
-  "title": "Programa de Estágio | Residencial Inconfidentes - Juiz de Fora/MG",
-  "location": "Juiz de Fora, Minas Gerais",
-  "reason": "programa sem sinal de tecnologia (portal aberto)"
  },
  {
   "id": "gupy:mg-remoto:12871550",
@@ -3584,6 +3577,13 @@
   "reason": "área não técnica no título (\"suprimentos\")"
  },
  {
+  "id": "gupy:mg-remoto:12971620",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior- Gerência da Qualidade",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"qualidade\")"
+ },
+ {
   "id": "gupy:mg-remoto:12928591",
   "company": "Santa Marcelina Educação",
   "title": "Estagiário - Letras",
@@ -3822,13 +3822,6 @@
   "reason": "área não técnica no título (\"comunicação\")"
  },
  {
-  "id": "solides:bh-remoto:875032",
-  "company": "SMX LOGISTICS TRANSPORTES INTERNACIONAIS LTDA",
-  "title": "BANCO DE TALENTOS",
-  "location": "Balneário Camboriú/SC",
-  "reason": "programa sem sinal de tecnologia (portal aberto)"
- },
- {
   "id": "solides:bh-remoto:965977",
   "company": "SOCIEDADE INTELIGÊNCIA E CORAÇÃO",
   "title": "ESTÁGIO - SERVIÇO SOCIAL",
@@ -3966,6 +3959,13 @@
   "company": "Soul Malls",
   "title": "Estagiário (a) de Marketing - Anchieta Garden Shopping",
   "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"marketing\")"
+ },
+ {
+  "id": "lever:starkbank:0241233f-71bb-4beb-a32f-0cd9199e3e6c",
+  "company": "Stark Bank",
+  "title": "Estagiário(a) de Marketing",
+  "location": "São Paulo, SP",
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
@@ -4249,11 +4249,11 @@
   "reason": "área não técnica no título (\"consultoria\")"
  },
  {
-  "id": "gupy:mg-remoto:12707858",
+  "id": "gupy:mg-remoto:12999608",
   "company": "VLI - portal de vagas externas",
-  "title": "325438 - ESTAGIARIA SUPERIOR 6H - EXCLUSIVA MULHER",
+  "title": "328631 - ESTAGIARIA SUPERIOR 6H - FISCAL E TRIBUTARIA - EXCLUSIVA MULHER",
   "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
+  "reason": "área não técnica no título (\"fiscal\")"
  },
  {
   "id": "gupy:mg-remoto:12979665",
