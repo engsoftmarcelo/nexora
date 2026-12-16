@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-16T04:26:06.231Z</updated>
+  <updated>2026-12-16T19:31:49.365Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
+  <entry>
+    <title>VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PcD) - ESTÁGIO SUPERIOR - TECH (36823/36818) — Bosch</title>
+    <id>urn:nexora:smartrecruiters:BoschGroup:744000167506314</id>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000167506314-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech-36823-36818-"/>
+    <updated>2026-12-16T19:31:49.365Z</updated>
+    <summary>Campinas, SP · Power BI, Excel</summary>
+  </entry>
+  <entry>
+    <title>Estagiário de Desenvolvimento (Front-end e Full Stack) — ECCOX SOFTWARE S.A.</title>
+    <id>urn:nexora:solides:bh-remoto:966097</id>
+    <link href="https://eccox.vagas.solides.com.br/vaga/966097?applicationSource=solides-mcp"/>
+    <updated>2026-12-16T19:31:49.365Z</updated>
+    <summary>Barueri, SP · Desenvolvimento de Software e Web</summary>
+  </entry>
   <entry>
     <title>Estágio Regular em SRE | Equipe GoldenBridge - BTG Pactual. — BTG Pactual</title>
     <id>urn:nexora:greenhouse:btgpactual:6213032004</id>
@@ -13,7 +27,7 @@
     <summary>São Paulo, SP · DevOps e Confiabilidade · Python</summary>
   </entry>
   <entry>
-    <title>Estágio em Suporte de TI - CTIC — Inatel</title>
+    <title>CTIC - Estágio em Suporte de TI — Inatel</title>
     <id>urn:nexora:gupy:mg-remoto:12966739</id>
     <link href="https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5NjY3MzksInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
     <updated>2026-12-16T04:26:06.231Z</updated>
@@ -340,19 +354,5 @@
     <link href="https://programadeestagiosantacasabh.gupy.io/job/eyJqb2JJZCI6MTI4MDgzMjMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Belo Horizonte, MG · Cloud Computing</summary>
-  </entry>
-  <entry>
-    <title>Programa de Estágio Superior | Ipatinga/MG 1.2027 — Programas de Entrada Usiminas</title>
-    <id>urn:nexora:gupy:mg-remoto:12952380</id>
-    <link href="https://programasdeentradausiminas.gupy.io/job/eyJqb2JJZCI6MTI5NTIzODAsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Ipatinga, MG</summary>
-  </entry>
-  <entry>
-    <title>Estagiário Google Cloud e Workspace (EXCLUSIVO PROGRAMA JOB FAIR) — Qi Network Soluções Tecnologicas Ltda</title>
-    <id>urn:nexora:solides:bh-remoto:953586</id>
-    <link href="https://qinetwork.vagas.solides.com.br/vaga/953586?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Florianópolis, SC · Cloud Computing · GCP</summary>
   </entry>
 </feed>
