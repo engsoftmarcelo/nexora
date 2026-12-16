@@ -2,9 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-15T06:52:04.841Z</updated>
+  <updated>2026-12-16T04:26:06.231Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
+  <entry>
+    <title>Estágio Regular em SRE | Equipe GoldenBridge - BTG Pactual. — BTG Pactual</title>
+    <id>urn:nexora:greenhouse:btgpactual:6213032004</id>
+    <link href="https://carreiras.btgpactual.com/vagas?gh_jid=6213032004"/>
+    <updated>2026-12-16T04:26:06.231Z</updated>
+    <summary>São Paulo, SP · DevOps e Confiabilidade · Python</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Suporte de TI - CTIC — Inatel</title>
+    <id>urn:nexora:gupy:mg-remoto:12966739</id>
+    <link href="https://inatel.gupy.io/job/eyJqb2JJZCI6MTI5NjY3MzksInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-16T04:26:06.231Z</updated>
+    <summary>Santa Rita do Sapucaí, MG · Sustentação e Integrações · Linux</summary>
+  </entry>
+  <entry>
+    <title>PDI HW/FW - Estágio em Desenvolvimento de Hardware/Software Embarcado (Não Remunerado) — Inatel</title>
+    <id>urn:nexora:gupy:mg-remoto:13008460</id>
+    <link href="https://inatel.gupy.io/job/eyJqb2JJZCI6MTMwMDg0NjAsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-16T04:26:06.231Z</updated>
+    <summary>Santa Rita do Sapucaí, MG · Sistemas Embarcados e IoT, Desenvolvimento de Software e Web · C++, Excel</summary>
+  </entry>
   <entry>
     <title>Programa de Estágio Tecnosulfur 2027 | P&amp;D e Manutenção (PCM) — Tecnosulfur LTDA</title>
     <id>urn:nexora:gupy:mg-remoto:13018795</id>
@@ -333,26 +354,5 @@
     <link href="https://qinetwork.vagas.solides.com.br/vaga/953586?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Florianópolis, SC · Cloud Computing · GCP</summary>
-  </entry>
-  <entry>
-    <title>ESTAGIARIO EM DESENVOLVIMENTO - BELO HORIZONTE — QUALITY COACH QUALIDADE E GESTAO LTDA</title>
-    <id>urn:nexora:solides:bh-remoto:955156</id>
-    <link href="https://vgx.vagas.solides.com.br/vaga/955156?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Web Designer — RHBH GESTAO DE PESSOAS LTDA</title>
-    <id>urn:nexora:solides:bh-remoto:895912</id>
-    <link href="https://rhbh.vagas.solides.com.br/vaga/895912?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web · Figma</summary>
-  </entry>
-  <entry>
-    <title>Estágio Processos Administrativos (Tecnologia da Informação) — Santa Casa BH</title>
-    <id>urn:nexora:gupy:mg-remoto:12840155</id>
-    <link href="https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI4NDAxNTUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG</summary>
   </entry>
 </feed>
