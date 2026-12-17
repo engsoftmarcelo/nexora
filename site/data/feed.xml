@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-17T01:49:55.905Z</updated>
+  <updated>2026-12-17T15:54:14.943Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
   <entry>
@@ -60,34 +60,6 @@
     <link href="https://waycarbon.gupy.io/job/eyJqb2JJZCI6MTI5MjQxNzMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
     <updated>2026-12-11T02:46:29.197Z</updated>
     <summary>Brasil · Qualidade e Testes, Desenvolvimento de Software e Web · Python, JavaScript, TypeScript, SQL, Git, CI/CD</summary>
-  </entry>
-  <entry>
-    <title>VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PcD) - ESTÁGIO SUPERIOR - TECH (36823/36818) — Bosch</title>
-    <id>urn:nexora:smartrecruiters:BoschGroup:744000166216769</id>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166216769-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech-36823-36818-"/>
-    <updated>2026-12-10T00:14:17.000Z</updated>
-    <summary>Campinas, SP · Power BI, Excel</summary>
-  </entry>
-  <entry>
-    <title>PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS TECH — Bosch</title>
-    <id>urn:nexora:smartrecruiters:BoschGroup:744000166211921</id>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166211921-programa-de-estagio-superior-fevereiro-2027-areas-tech"/>
-    <updated>2026-12-10T00:14:17.000Z</updated>
-    <summary>Campinas, SP · Power BI, Excel</summary>
-  </entry>
-  <entry>
-    <title>PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS ADMINISTRATIVAS — Bosch</title>
-    <id>urn:nexora:smartrecruiters:BoschGroup:744000166212239</id>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166212239-programa-de-estagio-superior-fevereiro-2027-areas-administrativas"/>
-    <updated>2026-12-10T00:14:17.000Z</updated>
-    <summary>Campinas, SP · Power BI, Excel</summary>
-  </entry>
-  <entry>
-    <title>PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS EM ENGENHARIA — Bosch</title>
-    <id>urn:nexora:smartrecruiters:BoschGroup:744000166211900</id>
-    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000166211900-programa-de-estagio-superior-fevereiro-2027-areas-em-engenharia-"/>
-    <updated>2026-12-10T00:14:17.000Z</updated>
-    <summary>Campinas, SP · Power BI, Excel</summary>
   </entry>
   <entry>
     <title>PDI SW - Estágio em Desenvolvimento de Software — Inatel</title>
@@ -354,5 +326,33 @@
     <link href="https://qinetwork.vagas.solides.com.br/vaga/953586?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Florianópolis, SC · Cloud Computing · GCP</summary>
+  </entry>
+  <entry>
+    <title>ESTAGIARIO EM DESENVOLVIMENTO - BELO HORIZONTE — QUALITY COACH QUALIDADE E GESTAO LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:955156</id>
+    <link href="https://vgx.vagas.solides.com.br/vaga/955156?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web</summary>
+  </entry>
+  <entry>
+    <title>Estágio em Web Designer — RHBH GESTAO DE PESSOAS LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:895912</id>
+    <link href="https://rhbh.vagas.solides.com.br/vaga/895912?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web · Figma</summary>
+  </entry>
+  <entry>
+    <title>Estágio Processos Administrativos (Tecnologia da Informação) — Santa Casa BH</title>
+    <id>urn:nexora:gupy:mg-remoto:12840155</id>
+    <link href="https://santacasabh.gupy.io/job/eyJqb2JJZCI6MTI4NDAxNTUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
+  </entry>
+  <entry>
+    <title>Estágio TI — SEMEAR TECH</title>
+    <id>urn:nexora:solides:bh-remoto:725758</id>
+    <link href="https://.solides.jobs/vacancies/725758?origem=portal"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Belo Horizonte, MG</summary>
   </entry>
 </feed>

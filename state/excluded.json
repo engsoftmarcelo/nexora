@@ -210,6 +210,13 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "gupy:mg-remoto:12843093",
+  "company": "Ambev",
+  "title": "Estagiário/Estagiária I Cervejaria Sete Lagoas",
+  "location": "Sete Lagoas, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:13009038",
   "company": "AMG BRASIL Programa de Estágio",
   "title": "ESTAGIÁRIO QUÍMICOS",
@@ -364,13 +371,6 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
-  "id": "solides:bh-remoto:962360",
-  "company": "Atton Park Log",
-  "title": "Estagiario Engenharia",
-  "location": "Belo Horizonte/MG",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "solides:bh-remoto:948518",
   "company": "AUTOMATON INTEGRAÇÃO DE SISTEMAS LTDA",
   "title": "Estagiário de Mecânica",
@@ -462,9 +462,9 @@
   "reason": "área não técnica no título (\"vendas\")"
  },
  {
-  "id": "gupy:mg-remoto:12803526",
+  "id": "gupy:mg-remoto:13047900",
   "company": "Belgo Arames",
-  "title": "Estagiário(a) de Projetos Elétricos",
+  "title": "Estagiário(a) de Processos",
   "location": "Itaúna, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
@@ -721,13 +721,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:12941950",
-  "company": "Carreira Médica na Afya",
-  "title": "Programa Jovens Médicos Inovadores e Pesquisadores 2027 (DASA & AFYA)",
-  "location": "Brasil",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "solides:bh-remoto:861427",
   "company": "Cartão de Todos Barreiro",
   "title": "Estagiario atendimento",
@@ -838,6 +831,13 @@
   "title": "Estagiário (a) Engenharia em Gestão de Obras | Nareli Engenharia",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"obras\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13044051",
+  "company": "Coco Bambu",
+  "title": "Estágio - Auxiliar Administrativo - Coco Bambu Juiz de Fora",
+  "location": "Juiz de Fora, Minas Gerais",
+  "reason": "área não técnica no título (\"administrativo\")"
  },
  {
   "id": "gupy:mg-remoto:12850954",
@@ -971,6 +971,13 @@
   "title": "Banco de Talentos — Darwin Seguros",
   "location": "São Paulo/SP",
   "reason": "área não técnica no título (\"seguros\")"
+ },
+ {
+  "id": "solides:bh-remoto:968312",
+  "company": "DE MARCHI MINAS COMERCIO DE ALIMENTOS LTDA",
+  "title": "VENDEDOR TELEVENDAS",
+  "location": "Contagem/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "solides:bh-remoto:942731",
@@ -1624,6 +1631,20 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "gupy:mg-remoto:13039094",
+  "company": "Grupo Orizonti",
+  "title": "ESTAGIARIO - FARMÁCIA CLINICA",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"farmácia\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13039093",
+  "company": "Grupo Orizonti",
+  "title": "ESTAGIARIO - FARMÁCIA CLINICA",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"farmácia\")"
+ },
+ {
   "id": "gupy:mg-remoto:12937383",
   "company": "Grupo Orizonti",
   "title": "ESTAGIARIO - FARMÁCIA CLINICA",
@@ -2168,13 +2189,6 @@
   "title": "INTERN | WHOLESALE COMMERCIAL STRATEGY MG",
   "location": "Belo Horizonte, MG",
   "reason": "área não técnica no título (\"strategy\")"
- },
- {
-  "id": "solides:bh-remoto:959766",
-  "company": "INTERNI SISTEMAS AUTOMOTIVOS S/A",
-  "title": "ESTAGIARIO DP",
-  "location": "Betim/MG",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "solides:bh-remoto:890316",
@@ -3085,6 +3099,13 @@
   "title": "Estágio Nível Superior em Enfermagem - Núcleo de Segurança do Paciente",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"enfermagem\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12986381",
+  "company": "Programa de inicio de carreira Pharlab - Semeando Talentos",
+  "title": "Estágio Pharlab - Áreas Administrativas",
+  "location": "Lagoa da Prata, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:12952350",
@@ -4170,6 +4191,13 @@
   "title": "Estágio em Direito | Contencioso de Volume",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"direito\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13046857",
+  "company": "VIC ENGENHARIA",
+  "title": "Estagiario de Inteligência de Vendas",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"vendas\")"
  },
  {
   "id": "solides:bh-remoto:954514",

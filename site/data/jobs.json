@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:49:55.905Z",
+ "generatedAt": "2026-12-17T15:54:14.943Z",
  "rulesVersion": "2026-12-05.2",
  "taxonomyVersion": "1.0",
  "postings": [
@@ -50,7 +50,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-16T19:31:49.365Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -103,7 +103,7 @@
    "lastSeenAt": "2026-12-17T01:49:55.905Z",
    "closedAt": null,
    "status": "aberta",
-   "missing": 0
+   "missing": 1
   },
   {
    "id": "greenhouse:btgpactual:6213032004",
@@ -153,7 +153,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-16T04:26:06.231Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -205,7 +205,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-16T04:26:06.231Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -268,7 +268,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-16T04:26:06.231Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -321,7 +321,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-15T06:52:04.841Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -374,7 +374,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-11T02:46:29.197Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -451,206 +451,10 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-11T02:46:29.197Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000166216769",
-   "provider": "smartrecruiters",
-   "tenant": "BoschGroup",
-   "company": "Bosch",
-   "title": "VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PcD) - ESTÁGIO SUPERIOR - TECH (36823/36818)",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166216769-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech-36823-36818-",
-   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166216769-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech-36823-36818-?oga=true",
-   "kind": "vaga",
-   "places": [
-    {
-     "label": "Campinas, SP",
-     "city": "Campinas",
-     "uf": "SP",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "Campinas, SP",
-   "scope": "brasil",
-   "workplace": "hibrido",
-   "areas": [],
-   "specializations": [],
-   "evidence": {},
-   "techs": [
-    "Power BI",
-    "Excel"
-   ],
-   "english": {
-    "need": "desejavel",
-    "level": "fluente"
-   },
-   "lang": "pt",
-   "stipend": null,
-   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
-   "cursos": [
-    "Ciência da Computação",
-    "Engenharia da Computação",
-    "Sistemas de Informação"
-   ],
-   "correlatos": true,
-   "deadline": null,
-   "postedAt": "2026-12-09T12:30:45.206Z",
-   "confidence": "media",
-   "review": [
-    "área não identificada"
-   ],
-   "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-16T04:26:06.231Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 2
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000166211921",
-   "provider": "smartrecruiters",
-   "tenant": "BoschGroup",
-   "company": "Bosch",
-   "title": "PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS TECH",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166211921-programa-de-estagio-superior-fevereiro-2027-areas-tech",
-   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166211921-programa-de-estagio-superior-fevereiro-2027-areas-tech?oga=true",
-   "kind": "programa",
-   "places": [
-    {
-     "label": "Campinas, SP",
-     "city": "Campinas",
-     "uf": "SP",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "Campinas, SP",
-   "scope": "brasil",
-   "workplace": "hibrido",
-   "areas": [],
-   "specializations": [],
-   "evidence": {},
-   "techs": [
-    "Power BI",
-    "Excel"
-   ],
-   "english": {
-    "need": "desejavel",
-    "level": "fluente"
-   },
-   "lang": "pt",
-   "stipend": null,
-   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
-   "cursos": [],
-   "correlatos": true,
-   "deadline": null,
-   "postedAt": "2026-12-09T12:05:07.871Z",
-   "confidence": "media",
-   "review": [
-    "área não identificada"
-   ],
-   "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-16T04:26:06.231Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 2
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000166212239",
-   "provider": "smartrecruiters",
-   "tenant": "BoschGroup",
-   "company": "Bosch",
-   "title": "PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS ADMINISTRATIVAS",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166212239-programa-de-estagio-superior-fevereiro-2027-areas-administrativas",
-   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166212239-programa-de-estagio-superior-fevereiro-2027-areas-administrativas?oga=true",
-   "kind": "programa",
-   "places": [
-    {
-     "label": "Campinas, SP",
-     "city": "Campinas",
-     "uf": "SP",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "Campinas, SP",
-   "scope": "brasil",
-   "workplace": "hibrido",
-   "areas": [],
-   "specializations": [],
-   "evidence": {},
-   "techs": [
-    "Power BI",
-    "Excel"
-   ],
-   "english": {
-    "need": "desejavel",
-    "level": "fluente"
-   },
-   "lang": "pt",
-   "stipend": null,
-   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
-   "cursos": [],
-   "correlatos": true,
-   "deadline": null,
-   "postedAt": "2026-12-09T12:02:26.332Z",
-   "confidence": "baixa",
-   "review": [
-    "programa sem área definida"
-   ],
-   "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-16T04:26:06.231Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 2
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000166211900",
-   "provider": "smartrecruiters",
-   "tenant": "BoschGroup",
-   "company": "Bosch",
-   "title": "PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS EM ENGENHARIA",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166211900-programa-de-estagio-superior-fevereiro-2027-areas-em-engenharia-",
-   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166211900-programa-de-estagio-superior-fevereiro-2027-areas-em-engenharia-?oga=true",
-   "kind": "programa",
-   "places": [
-    {
-     "label": "Campinas, SP",
-     "city": "Campinas",
-     "uf": "SP",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "Campinas, SP",
-   "scope": "brasil",
-   "workplace": "hibrido",
-   "areas": [],
-   "specializations": [],
-   "evidence": {},
-   "techs": [
-    "Power BI",
-    "Excel"
-   ],
-   "english": {
-    "need": "desejavel",
-    "level": "fluente"
-   },
-   "lang": "pt",
-   "stipend": null,
-   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
-   "cursos": [],
-   "correlatos": false,
-   "deadline": null,
-   "postedAt": "2026-12-09T12:01:33.456Z",
-   "confidence": "baixa",
-   "review": [
-    "programa sem área definida"
-   ],
-   "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-16T04:26:06.231Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 2
   },
   {
    "id": "gupy:mg-remoto:12930760",
@@ -711,7 +515,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -769,7 +573,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -836,7 +640,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -882,7 +686,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -940,7 +744,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -988,7 +792,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1038,7 +842,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1088,7 +892,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1139,7 +943,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1180,7 +984,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1221,7 +1025,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1270,7 +1074,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1323,7 +1127,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1371,7 +1175,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1414,7 +1218,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1463,7 +1267,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1516,7 +1320,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1590,7 +1394,7 @@
    "lastSeenAt": "2026-12-17T01:49:55.905Z",
    "closedAt": null,
    "status": "aberta",
-   "missing": 0
+   "missing": 1
   },
   {
    "id": "solides:bh-remoto:960159",
@@ -1628,7 +1432,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1688,7 +1492,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1731,7 +1535,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1783,7 +1587,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1824,7 +1628,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1869,7 +1673,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1928,7 +1732,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1976,7 +1780,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2029,7 +1833,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2074,7 +1878,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2136,7 +1940,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2178,7 +1982,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2222,7 +2026,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2265,7 +2069,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2310,7 +2114,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2351,7 +2155,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2411,7 +2215,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2459,7 +2263,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2502,7 +2306,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2555,7 +2359,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2600,7 +2404,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2650,7 +2454,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2694,7 +2498,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2738,7 +2542,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2788,7 +2592,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2838,7 +2642,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2892,7 +2696,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2958,7 +2762,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3012,7 +2816,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3071,7 +2875,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3119,7 +2923,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3173,7 +2977,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3237,7 +3041,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3285,7 +3089,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3352,7 +3156,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3415,7 +3219,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3479,7 +3283,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3524,7 +3328,7 @@
     "título sem \"estágio\"; tipo de contratação da fonte indica estágio"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3588,7 +3392,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3651,7 +3455,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3710,7 +3514,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3768,7 +3572,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3814,7 +3618,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3880,7 +3684,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3947,7 +3751,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4010,7 +3814,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4089,7 +3893,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4161,7 +3965,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4226,7 +4030,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4277,7 +4081,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:51.283Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4328,7 +4132,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:51.283Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4389,7 +4193,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:06.098Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4438,7 +4242,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:06.098Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4492,62 +4296,10 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000160701744",
-   "provider": "smartrecruiters",
-   "tenant": "BoschGroup",
-   "company": "Bosch",
-   "title": "VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PcD) - ESTÁGIO SUPERIOR - TECH",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160701744-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech",
-   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000160701744-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech?oga=true",
-   "kind": "vaga",
-   "places": [
-    {
-     "label": "Campinas, SP",
-     "city": "Campinas",
-     "uf": "SP",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "Campinas, SP",
-   "scope": "brasil",
-   "workplace": "hibrido",
-   "areas": [],
-   "specializations": [],
-   "evidence": {},
-   "techs": [
-    "Power BI",
-    "Excel"
-   ],
-   "english": {
-    "need": "desejavel",
-    "level": "fluente"
-   },
-   "lang": "pt",
-   "stipend": null,
-   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Julho/2028.",
-   "cursos": [
-    "Ciência da Computação",
-    "Engenharia da Computação",
-    "Sistemas de Informação"
-   ],
-   "correlatos": true,
-   "deadline": null,
-   "postedAt": "2026-11-09T19:29:40.161Z",
-   "confidence": "media",
-   "review": [
-    "área não identificada"
-   ],
-   "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-16T04:26:06.231Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 2
   },
   {
    "id": "greenhouse:brex:8935242002",
@@ -4605,7 +4357,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4646,7 +4398,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4688,7 +4440,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4735,7 +4487,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4797,10 +4549,210 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-17T01:49:55.905Z",
+   "lastSeenAt": "2026-12-17T15:54:14.943Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000166216769",
+   "provider": "smartrecruiters",
+   "tenant": "BoschGroup",
+   "company": "Bosch",
+   "title": "VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PcD) - ESTÁGIO SUPERIOR - TECH (36823/36818)",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166216769-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech-36823-36818-",
+   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166216769-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech-36823-36818-?oga=true",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Campinas, SP",
+     "city": "Campinas",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Campinas, SP",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": {
+    "need": "desejavel",
+    "level": "fluente"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
+   "cursos": [
+    "Ciência da Computação",
+    "Engenharia da Computação",
+    "Sistemas de Informação"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-12-09T12:30:45.206Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-10T00:14:17.000Z",
+   "lastSeenAt": "2026-12-16T04:26:06.231Z",
+   "closedAt": "2026-12-17T15:54:14.943Z",
+   "status": "encerrada",
+   "missing": 3,
+   "closedReason": "saiu da listagem da fonte"
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000166211921",
+   "provider": "smartrecruiters",
+   "tenant": "BoschGroup",
+   "company": "Bosch",
+   "title": "PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS TECH",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166211921-programa-de-estagio-superior-fevereiro-2027-areas-tech",
+   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166211921-programa-de-estagio-superior-fevereiro-2027-areas-tech?oga=true",
+   "kind": "programa",
+   "places": [
+    {
+     "label": "Campinas, SP",
+     "city": "Campinas",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Campinas, SP",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": {
+    "need": "desejavel",
+    "level": "fluente"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
+   "cursos": [],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-12-09T12:05:07.871Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-10T00:14:17.000Z",
+   "lastSeenAt": "2026-12-16T04:26:06.231Z",
+   "closedAt": "2026-12-17T15:54:14.943Z",
+   "status": "encerrada",
+   "missing": 3,
+   "closedReason": "saiu da listagem da fonte"
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000166212239",
+   "provider": "smartrecruiters",
+   "tenant": "BoschGroup",
+   "company": "Bosch",
+   "title": "PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS ADMINISTRATIVAS",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166212239-programa-de-estagio-superior-fevereiro-2027-areas-administrativas",
+   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166212239-programa-de-estagio-superior-fevereiro-2027-areas-administrativas?oga=true",
+   "kind": "programa",
+   "places": [
+    {
+     "label": "Campinas, SP",
+     "city": "Campinas",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Campinas, SP",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": {
+    "need": "desejavel",
+    "level": "fluente"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
+   "cursos": [],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-12-09T12:02:26.332Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida"
+   ],
+   "firstSeenAt": "2026-12-10T00:14:17.000Z",
+   "lastSeenAt": "2026-12-16T04:26:06.231Z",
+   "closedAt": "2026-12-17T15:54:14.943Z",
+   "status": "encerrada",
+   "missing": 3,
+   "closedReason": "saiu da listagem da fonte"
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000166211900",
+   "provider": "smartrecruiters",
+   "tenant": "BoschGroup",
+   "company": "Bosch",
+   "title": "PROGRAMA DE ESTÁGIO SUPERIOR - FEVEREIRO/2027 - ÁREAS EM ENGENHARIA",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166211900-programa-de-estagio-superior-fevereiro-2027-areas-em-engenharia-",
+   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166211900-programa-de-estagio-superior-fevereiro-2027-areas-em-engenharia-?oga=true",
+   "kind": "programa",
+   "places": [
+    {
+     "label": "Campinas, SP",
+     "city": "Campinas",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Campinas, SP",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": {
+    "need": "desejavel",
+    "level": "fluente"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Dezembro/2028.",
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-12-09T12:01:33.456Z",
+   "confidence": "baixa",
+   "review": [
+    "programa sem área definida"
+   ],
+   "firstSeenAt": "2026-12-10T00:14:17.000Z",
+   "lastSeenAt": "2026-12-16T04:26:06.231Z",
+   "closedAt": "2026-12-17T15:54:14.943Z",
+   "status": "encerrada",
+   "missing": 3,
+   "closedReason": "saiu da listagem da fonte"
   },
   {
    "id": "gupy:mg-remoto:12465115",
@@ -5344,6 +5296,59 @@
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
    "lastSeenAt": "2026-12-10T00:14:17.000Z",
    "closedAt": "2026-12-13T01:20:49.165Z",
+   "status": "encerrada",
+   "missing": 3,
+   "closedReason": "saiu da listagem da fonte"
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000160701744",
+   "provider": "smartrecruiters",
+   "tenant": "BoschGroup",
+   "company": "Bosch",
+   "title": "VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PcD) - ESTÁGIO SUPERIOR - TECH",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160701744-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech",
+   "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000160701744-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech?oga=true",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Campinas, SP",
+     "city": "Campinas",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Campinas, SP",
+   "scope": "brasil",
+   "workplace": "hibrido",
+   "areas": [],
+   "specializations": [],
+   "evidence": {},
+   "techs": [
+    "Power BI",
+    "Excel"
+   ],
+   "english": {
+    "need": "desejavel",
+    "level": "fluente"
+   },
+   "lang": "pt",
+   "stipend": null,
+   "formacao": "Possibilidade de estagiar até 2 anos em nossas oportunidades, tendo formação prevista no mínimo de Julho/2028.",
+   "cursos": [
+    "Ciência da Computação",
+    "Engenharia da Computação",
+    "Sistemas de Informação"
+   ],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-11-09T19:29:40.161Z",
+   "confidence": "media",
+   "review": [
+    "área não identificada"
+   ],
+   "firstSeenAt": "2026-12-05T15:35:32.748Z",
+   "lastSeenAt": "2026-12-16T04:26:06.231Z",
+   "closedAt": "2026-12-17T15:54:14.943Z",
    "status": "encerrada",
    "missing": 3,
    "closedReason": "saiu da listagem da fonte"
