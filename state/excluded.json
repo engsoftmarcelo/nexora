@@ -7,13 +7,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12974369",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio - Central de Atendimento",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"atendimento\")"
- },
- {
   "id": "gupy:mg-remoto:12808533",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência - Teófilo Otoni / MG",
@@ -826,6 +819,13 @@
   "reason": "área não técnica no título (\"financeiro\")"
  },
  {
+  "id": "solides:bh-remoto:968064",
+  "company": "CLINICA TF MG LTDA",
+  "title": "Estagiário(a) de Departamento Pessoal",
+  "location": "Belo Horizonte/MG",
+  "reason": "área não técnica no título (\"departamento pessoal\")"
+ },
+ {
   "id": "solides:bh-remoto:967558",
   "company": "CLINICA TF MG LTDA",
   "title": "Estagiário(a) Financeiro(a)",
@@ -1246,13 +1246,6 @@
   "reason": "área não técnica no título (\"direito\")"
  },
  {
-  "id": "gupy:mg-remoto:12941434",
-  "company": "Energisa",
-  "title": "ESTAGIÁRIO (A)",
-  "location": "Uberlândia, Minas Gerais",
-  "reason": "programa sem sinal de tecnologia (portal aberto)"
- },
- {
   "id": "gupy:mg-remoto:12868227",
   "company": "Energisa",
   "title": "ESTAGIÁRIO (A) - NÍVEL SUPERIOR",
@@ -1314,13 +1307,6 @@
   "title": "Programa de Estágio EuroChem 2027 - Área de Vendas (Agronomia ou Engenharia Agronômica)",
   "location": "Araguari, Minas Gerais",
   "reason": "área não técnica no título (\"vendas\")"
- },
- {
-  "id": "gupy:mg-remoto:12670790",
-  "company": "Estágio MTC",
-  "title": "Estagiário (a) - Espaço da Criança",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:12973276",
@@ -2604,20 +2590,6 @@
   "reason": "título ambíguo e descrição sem termos técnicos"
  },
  {
-  "id": "gupy:mg-remoto:12966938",
-  "company": "Nube - Vagas",
-  "title": "Nube - Estágio na área de Atendimento ao Cliente - OE 324014",
-  "location": "Contagem, Minas Gerais",
-  "reason": "área não técnica no título (\"atendimento\")"
- },
- {
-  "id": "gupy:mg-remoto:12966998",
-  "company": "Nube - Vagas",
-  "title": "Nube - Estágio na área de Recursos Humanos - OE 394404",
-  "location": "Contagem, Minas Gerais",
-  "reason": "área não técnica no título (\"recursos humanos\")"
- },
- {
   "id": "solides:bh-remoto:905352",
   "company": "Núcleo De Diagnóstico E Tratamento Em Urologia",
   "title": "Banco de Talentos",
@@ -3689,13 +3661,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12969490",
-  "company": "Sicredi",
-  "title": "Estagiário(a) NS - Sicredi Botucaraí RS/MG - Agência de Argirita/MG",
-  "location": "Argirita, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "solides:bh-remoto:959003",
   "company": "Silva E Freitas Sociedade De Advogados",
   "title": "Estagiário de Direito",
@@ -4247,13 +4212,6 @@
   "title": "328631 - ESTAGIARIA SUPERIOR 6H - FISCAL E TRIBUTARIA - EXCLUSIVA MULHER",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"fiscal\")"
- },
- {
-  "id": "gupy:mg-remoto:12979665",
-  "company": "VLI - portal de vagas externas",
-  "title": "329367 - ESTAGIARIO SUPERIOR PCM 6H",
-  "location": "Divinópolis, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:13020318",

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-16T19:31:49.365Z</updated>
+  <updated>2026-12-17T01:49:55.905Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
   <entry>
@@ -188,13 +188,6 @@
     <summary>Brasil · Governança e Economia de TI</summary>
   </entry>
   <entry>
-    <title>025/2026 (LAB)- Estágio — Inteligência Artificial e Desenvolvimento Full Stack — CONCERT TECHNOLOGIES S.A.</title>
-    <id>urn:nexora:solides:bh-remoto:939337</id>
-    <link href="https://concert.vagas.solides.com.br/vaga/939337?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web, Inteligência Artificial · Angular, .NET, Git</summary>
-  </entry>
-  <entry>
     <title>Banco de Talentos — CONFIA TECNOLOGIA DA INFORMACAO S.A.</title>
     <id>urn:nexora:solides:bh-remoto:754418</id>
     <link href="https://confia.vagas.solides.com.br/vaga/754418?applicationSource=solides-mcp"/>
@@ -279,13 +272,6 @@
     <summary>Santa Rita do Sapucaí, MG · Cloud Computing</summary>
   </entry>
   <entry>
-    <title>PDI HW/FW - Estágio em Desenvolvimento de Hardware/Software Embarcado — Inatel</title>
-    <id>urn:nexora:gupy:mg-remoto:12230685</id>
-    <link href="https://inatel.gupy.io/job/eyJqb2JJZCI6MTIyMzA2ODUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Santa Rita do Sapucaí, MG · Sistemas Embarcados e IoT, Desenvolvimento de Software e Web · C++, Excel</summary>
-  </entry>
-  <entry>
     <title>Estagiário de Dados - Belo Horizonte/MG — INSTITUTO AQUILA DE GESTAO</title>
     <id>urn:nexora:solides:bh-remoto:944622</id>
     <link href="https://aquilaconsultoriaemgestao.vagas.solides.com.br/vaga/944622?applicationSource=solides-mcp"/>
@@ -354,5 +340,19 @@
     <link href="https://programadeestagiosantacasabh.gupy.io/job/eyJqb2JJZCI6MTI4MDgzMjMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Belo Horizonte, MG · Cloud Computing</summary>
+  </entry>
+  <entry>
+    <title>Programa de Estágio Superior | Ipatinga/MG 1.2027 — Programas de Entrada Usiminas</title>
+    <id>urn:nexora:gupy:mg-remoto:12952380</id>
+    <link href="https://programasdeentradausiminas.gupy.io/job/eyJqb2JJZCI6MTI5NTIzODAsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Ipatinga, MG</summary>
+  </entry>
+  <entry>
+    <title>Estagiário Google Cloud e Workspace (EXCLUSIVO PROGRAMA JOB FAIR) — Qi Network Soluções Tecnologicas Ltda</title>
+    <id>urn:nexora:solides:bh-remoto:953586</id>
+    <link href="https://qinetwork.vagas.solides.com.br/vaga/953586?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Florianópolis, SC · Cloud Computing · GCP</summary>
   </entry>
 </feed>
