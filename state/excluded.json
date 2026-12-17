@@ -287,13 +287,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "solides:bh-remoto:958721",
-  "company": "ANDRE DE ALMEIDA ADVOGADOS ASSOCIADOS",
-  "title": "Estagiário(a) de Controladoria Jurídica",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"jurídica\")"
- },
- {
   "id": "solides:bh-remoto:861024",
   "company": "ANDREA BRILHANTE SERVICOS EMPRESARIAIS",
   "title": "DISC - GRUPO",
@@ -481,6 +474,13 @@
   "title": "ESTÁGIO FINANCEIRO",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"financeiro\")"
+ },
+ {
+  "id": "solides:bh-remoto:968352",
+  "company": "BIOMM S.A.",
+  "title": "Estagiário (a) de Controladoria",
+  "location": "Nova Lima/MG",
+  "reason": "área não técnica no título (\"controladoria\")"
  },
  {
   "id": "solides:bh-remoto:942895",
@@ -1617,20 +1617,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12919513",
-  "company": "Grupo Orizonti",
-  "title": "ESTAGIARIO - AMBULATORIO DE ONCOLOGIA",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12989206",
-  "company": "Grupo Orizonti",
-  "title": "ESTAGIARIO - BREAST CENTER - CASA DELAS",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13039094",
   "company": "Grupo Orizonti",
   "title": "ESTAGIARIO - FARMÁCIA CLINICA",
@@ -1736,13 +1722,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12863266",
-  "company": "Grupo VPA",
-  "title": "Estagiário de Marketing",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"marketing\")"
- },
- {
   "id": "gupy:mg-remoto:13017672",
   "company": "GrupoVillela | Gestão de Carreiras",
   "title": "Estágio Comercial - Lagoa Santa/MG",
@@ -1769,13 +1748,6 @@
   "title": "Estágio Administrativo (Fiscal)",
   "location": "Além Paraíba, Minas Gerais",
   "reason": "área não técnica no título (\"fiscal\")"
- },
- {
-  "id": "solides:bh-remoto:962397",
-  "company": "GUIMARAES & VIEIRA DE MELLO",
-  "title": "Estágio em Direito Societário",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"direito\")"
  },
  {
   "id": "solides:bh-remoto:250309",
@@ -2609,13 +2581,6 @@
   "title": "Banco de Talentos",
   "location": "Belo Horizonte/MG",
   "reason": "programa sem sinal de tecnologia (portal aberto)"
- },
- {
-  "id": "solides:bh-remoto:951049",
-  "company": "Núcleo De Diagnóstico E Tratamento Em Urologia",
-  "title": "Estágio de Administração",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"administração\")"
  },
  {
   "id": "solides:bh-remoto:953295",
@@ -4002,6 +3967,20 @@
   "title": "Estágio Planejamento Manutenção - Belo Horizonte",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"manutenção\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12679792",
+  "company": "Tambasa Atacadistas",
+  "title": "ESTÁGIO - LOGÍSTICA G2",
+  "location": "Contagem, Minas Gerais",
+  "reason": "área não técnica no título (\"logística\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12724768",
+  "company": "Tambasa Atacadistas",
+  "title": "ESTÁGIO - TI LOGÍSTICA",
+  "location": "Contagem, Minas Gerais",
+  "reason": "área não técnica no título (\"logística\")"
  },
  {
   "id": "solides:bh-remoto:492235",
