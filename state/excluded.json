@@ -7,6 +7,13 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "gupy:mg-remoto:13054446",
+  "company": "#QueroSerMercantil",
+  "title": "Estágio | Suporte Comercial e Operações - Correspondentes Bancários",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"comercial\")"
+ },
+ {
   "id": "gupy:mg-remoto:12808533",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência - Teófilo Otoni / MG",
@@ -343,18 +350,18 @@
   "reason": "área não técnica no título (\"direito\")"
  },
  {
-  "id": "gupy:mg-remoto:12880046",
-  "company": "Atlantic Nickel",
-  "title": "Pessoa Estagiária do Financeiro / Tesouraria",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"financeiro\")"
- },
- {
   "id": "solides:bh-remoto:651309",
   "company": "ATRACAO RH LTDA",
   "title": "Estágio em Marketing e Criação de Conteúdo",
   "location": "Contagem/MG",
   "reason": "área não técnica no título (\"marketing\")"
+ },
+ {
+  "id": "solides:bh-remoto:962360",
+  "company": "Atton Park Log",
+  "title": "Estagiario Engenharia",
+  "location": "Belo Horizonte/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "solides:bh-remoto:948518",
@@ -467,6 +474,13 @@
   "title": "Estágio em Engenharia de Processos",
   "location": "Contagem, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:13054036",
+  "company": "Belgo Arames",
+  "title": "Estágio Técnico Administrativo - Área da Manutenção Civil",
+  "location": "Contagem, Minas Gerais",
+  "reason": "área não técnica no título (\"civil\")"
  },
  {
   "id": "solides:bh-remoto:939085",
@@ -651,6 +665,13 @@
   "reason": "área não técnica no título (\"jurídico\")"
  },
  {
+  "id": "greenhouse:btgpactual:6301532004",
+  "company": "BTG Pactual",
+  "title": "Estágio Regular em Capital Privado   ",
+  "location": "São Paulo",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "solides:bh-remoto:918146",
   "company": "BUYCO TECNOLOGIA EM NEGOCIOS S.A.",
   "title": "Estágio Contabilidade",
@@ -677,6 +698,13 @@
   "title": "Estágio em Políticas de Crédito (C&A Pay)",
   "location": "Brasil",
   "reason": "área não técnica no título (\"crédito\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13031059",
+  "company": "CAPEMISA Seguradora e CAPEMISA Capitalização",
+  "title": "Estágio | Jurídico - Capitalização",
+  "location": "Brasil",
+  "reason": "área não técnica no título (\"jurídico\")"
  },
  {
   "id": "solides:bh-remoto:960082",
@@ -1064,20 +1092,6 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
-  "id": "solides:bh-remoto:914195",
-  "company": "EFG SAUDE S.A.",
-  "title": "Estagiário de Enfermagem",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
-  "id": "solides:bh-remoto:914193",
-  "company": "EFG SAUDE S.A.",
-  "title": "Estagiário de Fisioterapia",
-  "location": "Belo Horizonte/MG",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:10354302",
   "company": "Efí",
   "title": "Pessoa Estagiária de Política e Modelagem de Crédito e Cobrança",
@@ -1295,14 +1309,14 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
-  "id": "solides:bh-remoto:963416",
+  "id": "solides:bh-remoto:963469",
   "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
   "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
   "location": "Volta Redonda/RJ",
   "reason": "área não técnica no título (\"comercial\")"
  },
  {
-  "id": "solides:bh-remoto:963469",
+  "id": "solides:bh-remoto:963416",
   "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
   "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
   "location": "Volta Redonda/RJ",
@@ -1384,6 +1398,13 @@
   "title": "Auxiliar de gestão estratégica",
   "location": "Contagem/MG",
   "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "solides:bh-remoto:969030",
+  "company": "Foco Gestão Corporativa",
+  "title": "ESTAGIÁRIO(A) DE ADMINISTRAÇÃO",
+  "location": "Contagem/MG",
+  "reason": "área não técnica no título (\"administração\")"
  },
  {
   "id": "solides:bh-remoto:865536",
@@ -1510,13 +1531,6 @@
   "title": "Estagiária (o) Superior - Produção",
   "location": "Uberaba, Minas Gerais",
   "reason": "área não técnica no título (\"produção\")"
- },
- {
-  "id": "solides:bh-remoto:962308",
-  "company": "GERAIS EMPREENDIMENTOS HOSPITALARES LTDA",
-  "title": "Vaga de Estágio - Técnico em Manutenção de Equipamentos Médicos",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"manutenção\")"
  },
  {
   "id": "gupy:mg-remoto:12935928",
@@ -2163,6 +2177,13 @@
   "reason": "área não técnica no título (\"operations\")"
  },
  {
+  "id": "greenhouse:inter:4760873005",
+  "company": "Inter",
+  "title": "INTERN | WHOLESALE COMMERCIAL STRATEGY MG",
+  "location": "Belo Horizonte, MG",
+  "reason": "área não técnica no título (\"strategy\")"
+ },
+ {
   "id": "solides:bh-remoto:890316",
   "company": "INTERNI SISTEMAS AUTOMOTIVOS S/A",
   "title": "Estagio de Qualidade",
@@ -2581,6 +2602,13 @@
   "title": "Banco de Talentos",
   "location": "Belo Horizonte/MG",
   "reason": "programa sem sinal de tecnologia (portal aberto)"
+ },
+ {
+  "id": "solides:bh-remoto:968911",
+  "company": "Núcleo De Diagnóstico E Tratamento Em Urologia",
+  "title": "Estágio de Enfermagem - Hospital Urológica",
+  "location": "Belo Horizonte/MG",
+  "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
   "id": "solides:bh-remoto:953295",
@@ -3486,6 +3514,13 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
+  "id": "gupy:mg-remoto:13025760",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior em Enfermagem - Unidades de Transplantes",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"enfermagem\")"
+ },
+ {
   "id": "gupy:mg-remoto:12846975",
   "company": "Santa Casa BH",
   "title": "Estagio Nível Superior em Enfermagem - UTI Neonatal",
@@ -3899,13 +3934,6 @@
   "reason": "programa sem sinal de tecnologia (portal aberto)"
  },
  {
-  "id": "solides:bh-remoto:958638",
-  "company": "SONNENSCHEIN BRASIL ENERGIA SOLAR LTDA",
-  "title": "Estágio em Engenharia - Energia Solar com experiência na ENEL (Home Office - São Paulo)",
-  "location": "São Paulo/SP",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:12760559",
   "company": "Soul Malls",
   "title": "Estagiário (a) de Auditoria - Shopping Contagem",
@@ -3917,13 +3945,6 @@
   "company": "Soul Malls",
   "title": "Estagiário (a) de Marketing - Anchieta Garden Shopping",
   "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"marketing\")"
- },
- {
-  "id": "lever:starkbank:0241233f-71bb-4beb-a32f-0cd9199e3e6c",
-  "company": "Stark Bank",
-  "title": "Estagiário(a) de Marketing",
-  "location": "São Paulo, SP",
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
