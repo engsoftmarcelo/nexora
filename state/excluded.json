@@ -217,13 +217,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:13009038",
-  "company": "AMG BRASIL Programa de Estágio",
-  "title": "ESTAGIÁRIO QUÍMICOS",
-  "location": "São João Del Rei, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "solides:bh-remoto:719725",
   "company": "ANA LEITE CONSULTORIA E GESTAO LTDA",
   "title": "Estagiário de Suporte (infraestrutura)",
@@ -427,6 +420,13 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "gupy:mg-remoto:12974939",
+  "company": "Baterias Moura",
+  "title": "Estágio Financeiro - Montes Claros/MG",
+  "location": "Montes Claros, Minas Gerais",
+  "reason": "área não técnica no título (\"financeiro\")"
+ },
+ {
   "id": "greenhouse:bees:8963693002",
   "company": "BEES",
   "title": "Logistics Intern",
@@ -530,6 +530,13 @@
   "title": "ESTAGIARIO SUPERIOR LOGÍSTICA - ITUPEVA (36057-36436)",
   "location": "Itupeva, SP",
   "reason": "área não técnica no título (\"logística\")"
+ },
+ {
+  "id": "smartrecruiters:BoschGroup:744000167889799",
+  "company": "Bosch",
+  "title": "ESTÁGIO EM ENG. QUALIDADE DE COMPRAS",
+  "location": "Pomerode, SANTA CATARINA",
+  "reason": "área não técnica no título (\"compras\")"
  },
  {
   "id": "smartrecruiters:BoschGroup:744000162383909",
@@ -1316,6 +1323,13 @@
   "reason": "área não técnica no título (\"vendas\")"
  },
  {
+  "id": "gupy:mg-remoto:12670790",
+  "company": "Estágio MTC",
+  "title": "Estagiário (a) - Espaço da Criança",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12973276",
   "company": "Estágio MTC",
   "title": "Estágio de Artes | Espaço da Criança",
@@ -1589,18 +1603,18 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
-  "id": "gupy:mg-remoto:12891929",
-  "company": "Grupo Carbel",
-  "title": "ESTAGIÁRIO CONTÁBIL | GRUPO CARBEL",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"contábil\")"
- },
- {
   "id": "gupy:mg-remoto:12417372",
   "company": "Grupo Carbel",
   "title": "ESTAGIÁRIO DIREITO | GRUPO CARBEL",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"direito\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13044203",
+  "company": "GRUPO IGL",
+  "title": "ESTÁGIO EM VENDAS - BEL LAR",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"vendas\")"
  },
  {
   "id": "gupy:mg-remoto:13026968",
@@ -1685,13 +1699,6 @@
   "title": "ESTAGIARIO DE PSICOLOGIA - DESENVOLVIMENTO HUMANO ORGANIZACIONAL",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"psicologia\")"
- },
- {
-  "id": "gupy:mg-remoto:12897283",
-  "company": "Grupo Orizonti",
-  "title": "ESTAGIARIO DE PSICOLOGIA - GENTE E GESTÃO",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"gente e gestão\")"
  },
  {
   "id": "gupy:mg-remoto:10700767",
@@ -2154,13 +2161,6 @@
   "title": "INTERN | ONBOARDING OPERATIONS BR MG",
   "location": "Belo Horizonte, MG",
   "reason": "área não técnica no título (\"operations\")"
- },
- {
-  "id": "greenhouse:inter:4760873005",
-  "company": "Inter",
-  "title": "INTERN | WHOLESALE COMMERCIAL STRATEGY MG",
-  "location": "Belo Horizonte, MG",
-  "reason": "área não técnica no título (\"strategy\")"
  },
  {
   "id": "solides:bh-remoto:890316",
@@ -2870,6 +2870,13 @@
   "reason": "área não técnica no título (\"produção\")"
  },
  {
+  "id": "gupy:mg-remoto:12951273",
+  "company": "Pif Paf Alimentos Estágio",
+  "title": "Estagiário(a) em Auditoria",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"auditoria\")"
+ },
+ {
   "id": "gupy:mg-remoto:13041180",
   "company": "Pif Paf Alimentos Estágio",
   "title": "Estagiário(a) em Sustentabilidade e Meio Ambiente",
@@ -3360,13 +3367,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:12813539",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Superior - Arquitetura - Engenharia Civil",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"civil\")"
- },
- {
   "id": "gupy:mg-remoto:12913051",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior - Atração e Seleção",
@@ -3437,6 +3437,20 @@
   "reason": "área não técnica no título (\"facilities\")"
  },
  {
+  "id": "gupy:mg-remoto:13028331",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior - Serviço de Integridade Cutânea",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:13028239",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior - Serviço de Integridade Cutânea",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12912557",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior - Serviço Social",
@@ -3452,13 +3466,6 @@
  },
  {
   "id": "gupy:mg-remoto:13009231",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Superior em Enfermagem - Ambulatório Especializado",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
-  "id": "gupy:mg-remoto:12847188",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior em Enfermagem - Ambulatório Especializado",
   "location": "Belo Horizonte, Minas Gerais",
@@ -3486,13 +3493,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:12798016",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Superior em Nutrição - Nutrição Clínica (Tarde)",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"nutrição\")"
- },
- {
   "id": "gupy:mg-remoto:12783900",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior em Pedagogia - Faculdade de Saúde Santa Casa BH (tarde)",
@@ -3500,11 +3500,25 @@
   "reason": "área não técnica no título (\"pedagogia\")"
  },
  {
+  "id": "gupy:mg-remoto:13029985",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior em Psicologia - Ambulatório de Reabilitação Autismo",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"psicologia\")"
+ },
+ {
   "id": "gupy:mg-remoto:12810589",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior em Psicologia - Faculdade de Saúde Santa Casa BH",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"psicologia\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12694729",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior Enfermagem - Especialidades Cirúrgicas",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
   "id": "gupy:mg-remoto:12977068",
@@ -3934,6 +3948,13 @@
   "reason": "área não técnica no título (\"civil\")"
  },
  {
+  "id": "gupy:mg-remoto:13037273",
+  "company": "STUDIO SOL",
+  "title": "Estágio em Música",
+  "location": "Brasil",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "greenhouse:sumup:8936705002",
   "company": "SumUp",
   "title": "SumUp Next - Estágio em Contabilidade (Procure to Pay)",
@@ -3972,13 +3993,6 @@
   "id": "gupy:mg-remoto:12679792",
   "company": "Tambasa Atacadistas",
   "title": "ESTÁGIO - LOGÍSTICA G2",
-  "location": "Contagem, Minas Gerais",
-  "reason": "área não técnica no título (\"logística\")"
- },
- {
-  "id": "gupy:mg-remoto:12724768",
-  "company": "Tambasa Atacadistas",
-  "title": "ESTÁGIO - TI LOGÍSTICA",
   "location": "Contagem, Minas Gerais",
   "reason": "área não técnica no título (\"logística\")"
  },
