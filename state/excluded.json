@@ -1,12 +1,5 @@
 [
  {
-  "id": "gupy:mg-remoto:11976062",
-  "company": "#QueroSerMercantil",
-  "title": "Estagiário de Agência - PA Riacho (Contagem)",
-  "location": "Contagem, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13054446",
   "company": "#QueroSerMercantil",
   "title": "Estágio | Suporte Comercial e Operações - Correspondentes Bancários",
@@ -1092,13 +1085,6 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
-  "id": "gupy:mg-remoto:10354302",
-  "company": "Efí",
-  "title": "Pessoa Estagiária de Política e Modelagem de Crédito e Cobrança",
-  "location": "Brasil",
-  "reason": "área não técnica no título (\"crédito\")"
- },
- {
   "id": "solides:bh-remoto:927167",
   "company": "Eficácia Farmácia de Manipulação",
   "title": "ESTÁGIO EM ADMINISTRAÇÃO – SETOR FINANCEIRO",
@@ -1281,13 +1267,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12903730",
-  "company": "Energisa",
-  "title": "ESTAGIÁRIO (A) | RELAÇÕES TRABALHISTAS",
-  "location": "Cataguases, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "solides:bh-remoto:731706",
   "company": "ENGENHARIA ALMEIDA LTDA",
   "title": "Estagiário BIM de Projetos Elétricos (PRESENCIAL em BH/MG)",
@@ -1354,13 +1333,6 @@
   "id": "gupy:mg-remoto:12862336",
   "company": "Estágio MTC",
   "title": "Estágio de Musculação",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12839811",
-  "company": "Estágio MTC",
-  "title": "Estágio de tênis - GESP",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
@@ -3045,27 +3017,6 @@
   "reason": "área não técnica no título (\"farmácia\")"
  },
  {
-  "id": "gupy:mg-remoto:12799006",
-  "company": "Programa de Estágio Santa Casa BH",
-  "title": "Estágio Nível Médio - Técnico de Farmácia - Farmácia Satélite",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"farmácia\")"
- },
- {
-  "id": "gupy:mg-remoto:12796851",
-  "company": "Programa de Estágio Santa Casa BH",
-  "title": "Estágio Nível Médio - Técnico de Farmácia - Farmácia Satélite",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"farmácia\")"
- },
- {
-  "id": "gupy:mg-remoto:12798875",
-  "company": "Programa de Estágio Santa Casa BH",
-  "title": "Estágio Nível Médio - Técnico de Farmácia - Farmácia Satélite",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"farmácia\")"
- },
- {
   "id": "gupy:mg-remoto:11256067",
   "company": "Programa de Estágio Santa Casa BH",
   "title": "Estágio Nível Médio - Técnico de Farmácia - Farmácia Satélite",
@@ -3918,13 +3869,6 @@
   "title": "Programa de Estágio - Marketing",
   "location": "Brasil",
   "reason": "área não técnica no título (\"marketing\")"
- },
- {
-  "id": "gupy:mg-remoto:13017173",
-  "company": "Somos BHS 💚",
-  "title": "Pessoa Estagiária | Central de Atendimento (Home Office)",
-  "location": "Brasil",
-  "reason": "área não técnica no título (\"atendimento\")"
  },
  {
   "id": "solides:bh-remoto:775632",

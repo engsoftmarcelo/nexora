@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-18T21:14:27.756Z</updated>
+  <updated>2026-12-19T00:43:49.435Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
   <entry>
@@ -195,13 +195,6 @@
     <summary>Belo Horizonte, MG · Sustentação e Integrações, Análise de Sistemas e Requisitos · SQL</summary>
   </entry>
   <entry>
-    <title>Estagiário de TI - Suporte — Head5 Engenharia Ltda</title>
-    <id>urn:nexora:solides:bh-remoto:956792</id>
-    <link href="https://head5.vagas.solides.com.br/vaga/956792?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG · Linux</summary>
-  </entry>
-  <entry>
     <title>ESTAGIARIO NIVEL TECNICO - INFRAESTRUTURA E SEGURANÇA DA INFORMAÇÃO — Hospital Mater Dei S/a</title>
     <id>urn:nexora:gupy:mg-remoto:12944394</id>
     <link href="https://materdei.gupy.io/job/eyJqb2JJZCI6MTI5NDQzOTQsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
@@ -354,5 +347,12 @@
     <link href="https://shakersagencia.vagas.solides.com.br/vaga/387784?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>São Paulo, SP · Sustentação e Integrações</summary>
+  </entry>
+  <entry>
+    <title>Banco de Talentos - Front End [Remoto] — SHAKERS CONSULTORIA E-COMMERCE E MIDIA DIGITAL LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:387861</id>
+    <link href="https://shakersagencia.vagas.solides.com.br/vaga/387861?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>São Paulo, SP · Desenvolvimento de Software e Web</summary>
   </entry>
 </feed>
