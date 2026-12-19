@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-19T15:04:37.525Z</updated>
+  <updated>2026-12-19T20:22:33.329Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
   <entry>
@@ -153,13 +153,6 @@
     <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web · PHP, SQL</summary>
   </entry>
   <entry>
-    <title>Estagiário(a) - Privacidade de Dados — CIEE - Centro de Integração Empresa-Escola</title>
-    <id>urn:nexora:gupy:mg-remoto:12919585</id>
-    <link href="https://ciee.gupy.io/job/eyJqb2JJZCI6MTI5MTk1ODUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Brasil · Governança e Economia de TI</summary>
-  </entry>
-  <entry>
     <title>Banco de Talentos — CONFIA TECNOLOGIA DA INFORMACAO S.A.</title>
     <id>urn:nexora:solides:bh-remoto:754418</id>
     <link href="https://confia.vagas.solides.com.br/vaga/754418?applicationSource=solides-mcp"/>
@@ -293,13 +286,6 @@
     <summary>Betim, MG · Desenvolvimento de Software e Web, Ciência de Dados e Analytics · Power BI, Excel</summary>
   </entry>
   <entry>
-    <title>Estágio Nível Médio - Infraestrutura de TI — Programa de Estágio Santa Casa BH</title>
-    <id>urn:nexora:gupy:mg-remoto:12808323</id>
-    <link href="https://programadeestagiosantacasabh.gupy.io/job/eyJqb2JJZCI6MTI4MDgzMjMsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG · Cloud Computing</summary>
-  </entry>
-  <entry>
     <title>Programa de Estágio Superior | Ipatinga/MG 1.2027 — Programas de Entrada Usiminas</title>
     <id>urn:nexora:gupy:mg-remoto:12952380</id>
     <link href="https://programasdeentradausiminas.gupy.io/job/eyJqb2JJZCI6MTI5NTIzODAsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
@@ -354,5 +340,19 @@
     <link href="https://shakersagencia.vagas.solides.com.br/vaga/387861?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>São Paulo, SP · Desenvolvimento de Software e Web</summary>
+  </entry>
+  <entry>
+    <title>ESTÁGIO EM DESENVOLVIMENTO - NODES.JS — SL91 SALVADOR PARALELA - CONCEITO EM VENDAS LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:751903</id>
+    <link href="https://sl91.vagas.solides.com.br/vaga/751903?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Salvador, BA · Desenvolvimento de Software e Web · JavaScript, Node.js</summary>
+  </entry>
+  <entry>
+    <title>ESTÁGIO DESENVOLVIMENTO ÊNFASE EM AGENTES DE IA E AUTOMAÇÃO — SL91 SALVADOR PARALELA - CONCEITO EM VENDAS LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:624644</id>
+    <link href="https://sl91.vagas.solides.com.br/vaga/624644?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Salvador, BA · Desenvolvimento de Software e Web, Inteligência Artificial · Python, JavaScript</summary>
   </entry>
 </feed>
