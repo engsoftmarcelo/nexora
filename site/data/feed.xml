@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-21T00:31:45.435Z</updated>
+  <updated>2026-12-21T19:14:53.842Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
   <entry>
@@ -18,6 +18,13 @@
     <link href="https://jobs.smartrecruiters.com/BoschGroup/744000167506314-vaga-afirmativa-para-pessoas-com-deficiencia-pcd-estagio-superior-tech-36823-36818-"/>
     <updated>2026-12-16T19:31:49.365Z</updated>
     <summary>Campinas, SP · Power BI, Excel</summary>
+  </entry>
+  <entry>
+    <title>Estagiário de Desenvolvimento (Front-end e Full Stack) — ECCOX SOFTWARE S.A.</title>
+    <id>urn:nexora:solides:bh-remoto:966097</id>
+    <link href="https://eccox.vagas.solides.com.br/vaga/966097?applicationSource=solides-mcp"/>
+    <updated>2026-12-16T19:31:49.365Z</updated>
+    <summary>Barueri, SP · Desenvolvimento de Software e Web</summary>
   </entry>
   <entry>
     <title>Estágio Regular em SRE | Equipe GoldenBridge - BTG Pactual. — BTG Pactual</title>
@@ -347,12 +354,5 @@
     <link href="https://sl91.vagas.solides.com.br/vaga/751903?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Salvador, BA · Desenvolvimento de Software e Web · JavaScript, Node.js</summary>
-  </entry>
-  <entry>
-    <title>ESTÁGIO DESENVOLVIMENTO ÊNFASE EM AGENTES DE IA E AUTOMAÇÃO — SL91 SALVADOR PARALELA - CONCEITO EM VENDAS LTDA</title>
-    <id>urn:nexora:solides:bh-remoto:624644</id>
-    <link href="https://sl91.vagas.solides.com.br/vaga/624644?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Salvador, BA · Desenvolvimento de Software e Web, Inteligência Artificial · Python, JavaScript</summary>
   </entry>
 </feed>

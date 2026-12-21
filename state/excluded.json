@@ -350,13 +350,6 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
-  "id": "solides:bh-remoto:962360",
-  "company": "Atton Park Log",
-  "title": "Estagiario Engenharia",
-  "location": "Belo Horizonte/MG",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "solides:bh-remoto:948518",
   "company": "AUTOMATON INTEGRAÇÃO DE SISTEMAS LTDA",
   "title": "Estagiário de Mecânica",
@@ -1288,14 +1281,14 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
-  "id": "solides:bh-remoto:963469",
+  "id": "solides:bh-remoto:963416",
   "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
   "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
   "location": "Volta Redonda/RJ",
   "reason": "área não técnica no título (\"comercial\")"
  },
  {
-  "id": "solides:bh-remoto:963416",
+  "id": "solides:bh-remoto:963469",
   "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
   "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
   "location": "Volta Redonda/RJ",
@@ -1335,6 +1328,13 @@
   "title": "Estágio de Musculação",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:12954314",
+  "company": "Estante Mágica",
+  "title": "Estágio em Pré-Vendas / Comercial (100% Remoto)",
+  "location": "Brasil",
+  "reason": "área não técnica no título (\"vendas\")"
  },
  {
   "id": "gupy:mg-remoto:12999409",
@@ -1505,6 +1505,13 @@
   "reason": "área não técnica no título (\"produção\")"
  },
  {
+  "id": "solides:bh-remoto:962308",
+  "company": "GERAIS EMPREENDIMENTOS HOSPITALARES LTDA",
+  "title": "Vaga de Estágio - Técnico em Manutenção de Equipamentos Médicos",
+  "location": "Belo Horizonte/MG",
+  "reason": "área não técnica no título (\"manutenção\")"
+ },
+ {
   "id": "gupy:mg-remoto:12935928",
   "company": "Gestores Prisionais Associados - GPA",
   "title": "Estagiário de Pedagogia",
@@ -1589,6 +1596,13 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
+  "id": "gupy:mg-remoto:13043397",
+  "company": "Grupo Carbel",
+  "title": "ESTAGIÁRIO DE CONTROLADORIA | GRUPO CARBEL",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"controladoria\")"
+ },
+ {
   "id": "gupy:mg-remoto:12417372",
   "company": "Grupo Carbel",
   "title": "ESTAGIÁRIO DIREITO | GRUPO CARBEL",
@@ -1615,6 +1629,20 @@
   "title": "Estagiário de Inteligência de Mercado - Lavras MG - Vaga também para PcD",
   "location": "Lavras, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:13048424",
+  "company": "Grupo Orizonti",
+  "title": "ESTAGIARIO - AMBULATORIO DE ONCOLOGIA - FARMACIA",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"farmácia\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13045641",
+  "company": "Grupo Orizonti",
+  "title": "ESTAGIARIO - AUDITORIA DE CONTAS HOSPITALARES",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"auditoria\")"
  },
  {
   "id": "gupy:mg-remoto:13039094",
@@ -1669,6 +1697,13 @@
   "id": "gupy:mg-remoto:12846301",
   "company": "Grupo Orizonti",
   "title": "ESTAGIÁRIO DE ENFERMAGEM - EDUCAÇÃO CORPORATIVA",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"enfermagem\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13060997",
+  "company": "Grupo Orizonti",
+  "title": "ESTAGIARIO DE ENFERMAGEM - UNIDADE DE INTERNACAO",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"enfermagem\")"
  },
@@ -2436,6 +2471,13 @@
   "reason": "área não técnica no título (\"mecânica\")"
  },
  {
+  "id": "solides:bh-remoto:969445",
+  "company": "MODULO TRANSPORTE E LOGISTICA LTDA",
+  "title": "Estágio em deparmento pessoal",
+  "location": "Contagem/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "solides:bh-remoto:845938",
   "company": "MODULO TRANSPORTE E LOGISTICA LTDA",
   "title": "Estágio em endomarketing",
@@ -2583,13 +2625,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "solides:bh-remoto:951261",
-  "company": "O3 ENTRETENIMENTO LTDA",
-  "title": "Estagiário(a) de Relacionamento",
-  "location": "Governador Valadares/MG",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "solides:bh-remoto:506743",
   "company": "OCEANO IMOVEIS LTDA",
   "title": "Estagiaria de Marketing",
@@ -2630,13 +2665,6 @@
   "title": "ESTAGIARIO DE MARKETING",
   "location": "Brasil",
   "reason": "área não técnica no título (\"marketing\")"
- },
- {
-  "id": "gupy:mg-remoto:12944305",
-  "company": "Oportunidades",
-  "title": "ESTÁGIO EM UNIVERSIDADE CORPORATIVA",
-  "location": "Brasil",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:12961550",
@@ -2814,13 +2842,6 @@
   "reason": "área não técnica no título (\"civil\")"
  },
  {
-  "id": "solides:bh-remoto:953309",
-  "company": "PATRIMAR ENGENHARIA S.A.",
-  "title": "ESTAGIO ENGENHARIA CIVIL (ORÇAMENTO)",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"civil\")"
- },
- {
   "id": "solides:bh-remoto:950119",
   "company": "PEDILAR - ASSISTENCIA PEDIATRICA E NEONATAL DOMICILIAR LTDA",
   "title": "Estagiário de Farmácia",
@@ -2861,6 +2882,13 @@
   "title": "Estagiário(a) de Produção de Campo",
   "location": "Patrocínio, Minas Gerais",
   "reason": "área não técnica no título (\"produção\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13059845",
+  "company": "Pif Paf Alimentos Estágio",
+  "title": "Estagiário(a) de Suprimentos",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"suprimentos\")"
  },
  {
   "id": "gupy:mg-remoto:12951273",
@@ -3309,13 +3337,6 @@
   "title": "Estágio em recrutamento e seleção",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"recrutamento\")"
- },
- {
-  "id": "solides:bh-remoto:953137",
-  "company": "ROLIM, GOULART, CARDOSO ADVOGADOS",
-  "title": "Estagiário(a) Contencioso Tributário",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"contencioso\")"
  },
  {
   "id": "gupy:mg-remoto:10971180",
@@ -3850,13 +3871,6 @@
   "reason": "programa sem sinal de tecnologia (portal aberto)"
  },
  {
-  "id": "gupy:mg-remoto:12837743",
-  "company": "Soul Malls",
-  "title": "Estagiário (a) de Marketing - Anchieta Garden Shopping",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"marketing\")"
- },
- {
   "id": "solides:bh-remoto:909036",
   "company": "Strata Engenharia",
   "title": "Estagiário - Engenharia Civil/Engenharia de Transportes",
@@ -3976,6 +3990,13 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "gupy:mg-remoto:13060072",
+  "company": "Ubyfol Agroquímica",
+  "title": "Estagiário(a) de Responsabilidade Social - Uberaba/MG",
+  "location": "Uberaba, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12864036",
   "company": "Ulox",
   "title": "Estagio em Cobrança",
@@ -3987,6 +4008,13 @@
   "company": "UNALOG - UNIAO ALTEROSA LOGISTICA LTDA",
   "title": "Motorista - categoria D (Curso MOPP)",
   "location": "Contagem/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:13062365",
+  "company": "Unimed Juiz de Fora",
+  "title": "Estagiário Ensino Médio",
+  "location": "Juiz de Fora, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
@@ -4079,13 +4107,6 @@
   "title": "Banco de Talentos - PUC CARREIRAS",
   "location": "Belo Horizonte/MG",
   "reason": "programa sem sinal de tecnologia (portal aberto)"
- },
- {
-  "id": "solides:bh-remoto:964668",
-  "company": "VERISSIMO, MOREIRA & SIMAS ADVOGADOS",
-  "title": "Estagiário(a) de Direito - Societário",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"direito\")"
  },
  {
   "id": "solides:bh-remoto:960061",
@@ -4261,6 +4282,13 @@
   "title": "Estagiario em administração e áreas correlatas",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"administração\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13062588",
+  "company": "WEG - Estágio",
+  "title": "BETIM - PROGRAMA DE ESTÁGIO 2027 [TÉCNICO]",
+  "location": "Betim, Minas Gerais",
+  "reason": "programa sem sinal de tecnologia (portal aberto)"
  },
  {
   "id": "solides:bh-remoto:947801",
