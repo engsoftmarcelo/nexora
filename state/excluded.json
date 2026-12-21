@@ -1806,13 +1806,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:11986023",
-  "company": "Hospital Felício Rocho",
-  "title": "Estagiário Nível Superior - Gestão de Leitos",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:12943352",
   "company": "Hospital Mater Dei S/a",
   "title": "ESTAGIÁRIO NÍVEL SUPERIOR - PATRIMONIO",
@@ -3528,13 +3521,6 @@
   "reason": "área não técnica no título (\"letras\")"
  },
  {
-  "id": "gupy:mg-remoto:12947010",
-  "company": "Santa Marcelina Educação",
-  "title": "Estagiário - Letras",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"letras\")"
- },
- {
   "id": "gupy:mg-remoto:12920621",
   "company": "Santa Marcelina Educação",
   "title": "Estagiário - Letras",
@@ -3862,13 +3848,6 @@
   "title": "Programa de Estágio 2026",
   "location": "Contagem/MG",
   "reason": "programa sem sinal de tecnologia (portal aberto)"
- },
- {
-  "id": "gupy:mg-remoto:12760559",
-  "company": "Soul Malls",
-  "title": "Estagiário (a) de Auditoria - Shopping Contagem",
-  "location": "Contagem, Minas Gerais",
-  "reason": "área não técnica no título (\"auditoria\")"
  },
  {
   "id": "gupy:mg-remoto:12837743",
