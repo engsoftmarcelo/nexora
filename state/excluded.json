@@ -35,13 +35,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12996506",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio em Agência | Ituiutaba / MG",
-  "location": "Ituiutaba, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13028713",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | Montes Claros / MG | PA Rua Padre Augusto",
@@ -53,13 +46,6 @@
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | Pedro Leopoldo / MG",
   "location": "Pedro Leopoldo, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12996532",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio em Agência | São João Del Rei / MG",
-  "location": "São João Del Rei, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
@@ -439,13 +425,6 @@
   "title": "Technical Account Intern",
   "location": "São Paulo, São Paulo, Brazil",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:13027011",
-  "company": "Belgo Arames",
-  "title": "Estagiário de Vendas - Setor do Agronegócio",
-  "location": "Contagem, Minas Gerais",
-  "reason": "área não técnica no título (\"vendas\")"
  },
  {
   "id": "gupy:mg-remoto:13047900",
@@ -1253,13 +1232,6 @@
   "reason": "área não técnica no título (\"direito\")"
  },
  {
-  "id": "gupy:mg-remoto:12868227",
-  "company": "Energisa",
-  "title": "ESTAGIÁRIO (A) - NÍVEL SUPERIOR",
-  "location": "Cataguases, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "solides:bh-remoto:731706",
   "company": "ENGENHARIA ALMEIDA LTDA",
   "title": "Estagiário BIM de Projetos Elétricos (PRESENCIAL em BH/MG)",
@@ -1335,13 +1307,6 @@
   "title": "Estágio em Pré-Vendas / Comercial (100% Remoto)",
   "location": "Brasil",
   "reason": "área não técnica no título (\"vendas\")"
- },
- {
-  "id": "gupy:mg-remoto:12999409",
-  "company": "Faça parte do time Mercantil",
-  "title": "Estágio | Atendimento de Redes Sociais",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"redes sociais\")"
  },
  {
   "id": "solides:bh-remoto:840662",
@@ -2730,13 +2695,6 @@
   "reason": "área não técnica no título (\"recursos humanos\")"
  },
  {
-  "id": "gupy:mg-remoto:12848565",
-  "company": "Pampulha Iate Clube",
-  "title": "Estagiário Musculação",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:12789053",
   "company": "Pampulha Iate Clube",
   "title": "Estagiário Musculação",
@@ -2765,30 +2723,9 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12850224",
-  "company": "Pampulha Iate Clube",
-  "title": "Estagiário Recreação",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12848742",
-  "company": "Pampulha Iate Clube",
-  "title": "Estagiário Recreação",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:12844264",
   "company": "Pampulha Iate Clube",
   "title": "Estagiário Recreação",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12850046",
-  "company": "Pampulha Iate Clube",
-  "title": "Estagiário Recreação (natação)",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
@@ -3605,6 +3542,13 @@
   "reason": "área não técnica no título (\"rh\")"
  },
  {
+  "id": "gupy:mg-remoto:13030628",
+  "company": "Sesc em Minas Gerais",
+  "title": "SPE-01142-26 - ESTAGIÁRIO(A) EM PSICOLOGIA, ADMINISTRAÇÃO, SERVIÇO SOCIAL - SESC PATOS DE MINAS/MG",
+  "location": "Patos de Minas, Minas Gerais",
+  "reason": "área não técnica no título (\"administração\")"
+ },
+ {
   "id": "solides:bh-remoto:387874",
   "company": "SHAKERS CONSULTORIA E-COMMERCE E MIDIA DIGITAL LTDA",
   "title": "Banco de Talentos - Atendimento [Remoto]",
@@ -3680,13 +3624,6 @@
   "title": "Estagiário(a) em Direito Societário – Belo Horizonte/MG",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"direito\")"
- },
- {
-  "id": "gupy:mg-remoto:12772371",
-  "company": "Skill Consultoria Empresarial",
-  "title": "Estágio",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "programa sem sinal de tecnologia (portal aberto)"
  },
  {
   "id": "gupy:mg-remoto:12709766",
@@ -3974,13 +3911,6 @@
   "title": "Programa de estágio 2024/2025",
   "location": "Pedro Leopoldo/MG",
   "reason": "programa sem sinal de tecnologia (portal aberto)"
- },
- {
-  "id": "gupy:mg-remoto:12731057",
-  "company": "TPC Logística Inteligente",
-  "title": "ESTÁGIO RECRUTAMENTO E SELEÇÃO - NATURA UDI",
-  "location": "Uberlândia, Minas Gerais",
-  "reason": "área não técnica no título (\"recrutamento\")"
  },
  {
   "id": "gupy:mg-remoto:13014352",

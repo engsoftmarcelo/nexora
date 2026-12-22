@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-21T19:14:53.842Z</updated>
+  <updated>2026-12-22T02:45:20.096Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
   <entry>
@@ -46,13 +46,6 @@
     <link href="https://inatel.gupy.io/job/eyJqb2JJZCI6MTMwMDg0NjAsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
     <updated>2026-12-16T04:26:06.231Z</updated>
     <summary>Santa Rita do Sapucaí, MG · Sistemas Embarcados e IoT, Desenvolvimento de Software e Web · C++, Excel</summary>
-  </entry>
-  <entry>
-    <title>Programa de Estágio Tecnosulfur 2027 | P&amp;D e Manutenção (PCM) — Tecnosulfur LTDA</title>
-    <id>urn:nexora:gupy:mg-remoto:13018795</id>
-    <link href="https://tecnosulfur.gupy.io/job/eyJqb2JJZCI6MTMwMTg3OTUsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
-    <updated>2026-12-15T06:52:04.841Z</updated>
-    <summary>Sete Lagoas, MG · Pesquisa, Algoritmos e Otimização</summary>
   </entry>
   <entry>
     <title>Estágio Data Science — Unisoma Computacao Ltda</title>
@@ -354,5 +347,12 @@
     <link href="https://sl91.vagas.solides.com.br/vaga/751903?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Salvador, BA · Desenvolvimento de Software e Web · JavaScript, Node.js</summary>
+  </entry>
+  <entry>
+    <title>ESTÁGIO DESENVOLVIMENTO ÊNFASE EM AGENTES DE IA E AUTOMAÇÃO — SL91 SALVADOR PARALELA - CONCEITO EM VENDAS LTDA</title>
+    <id>urn:nexora:solides:bh-remoto:624644</id>
+    <link href="https://sl91.vagas.solides.com.br/vaga/624644?applicationSource=solides-mcp"/>
+    <updated>2026-12-05T20:35:42.173Z</updated>
+    <summary>Salvador, BA · Desenvolvimento de Software e Web, Inteligência Artificial · Python, JavaScript</summary>
   </entry>
 </feed>
