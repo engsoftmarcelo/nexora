@@ -301,14 +301,14 @@
   "reason": "área não técnica no título (\"direito\")"
  },
  {
-  "id": "solides:bh-remoto:935704",
+  "id": "solides:bh-remoto:935716",
   "company": "ASSOCIACAO PAULO DE TARSO",
   "title": "Acadêmico de Enfermagem",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "solides:bh-remoto:935716",
+  "id": "solides:bh-remoto:935704",
   "company": "ASSOCIACAO PAULO DE TARSO",
   "title": "Acadêmico de Enfermagem",
   "location": "Belo Horizonte/MG",
@@ -334,6 +334,13 @@
   "title": "Estágio em Marketing e Criação de Conteúdo",
   "location": "Contagem/MG",
   "reason": "área não técnica no título (\"marketing\")"
+ },
+ {
+  "id": "solides:bh-remoto:962360",
+  "company": "Atton Park Log",
+  "title": "Estagiario Engenharia",
+  "location": "Belo Horizonte/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "solides:bh-remoto:948518",
@@ -588,11 +595,25 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "smartrecruiters:BoschGroup:744000168599821",
+  "company": "Bosch",
+  "title": "ESTÁGIO SUPERIOR - CAMPINA GRANDE DO SUL - LOGÍSTICA  (36881)",
+  "location": "Campina Grande do Sul, PR",
+  "reason": "área não técnica no título (\"logística\")"
+ },
+ {
   "id": "smartrecruiters:BoschGroup:744000167033099",
   "company": "Bosch",
   "title": "ESTÁGIO SUPERIOR COMUNICAÇÃO INTERNA - SOROCABA (36845) ",
   "location": "Sorocaba, SP",
   "reason": "área não técnica no título (\"comunicação\")"
+ },
+ {
+  "id": "smartrecruiters:BoschGroup:744000168595639",
+  "company": "Bosch",
+  "title": "ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924) ",
+  "location": "Sorocaba, SP",
+  "reason": "área não técnica no título (\"controladoria\")"
  },
  {
   "id": "smartrecruiters:BoschGroup:744000167033129",
@@ -1043,6 +1064,13 @@
   "reason": "área não técnica no título (\"direito\")"
  },
  {
+  "id": "solides:bh-remoto:946594",
+  "company": "ECOVERDE PROJETOS E CONSULTORIA AMBIENTAL LTDA",
+  "title": "Estagiário de Projetos - Betim / MG (100% Presencial)",
+  "location": "Betim/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "solides:bh-remoto:942921",
   "company": "EDITORA DIALÉTICA",
   "title": "Estágio em Design | Banco de Talentos",
@@ -1288,13 +1316,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12748410",
-  "company": "Estágio MTC",
-  "title": "Estagiário (a) Curso Karatê",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:12973276",
   "company": "Estágio MTC",
   "title": "Estágio de Artes | Espaço da Criança",
@@ -1370,6 +1391,13 @@
   "title": "Estágio de RH",
   "location": "Contagem/MG",
   "reason": "área não técnica no título (\"rh\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13068352",
+  "company": "Forluz",
+  "title": "Estágio em Previdência",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:4816059",
@@ -1750,6 +1778,13 @@
   "reason": "área não técnica no título (\"fiscal\")"
  },
  {
+  "id": "solides:bh-remoto:962397",
+  "company": "GUIMARAES & VIEIRA DE MELLO",
+  "title": "Estágio em Direito Societário",
+  "location": "Belo Horizonte/MG",
+  "reason": "área não técnica no título (\"direito\")"
+ },
+ {
   "id": "solides:bh-remoto:250309",
   "company": "HABITUS INVESTIMENTOS",
   "title": "ESTAGIÁRIO BACKOFFICE",
@@ -1818,6 +1853,13 @@
   "title": "ESTAGIÁRIO NÍVEL SUPERIOR - PATRIMONIO",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"patrimônio\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13068224",
+  "company": "Hospital Mater Dei S/a",
+  "title": "ESTAGIARIO NIVEL SUPERIOR | ECONOMIA DA SAUDE",
+  "location": "Brasil",
+  "reason": "área não técnica no título (\"economia\")"
  },
  {
   "id": "gupy:mg-remoto:12950940",
@@ -2240,6 +2282,13 @@
   "reason": "área não técnica no título (\"administrativo\")"
  },
  {
+  "id": "solides:bh-remoto:970072",
+  "company": "KONICA MINOLTA HEALTHCARE DO BRASIL INDUSTRIA DE EQUIPAMENTO",
+  "title": "PROGRAMA DE ESTÁGIO 2027 | KONICA MINOLTA",
+  "location": "Nova Lima/MG",
+  "reason": "programa sem sinal de tecnologia (portal aberto)"
+ },
+ {
   "id": "solides:bh-remoto:944875",
   "company": "Laboratório interlab de Patologia LTDA",
   "title": "Estagiário Análises Clínicas - Manhã",
@@ -2254,11 +2303,18 @@
   "reason": "área não técnica no título (\"contabilidade\")"
  },
  {
+  "id": "solides:bh-remoto:970034",
+  "company": "LACERDA DINIZ ADVOGADOS",
+  "title": "Estagiário Societário",
+  "location": "Belo Horizonte/MG",
+  "reason": "área não técnica no título (\"societário\")"
+ },
+ {
   "id": "solides:bh-remoto:965912",
   "company": "LACERDA DINIZ ADVOGADOS",
-  "title": "Estagiário",
+  "title": "Estagiário Tributário",
   "location": "Belo Horizonte/MG",
-  "reason": "programa sem sinal de tecnologia (portal aberto)"
+  "reason": "área não técnica no título (\"tributário\")"
  },
  {
   "id": "solides:bh-remoto:962790",
@@ -3262,6 +3318,13 @@
   "reason": "área não técnica no título (\"civil\")"
  },
  {
+  "id": "solides:bh-remoto:970155",
+  "company": "REMOTIA SERVICOS LTDA",
+  "title": "Estágio em Engenharia – O&M de Usinas Solares",
+  "location": "Belo Horizonte/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "solides:bh-remoto:806660",
   "company": "RHBH GESTAO DE PESSOAS LTDA",
   "title": "ESTÁGIO ADMINISTRATIVO | Hibrido",
@@ -3595,6 +3658,13 @@
   "company": "SHAKERS CONSULTORIA E-COMMERCE E MIDIA DIGITAL LTDA",
   "title": "Estágio em Setup",
   "location": "São Paulo/SP",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:13068629",
+  "company": "Sicoob Sarom",
+  "title": "Estágio | Pimenta MG",
+  "location": "Pimenta, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
@@ -4051,13 +4121,6 @@
   "title": "Banco de Talentos - PUC CARREIRAS",
   "location": "Belo Horizonte/MG",
   "reason": "programa sem sinal de tecnologia (portal aberto)"
- },
- {
-  "id": "solides:bh-remoto:960061",
-  "company": "VERISSIMO, MOREIRA & SIMAS ADVOGADOS",
-  "title": "Estagiário(a) de Direito – Consultivo Tributário",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"direito\")"
  },
  {
   "id": "solides:bh-remoto:961833",
