@@ -301,14 +301,14 @@
   "reason": "área não técnica no título (\"direito\")"
  },
  {
-  "id": "solides:bh-remoto:935716",
+  "id": "solides:bh-remoto:935704",
   "company": "ASSOCIACAO PAULO DE TARSO",
   "title": "Acadêmico de Enfermagem",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "solides:bh-remoto:935704",
+  "id": "solides:bh-remoto:935716",
   "company": "ASSOCIACAO PAULO DE TARSO",
   "title": "Acadêmico de Enfermagem",
   "location": "Belo Horizonte/MG",
@@ -431,6 +431,13 @@
   "company": "Belgo Arames",
   "title": "Estagiário(a) de Processos",
   "location": "Itaúna, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:13065189",
+  "company": "Belgo Arames",
+  "title": "Estágio em Benefícios",
+  "location": "Contagem, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
@@ -966,6 +973,13 @@
   "reason": "área não técnica no título (\"financeiro\")"
  },
  {
+  "id": "solides:bh-remoto:892931",
+  "company": "CST - MEDICINA DO TRABALHO LTDA",
+  "title": "ESTAGIO EM BIBLIOTECONOMIA",
+  "location": "Belo Horizonte/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "solides:bh-remoto:745248",
   "company": "Darwin Seguros",
   "title": "Banco de Talentos — Darwin Seguros",
@@ -985,13 +999,6 @@
   "title": "Estagiário de Geotecnia | Belo Horizonte | Híbrido",
   "location": "Belo Horizonte/MG",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "solides:bh-remoto:890706",
-  "company": "DIAS COSTA SOCIEDADE DE ADVOGADOS",
-  "title": "Estagiário(a) de Direito",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"direito\")"
  },
  {
   "id": "solides:bh-remoto:513267",
@@ -1034,13 +1041,6 @@
   "title": "Estagiário - Direito/RH",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"direito\")"
- },
- {
-  "id": "solides:bh-remoto:946594",
-  "company": "ECOVERDE PROJETOS E CONSULTORIA AMBIENTAL LTDA",
-  "title": "Estagiário de Projetos - Betim / MG (100% Presencial)",
-  "location": "Betim/MG",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "solides:bh-remoto:942921",
@@ -1284,6 +1284,13 @@
   "id": "gupy:mg-remoto:12670790",
   "company": "Estágio MTC",
   "title": "Estagiário (a) - Espaço da Criança",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:12748410",
+  "company": "Estágio MTC",
+  "title": "Estagiário (a) Curso Karatê",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
@@ -2555,11 +2562,11 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "solides:bh-remoto:953723",
-  "company": "NTI BRASIL SOLUÇÕES DIGITAIS LTDA",
-  "title": "Estágio Técnico de Produtos | Estruturas",
-  "location": "Belo Horizonte/MG",
-  "reason": "título ambíguo e descrição sem termos técnicos"
+  "id": "gupy:mg-remoto:13065186",
+  "company": "Novos Talentos",
+  "title": "Estágio Administrativo",
+  "location": "Brasil",
+  "reason": "área não técnica no título (\"administrativo\")"
  },
  {
   "id": "solides:bh-remoto:953714",
@@ -2765,16 +2772,9 @@
   "reason": "área não técnica no título (\"obras\")"
  },
  {
-  "id": "solides:bh-remoto:944117",
-  "company": "PATRIMAR ENGENHARIA S.A.",
-  "title": "Estagiário(a) de engenharia civil - Vila da Serra/Nova Lima",
-  "location": "Nova Lima/MG",
-  "reason": "área não técnica no título (\"civil\")"
- },
- {
   "id": "solides:bh-remoto:595814",
   "company": "PATRIMAR ENGENHARIA S.A.",
-  "title": "Estagiario(a) de Engenharia Civil em Obra - Belo Horizonte (MG)",
+  "title": "Estagiario de Engenharia Civil - Obra - Belo Horizonte/MG",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"civil\")"
  },
@@ -3423,18 +3423,18 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:13029985",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Superior em Psicologia - Ambulatório de Reabilitação Autismo",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"psicologia\")"
- },
- {
   "id": "gupy:mg-remoto:12810589",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior em Psicologia - Faculdade de Saúde Santa Casa BH",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"psicologia\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12730334",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior em Serviço Social - Faculdade de Saúde Santa Casa BH",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:12694729",
@@ -3473,6 +3473,13 @@
  },
  {
   "id": "gupy:mg-remoto:12928591",
+  "company": "Santa Marcelina Educação",
+  "title": "Estagiário - Letras",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"letras\")"
+ },
+ {
+  "id": "gupy:mg-remoto:12947010",
   "company": "Santa Marcelina Educação",
   "title": "Estagiário - Letras",
   "location": "Belo Horizonte, Minas Gerais",
@@ -3535,6 +3542,13 @@
   "reason": "área não técnica no título (\"pedagogia\")"
  },
  {
+  "id": "gupy:mg-remoto:12198064",
+  "company": "Santa Marcelina Educação",
+  "title": "Estágio de Pedagogia - Ensino Fundamental I",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"pedagogia\")"
+ },
+ {
   "id": "gupy:mg-remoto:12897520",
   "company": "SANY do Brasil",
   "title": "Estagiário do RH",
@@ -3544,7 +3558,7 @@
  {
   "id": "gupy:mg-remoto:13030628",
   "company": "Sesc em Minas Gerais",
-  "title": "SPE-01142-26 - ESTAGIÁRIO(A) EM PSICOLOGIA, ADMINISTRAÇÃO, SERVIÇO SOCIAL - SESC PATOS DE MINAS/MG",
+  "title": "SPE-1142-26 - ESTAGIÁRIO(A) EM PSICOLOGIA, ADMINISTRAÇÃO, SERVIÇO SOCIAL - SESC PATOS DE MINAS/MG",
   "location": "Patos de Minas, Minas Gerais",
   "reason": "área não técnica no título (\"administração\")"
  },
@@ -4214,9 +4228,9 @@
   "reason": "área não técnica no título (\"administração\")"
  },
  {
-  "id": "gupy:mg-remoto:13062588",
+  "id": "gupy:mg-remoto:13064562",
   "company": "WEG - Estágio",
-  "title": "BETIM - PROGRAMA DE ESTÁGIO 2027 [TÉCNICO]",
+  "title": "BETIM - PROGRAMA DE ESTÁGIO 2027.1 [TÉCNICO]",
   "location": "Betim, Minas Gerais",
   "reason": "programa sem sinal de tecnologia (portal aberto)"
  },

@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-22T02:45:20.096Z</updated>
+  <updated>2026-12-22T16:59:30.952Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
+  <entry>
+    <title>Estagiário de Produto (AGSCAN) - Lavras/MG — GRUPO MINAS VERDE</title>
+    <id>urn:nexora:gupy:mg-remoto:13065631</id>
+    <link href="https://minasverde.gupy.io/job/eyJqb2JJZCI6MTMwNjU2MzEsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate"/>
+    <updated>2026-12-22T16:59:30.952Z</updated>
+    <summary>Lavras, MG · Produto e Experiência Técnica · Power BI, Excel, Figma, Jira</summary>
+  </entry>
   <entry>
     <title>Estágio Técnico - WoW e Segurança — Belgo Arames</title>
     <id>urn:nexora:gupy:mg-remoto:12783769</id>
@@ -347,12 +354,5 @@
     <link href="https://sl91.vagas.solides.com.br/vaga/751903?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Salvador, BA · Desenvolvimento de Software e Web · JavaScript, Node.js</summary>
-  </entry>
-  <entry>
-    <title>ESTÁGIO DESENVOLVIMENTO ÊNFASE EM AGENTES DE IA E AUTOMAÇÃO — SL91 SALVADOR PARALELA - CONCEITO EM VENDAS LTDA</title>
-    <id>urn:nexora:solides:bh-remoto:624644</id>
-    <link href="https://sl91.vagas.solides.com.br/vaga/624644?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Salvador, BA · Desenvolvimento de Software e Web, Inteligência Artificial · Python, JavaScript</summary>
   </entry>
 </feed>
