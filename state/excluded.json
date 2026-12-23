@@ -2501,9 +2501,9 @@
  {
   "id": "solides:bh-remoto:969445",
   "company": "MODULO TRANSPORTE E LOGISTICA LTDA",
-  "title": "Estágio em deparmento pessoal",
+  "title": "Estágio em departamento pessoal",
   "location": "Contagem/MG",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
+  "reason": "área não técnica no título (\"departamento pessoal\")"
  },
  {
   "id": "solides:bh-remoto:845938",
@@ -2558,13 +2558,6 @@
   "id": "solides:bh-remoto:965827",
   "company": "MPA AUTOMACAO E INTEGRACAO LTDA",
   "title": "Estagiário Engenharia Elétrica",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"elétrica\")"
- },
- {
-  "id": "solides:bh-remoto:962515",
-  "company": "MPA AUTOMACAO E INTEGRACAO LTDA",
-  "title": "Estágio de Engenharia Elétrica",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"elétrica\")"
  },
