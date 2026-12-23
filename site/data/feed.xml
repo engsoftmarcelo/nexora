@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-22T22:13:10.101Z</updated>
+  <updated>2026-12-23T16:45:57.903Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
+  <entry>
+    <title>Estágio em Desenvolvimento de Software — LACERDA DINIZ ADVOGADOS</title>
+    <id>urn:nexora:solides:bh-remoto:970272</id>
+    <link href="https://lacerdadiniz.vagas.solides.com.br/vaga/970272?applicationSource=solides-mcp"/>
+    <updated>2026-12-23T16:45:57.903Z</updated>
+    <summary>Belo Horizonte, MG · Desenvolvimento de Software e Web</summary>
+  </entry>
   <entry>
     <title>Estagiário de Produto (AGSCAN) - Lavras/MG — GRUPO MINAS VERDE</title>
     <id>urn:nexora:gupy:mg-remoto:13065631</id>
@@ -179,13 +186,6 @@
     <link href="https://solides.jobs/vacancies/350935?origem=portal"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>Belo Horizonte, MG · Ciência de Dados e Analytics · SQL</summary>
-  </entry>
-  <entry>
-    <title>Estágio em Suporte TI — Grupo Fácil</title>
-    <id>urn:nexora:solides:bh-remoto:960159</id>
-    <link href="https://grupofacil.vagas.solides.com.br/vaga/960159?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Belo Horizonte, MG</summary>
   </entry>
   <entry>
     <title>ESTAGIARIO - CENTRO DE SUSTENTACAO E SUPORTE TECNICO DE SISTEMAS — Grupo Orizonti</title>

@@ -14,13 +14,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12996590",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio em Agência | Belo Horizonte / MG | PA Abílio Machado",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13034076",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | Belo Horizonte / MG | PA São José",
@@ -53,13 +46,6 @@
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | Teófilo Otoni / MG",
   "location": "Teófilo Otoni, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12998023",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio em Agência | Uberaba / MG | PA Av Leopoldino",
-  "location": "Uberaba, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
@@ -602,13 +588,6 @@
   "reason": "área não técnica no título (\"logística\")"
  },
  {
-  "id": "smartrecruiters:BoschGroup:744000167033099",
-  "company": "Bosch",
-  "title": "ESTÁGIO SUPERIOR COMUNICAÇÃO INTERNA - SOROCABA (36845) ",
-  "location": "Sorocaba, SP",
-  "reason": "área não técnica no título (\"comunicação\")"
- },
- {
   "id": "smartrecruiters:BoschGroup:744000168595639",
   "company": "Bosch",
   "title": "ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924) ",
@@ -950,6 +929,13 @@
   "title": "Estágio em Engenharia - Equipamento Original Truck Tires",
   "location": "Jundiaí, SP",
   "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "smartrecruiters:Continental:744000168744399",
+  "company": "Continental",
+  "title": "Estágio em Trade Marketing ",
+  "location": "Jundiaí, , Brazil",
+  "reason": "área não técnica no título (\"marketing\")"
  },
  {
   "id": "solides:bh-remoto:963452",
@@ -1335,6 +1321,20 @@
   "title": "Estágio em Pré-Vendas / Comercial (100% Remoto)",
   "location": "Brasil",
   "reason": "área não técnica no título (\"vendas\")"
+ },
+ {
+  "id": "solides:bh-remoto:970260",
+  "company": "FERTGROUP S.A.",
+  "title": "ESTÁGIO DE LABORATÓRIO - REPRODUÇÃO HUMANA (LifeSearch) - MG (RP 416)",
+  "location": "Belo Horizonte/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "solides:bh-remoto:970259",
+  "company": "FERTGROUP S.A.",
+  "title": "ESTÁGIO OBRIGATÓRIO - REPRODUÇÃO HUMANA (LifeSearch) - MG (RP 417)",
+  "location": "Belo Horizonte/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "solides:bh-remoto:840662",
@@ -2625,13 +2625,6 @@
   "reason": "área não técnica no título (\"administrativo\")"
  },
  {
-  "id": "solides:bh-remoto:953714",
-  "company": "NTI BRASIL SOLUÇÕES DIGITAIS LTDA",
-  "title": "Estágio Técnico de Produtos | Infraestruturas",
-  "location": "Belo Horizonte/MG",
-  "reason": "título ambíguo e descrição sem termos técnicos"
- },
- {
   "id": "solides:bh-remoto:905352",
   "company": "Núcleo De Diagnóstico E Tratamento Em Urologia",
   "title": "Banco de Talentos",
@@ -2758,6 +2751,13 @@
   "reason": "área não técnica no título (\"recursos humanos\")"
  },
  {
+  "id": "gupy:mg-remoto:12848565",
+  "company": "Pampulha Iate Clube",
+  "title": "Estagiário Musculação",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12789053",
   "company": "Pampulha Iate Clube",
   "title": "Estagiário Musculação",
@@ -2786,9 +2786,30 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "gupy:mg-remoto:12850224",
+  "company": "Pampulha Iate Clube",
+  "title": "Estagiário Recreação",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:12848742",
+  "company": "Pampulha Iate Clube",
+  "title": "Estagiário Recreação",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12844264",
   "company": "Pampulha Iate Clube",
   "title": "Estagiário Recreação",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:12850046",
+  "company": "Pampulha Iate Clube",
+  "title": "Estagiário Recreação (natação)",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
@@ -3241,6 +3262,13 @@
   "reason": "área não técnica no título (\"arquitetura e urbanismo\")"
  },
  {
+  "id": "gupy:mg-remoto:13071601",
+  "company": "Rede Mário Penna",
+  "title": "ESTAGIÁRIO - CENTRAL DE MATERIAL DE ESTERILIZAÇÃO",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12872727",
   "company": "Rede Mário Penna",
   "title": "ESTAGIÁRIO - ENFERMAGEM - UNIDADE DE INTERNAÇÃO",
@@ -3290,7 +3318,7 @@
   "reason": "área não técnica no título (\"psicologia\")"
  },
  {
-  "id": "gupy:mg-remoto:12516290",
+  "id": "gupy:mg-remoto:13070728",
   "company": "Rede Mário Penna",
   "title": "ESTAGIO DE SERVIÇO SOCIAL",
   "location": "Belo Horizonte, Minas Gerais",
@@ -3316,6 +3344,13 @@
   "title": "Estagiário(a) de Engenharia Civil",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"civil\")"
+ },
+ {
+  "id": "solides:bh-remoto:970453",
+  "company": "REMOTIA SERVICOS LTDA",
+  "title": "Estagiário Administrativo Financeiro",
+  "location": "Belo Horizonte/MG",
+  "reason": "área não técnica no título (\"financeiro\")"
  },
  {
   "id": "solides:bh-remoto:970155",
@@ -3356,6 +3391,13 @@
   "id": "gupy:mg-remoto:12913051",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior - Atração e Seleção",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "gupy:mg-remoto:13009717",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior - CDT - Manhã",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
@@ -3461,6 +3503,13 @@
   "id": "gupy:mg-remoto:12965403",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior em Enfermagem - Central de Material Esterilizado",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"enfermagem\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13050379",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior em Enfermagem - Cuidados Clínicos - HSL",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"enfermagem\")"
  },
@@ -3617,6 +3666,13 @@
   "title": "Estagiário do RH",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"rh\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13048427",
+  "company": "Sesc em Minas Gerais",
+  "title": "SPE- 1187-26 - ESTAGIÁRIO(A) EM EDUCAÇÃO FÍSICA - SESC UBERABA/ MG",
+  "location": "Uberaba, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:13030628",
@@ -4060,13 +4116,6 @@
   "reason": "área não técnica no título (\"elétrica\")"
  },
  {
-  "id": "gupy:mg-remoto:12823966",
-  "company": "Valenet Carreiras",
-  "title": "[Central de Relacionamento] Estagiário de Contact Center",
-  "location": "Itabira, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:12936206",
   "company": "Valenet Carreiras",
   "title": "[Comunicação Interna] Estagiário de Comunicação Interna",
@@ -4144,13 +4193,6 @@
   "reason": "área não técnica no título (\"vendas\")"
  },
  {
-  "id": "solides:bh-remoto:954514",
-  "company": "VIC ENGENHARIA S/A",
-  "title": "Estagiário de Inteligência de Vendas",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"vendas\")"
- },
- {
   "id": "solides:bh-remoto:965580",
   "company": "VIC ENGENHARIA S/A",
   "title": "Estagiario em Engenharia Civil - Banco de Talentos",
@@ -4177,13 +4219,6 @@
   "title": "323322 - ESTAGIARIA OU ESTAGIARIO EM EXCELÊNCIA OPERACIONAL 6H",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12999608",
-  "company": "VLI - portal de vagas externas",
-  "title": "328631 - ESTAGIARIA SUPERIOR 6H - FISCAL E TRIBUTARIA - EXCLUSIVA MULHER",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"fiscal\")"
  },
  {
   "id": "gupy:mg-remoto:13020318",
