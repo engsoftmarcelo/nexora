@@ -602,34 +602,6 @@
   "reason": "área não técnica no título (\"logística\")"
  },
  {
-  "id": "greenhouse:btgpactual:6293817004",
-  "company": "BTG Pactual",
-  "title": "Estagiário Jurídico | Corretora",
-  "location": "São Paulo",
-  "reason": "área não técnica no título (\"jurídico\")"
- },
- {
-  "id": "greenhouse:btgpactual:6275629004",
-  "company": "BTG Pactual",
-  "title": "Estágio em Finanças | Vaga Afirmativa para Pessoas com Deficiência",
-  "location": "São Paulo",
-  "reason": "área não técnica no título (\"finanças\")"
- },
- {
-  "id": "greenhouse:btgpactual:6173866004",
-  "company": "BTG Pactual",
-  "title": "Estágio Jurídico | Contencioso",
-  "location": "São Paulo",
-  "reason": "área não técnica no título (\"jurídico\")"
- },
- {
-  "id": "greenhouse:btgpactual:6301532004",
-  "company": "BTG Pactual",
-  "title": "Estágio Regular em Capital Privado   ",
-  "location": "São Paulo",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "solides:bh-remoto:918146",
   "company": "BUYCO TECNOLOGIA EM NEGOCIOS S.A.",
   "title": "Estágio Contabilidade",
@@ -2154,34 +2126,6 @@
   "title": "Estagiario Designer grafico Digital",
   "location": "São Paulo/SP",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "greenhouse:inter:4685799005",
-  "company": "Inter",
-  "title": "BANCO DE TALENTOS (OPORTUNIDADES DE ESTÁGIO) | FINANCE ",
-  "location": "Belo Horizonte, MG; São Paulo, SP",
-  "reason": "área não técnica no título (\"finance\")"
- },
- {
-  "id": "greenhouse:inter:4764291005",
-  "company": "Inter",
-  "title": "INTERN | INTER SHOP GLOBAL",
-  "location": "Belo Horizonte, MG",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "greenhouse:inter:4759964005",
-  "company": "Inter",
-  "title": "INTERN | ONBOARDING OPERATIONS BR MG",
-  "location": "Belo Horizonte, MG",
-  "reason": "área não técnica no título (\"operations\")"
- },
- {
-  "id": "greenhouse:inter:4760873005",
-  "company": "Inter",
-  "title": "INTERN | WHOLESALE COMMERCIAL STRATEGY MG",
-  "location": "Belo Horizonte, MG",
-  "reason": "área não técnica no título (\"strategy\")"
  },
  {
   "id": "solides:bh-remoto:890316",
@@ -4303,26 +4247,5 @@
   "title": "Estágio em Marketing Digital",
   "location": "Barueri/SP",
   "reason": "área não técnica no título (\"marketing\")"
- },
- {
-  "id": "greenhouse:wildlifestudios:8631628002",
-  "company": "Wildlife Studios",
-  "title": "Creative Strategy Intern ",
-  "location": "São Paulo",
-  "reason": "área não técnica no título (\"strategy\")"
- },
- {
-  "id": "greenhouse:wildlifestudios:8946992002",
-  "company": "Wildlife Studios",
-  "title": "Growth & User Acquisition Intern ",
-  "location": "São Paulo",
-  "reason": "área não técnica no título (\"growth\")"
- },
- {
-  "id": "greenhouse:xpinc:8639452002",
-  "company": "XP Inc.",
-  "title": "Estagiário(a) | Corporate Desk",
-  "location": "São Paulo, SP",
-  "reason": "área não técnica no título (\"desk\")"
  }
 ]
