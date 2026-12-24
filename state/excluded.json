@@ -7,13 +7,6 @@
   "reason": "área não técnica no título (\"comercial\")"
  },
  {
-  "id": "gupy:mg-remoto:12808533",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio em Agência - Teófilo Otoni / MG",
-  "location": "Teófilo Otoni, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13034076",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | Belo Horizonte / MG | PA São José",
@@ -39,13 +32,6 @@
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | Pedro Leopoldo / MG",
   "location": "Pedro Leopoldo, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12669195",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio em Agência | Teófilo Otoni / MG",
-  "location": "Teófilo Otoni, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
@@ -1603,13 +1589,6 @@
   "reason": "área não técnica no título (\"controladoria\")"
  },
  {
-  "id": "gupy:mg-remoto:12417372",
-  "company": "Grupo Carbel",
-  "title": "ESTAGIÁRIO DIREITO | GRUPO CARBEL",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"direito\")"
- },
- {
   "id": "gupy:mg-remoto:13044203",
   "company": "GRUPO IGL",
   "title": "ESTÁGIO EM VENDAS - BEL LAR",
@@ -2184,6 +2163,13 @@
   "reason": "área não técnica no título (\"finance\")"
  },
  {
+  "id": "greenhouse:inter:4764291005",
+  "company": "Inter",
+  "title": "INTERN | INTER SHOP GLOBAL",
+  "location": "Belo Horizonte, MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "greenhouse:inter:4759964005",
   "company": "Inter",
   "title": "INTERN | ONBOARDING OPERATIONS BR MG",
@@ -2383,6 +2369,13 @@
   "id": "gupy:mg-remoto:13017788",
   "company": "Mais Pet Planos Veterinários",
   "title": "Estagiário de Medicina Veterinária | Belo Horizonte",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"veterinária\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13075382",
+  "company": "Mais Pet Planos Veterinários",
+  "title": "Estágio Obrigatório de Medicina Veterinária | Belo Horizonte",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"veterinária\")"
  },
@@ -3105,13 +3098,6 @@
   "company": "Programas de Entrada Usiminas",
   "title": "Programa de Estágio Superior | Santa Luzia/MG 1.2027",
   "location": "Santa Luzia, Minas Gerais",
-  "reason": "programa sem sinal de tecnologia (portal aberto)"
- },
- {
-  "id": "gupy:mg-remoto:12952565",
-  "company": "Programas de Entrada Usiminas",
-  "title": "Programa de Estágio Técnico | Ipatinga/MG 1.2027",
-  "location": "Ipatinga, Minas Gerais",
   "reason": "programa sem sinal de tecnologia (portal aberto)"
  },
  {
@@ -3945,20 +3931,6 @@
   "company": "Strata Engenharia",
   "title": "Estagiário - Engenharia Civil/Engenharia de Transportes",
   "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"civil\")"
- },
- {
-  "id": "gupy:mg-remoto:11748424",
-  "company": "STRATA ENGENHARIA",
-  "title": "Estagiário de Projetos - Engenharia Civil e Engenharia de Transportes",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"civil\")"
- },
- {
-  "id": "gupy:mg-remoto:11596649",
-  "company": "STRATA ENGENHARIA",
-  "title": "Estágio - Engenharia Civil/Transportes/Arquitetura",
-  "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"civil\")"
  },
  {
