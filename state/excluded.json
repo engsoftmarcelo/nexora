@@ -3017,13 +3017,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:12850161",
-  "company": "Programa de Estágio Santa Casa BH",
-  "title": "Estágio Nível Médio - Técnico de Farmácia - Farmácia Satélite",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"farmácia\")"
- },
- {
   "id": "gupy:mg-remoto:11256067",
   "company": "Programa de Estágio Santa Casa BH",
   "title": "Estágio Nível Médio - Técnico de Farmácia - Farmácia Satélite",
@@ -3500,13 +3493,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:12846975",
-  "company": "Santa Casa BH",
-  "title": "Estagio Nível Superior em Enfermagem - UTI Neonatal",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
   "id": "gupy:mg-remoto:12810589",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior em Psicologia - Faculdade de Saúde Santa Casa BH",
@@ -3869,20 +3855,6 @@
   "title": "ASSISTENTE COMERCIAL (PÓS-VENDA)- BETIM/MG",
   "location": "Betim/MG",
   "reason": "área não técnica no título (\"comercial\")"
- },
- {
-  "id": "solides:bh-remoto:850302",
-  "company": "SOLVE OPERACAO, MANUTENCAO E COMISSIONAMENTO DE SISTEMAS FOTOVOLTAICOS LTDA",
-  "title": "Estagiário Comercial",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"comercial\")"
- },
- {
-  "id": "solides:bh-remoto:889915",
-  "company": "SOLVE OPERACAO, MANUTENCAO E COMISSIONAMENTO DE SISTEMAS FOTOVOLTAICOS LTDA",
-  "title": "Estágio em Engenharia",
-  "location": "Belo Horizonte/MG",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:12969229",
