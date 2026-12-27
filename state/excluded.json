@@ -1092,20 +1092,6 @@
   "reason": "área não técnica no título (\"nutrição\")"
  },
  {
-  "id": "gupy:mg-remoto:12851442",
-  "company": "Elifegroup",
-  "title": "Estágio em Mídias Sociais | CRM | Remoto",
-  "location": "Brasil",
-  "reason": "área não técnica no título (\"mídias sociais\")"
- },
- {
-  "id": "gupy:mg-remoto:12850982",
-  "company": "Elifegroup",
-  "title": "Estágio em Mídias Sociais | Monitoramento | Remoto",
-  "location": "Brasil",
-  "reason": "área não técnica no título (\"mídias sociais\")"
- },
- {
   "id": "gupy:mg-remoto:12590684",
   "company": "Elite",
   "title": "Elite 2026 | Estagiário Pedagógico Auxiliar/Mediador - Floresta (MG)",
@@ -3241,13 +3227,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:12794843",
-  "company": "Rede Mário Penna",
-  "title": "ESTAGIÁRIO (A) - FARMÁCIA",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"farmácia\")"
- },
- {
   "id": "gupy:mg-remoto:12896621",
   "company": "Rede Mário Penna",
   "title": "ESTAGIÁRIO (A) ADMINISTRATIVO",
@@ -3274,13 +3253,6 @@
   "title": "ESTAGIÁRIO(A) ENFERMAGEM - ESTOMATERAPIA",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
-  "id": "gupy:mg-remoto:12789738",
-  "company": "Rede Mário Penna",
-  "title": "ESTAGIO DE PSICOLOGIA",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"psicologia\")"
  },
  {
   "id": "gupy:mg-remoto:13070728",
@@ -3493,13 +3465,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:12810589",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Superior em Psicologia - Faculdade de Saúde Santa Casa BH",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"psicologia\")"
- },
- {
   "id": "gupy:mg-remoto:12730334",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior em Serviço Social - Faculdade de Saúde Santa Casa BH",
@@ -3603,13 +3568,6 @@
   "title": "Estágio - Química",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"química\")"
- },
- {
-  "id": "gupy:mg-remoto:12790288",
-  "company": "Santa Marcelina Educação",
-  "title": "Estágio de Pedagogia - Ensino Fundamental I",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"pedagogia\")"
  },
  {
   "id": "gupy:mg-remoto:12198064",
