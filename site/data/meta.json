@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T16:23:33.231Z",
- "durationMs": 34517,
+ "generatedAt": "2026-12-27T21:29:51.357Z",
+ "durationMs": 36387,
  "settings": {
   "newDays": 7,
   "includeAbroad": false
@@ -21,7 +21,7 @@
    "listed": 393,
    "internships": 388,
    "included": 43,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "gupy",
@@ -31,7 +31,7 @@
    "listed": 242,
    "internships": 242,
    "included": 19,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "workable",
@@ -41,7 +41,7 @@
    "listed": 259,
    "internships": 25,
    "included": 6,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -51,7 +51,7 @@
    "listed": 213,
    "internships": 9,
    "included": 5,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -61,7 +61,7 @@
    "listed": 44,
    "internships": 4,
    "included": 1,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "smartrecruiters",
@@ -71,7 +71,7 @@
    "listed": 94,
    "internships": 15,
    "included": 1,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -81,7 +81,7 @@
    "listed": 283,
    "internships": 2,
    "included": 1,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -91,7 +91,7 @@
    "listed": 171,
    "internships": 1,
    "included": 1,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "smartrecruiters",
@@ -101,7 +101,7 @@
    "listed": 24,
    "internships": 4,
    "included": 1,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -111,7 +111,7 @@
    "listed": 83,
    "internships": 6,
    "included": 1,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -121,7 +121,7 @@
    "listed": 9,
    "internships": 3,
    "included": 1,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -131,7 +131,7 @@
    "listed": 107,
    "internships": 2,
    "included": 1,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -141,7 +141,7 @@
    "listed": 48,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "ashby",
@@ -151,7 +151,7 @@
    "listed": 20,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -161,7 +161,7 @@
    "listed": 27,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -171,7 +171,7 @@
    "listed": 198,
    "internships": 11,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -181,7 +181,7 @@
    "listed": 8,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -191,7 +191,7 @@
    "listed": 319,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "lever",
@@ -201,7 +201,7 @@
    "listed": 65,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -211,27 +211,27 @@
    "listed": 115,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
    "token": "cloudflare",
    "company": "Cloudflare",
    "ok": true,
-   "listed": 541,
+   "listed": 540,
    "internships": 8,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
    "token": "databricks",
    "company": "Databricks",
    "ok": true,
-   "listed": 717,
+   "listed": 716,
    "internships": 11,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -241,7 +241,7 @@
    "listed": 375,
    "internships": 4,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -251,17 +251,17 @@
    "listed": 49,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
    "token": "elastic",
    "company": "Elastic",
    "ok": true,
-   "listed": 316,
+   "listed": 315,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -271,7 +271,7 @@
    "listed": 74,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -281,7 +281,7 @@
    "listed": 246,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -291,7 +291,7 @@
    "listed": 20,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "lever",
@@ -301,7 +301,7 @@
    "listed": 20,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -311,7 +311,7 @@
    "listed": 441,
    "internships": 7,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "lever",
@@ -321,7 +321,7 @@
    "listed": 6,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "ashby",
@@ -331,7 +331,7 @@
    "listed": 90,
    "internships": 1,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -341,7 +341,7 @@
    "listed": 77,
    "internships": 1,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -351,7 +351,7 @@
    "listed": 0,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "smartrecruiters",
@@ -361,7 +361,7 @@
    "listed": 166,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "lever",
@@ -371,7 +371,7 @@
    "listed": 0,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "lever",
@@ -381,7 +381,7 @@
    "listed": 2,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -391,7 +391,7 @@
    "listed": 209,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -401,7 +401,7 @@
    "listed": 722,
    "internships": 15,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -411,7 +411,7 @@
    "listed": 311,
    "internships": 4,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "lever",
@@ -421,7 +421,7 @@
    "listed": 25,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "ashby",
@@ -431,7 +431,7 @@
    "listed": 13,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -441,7 +441,7 @@
    "listed": 111,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -451,7 +451,7 @@
    "listed": 33,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "greenhouse",
@@ -461,7 +461,7 @@
    "listed": 66,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   },
   {
    "provider": "manual",
@@ -471,7 +471,7 @@
    "listed": 0,
    "internships": 0,
    "included": 0,
-   "lastSuccessAt": "2026-12-27T16:23:33.231Z"
+   "lastSuccessAt": "2026-12-27T21:29:51.357Z"
   }
  ]
 }
