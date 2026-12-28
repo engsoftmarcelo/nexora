@@ -1,8 +1,111 @@
 {
- "generatedAt": "2026-12-27T21:29:51.357Z",
+ "generatedAt": "2026-12-28T20:12:16.189Z",
  "rulesVersion": "2026-12-05.2",
  "taxonomyVersion": "1.0",
  "postings": [
+  {
+   "id": "greenhouse:c6bank:4766838005",
+   "provider": "greenhouse",
+   "tenant": "c6bank",
+   "company": "C6 Bank",
+   "title": "Pessoa Estagiária em Product Design | Inovação",
+   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4766838005",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP",
+   "scope": "brasil",
+   "workplace": null,
+   "areas": [
+    "produto"
+   ],
+   "specializations": [
+    "ux",
+    "prototipagem"
+   ],
+   "evidence": {
+    "produto": [
+     "product design",
+     "discovery",
+     "figma",
+     "protótipos",
+     "wireframes",
+     "design system"
+    ]
+   },
+   "techs": [
+    "Figma"
+   ],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-12-28T13:11:53-05:00",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-28T20:12:16.189Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "solides:bh-remoto:971138",
+   "provider": "solides",
+   "tenant": "bh-remoto",
+   "company": "LIVVA",
+   "title": "ESTAGIÁRIO (A) DE ATENDIMENTO (HELPDESK)",
+   "url": "https://livva.vagas.solides.com.br/vaga/971138?applicationSource=solides-mcp",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "Bauru, SP",
+     "city": "Bauru",
+     "uf": "SP",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "Bauru, SP",
+   "scope": "brasil",
+   "workplace": "remoto",
+   "areas": [
+    "sustentacao"
+   ],
+   "specializations": [
+    "service-desk"
+   ],
+   "evidence": {
+    "sustentacao": [
+     "help desk",
+     "chamados"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": false,
+   "deadline": null,
+   "postedAt": "2026-12-28T12:00:00.000Z",
+   "confidence": "alta",
+   "review": [],
+   "firstSeenAt": "2026-12-28T20:12:16.189Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
   {
    "id": "greenhouse:xpinc:8934810002",
    "provider": "greenhouse",
@@ -59,7 +162,7 @@
     "título mistura tecnologia com \"auditoria\""
    ],
    "firstSeenAt": "2026-12-23T22:00:02.221Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -105,7 +208,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-23T16:45:57.903Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -165,7 +268,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-22T16:59:30.952Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -216,7 +319,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-18T21:14:27.756Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -268,7 +371,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-16T19:31:49.365Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -321,7 +424,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-16T04:26:06.231Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -373,7 +476,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-16T04:26:06.231Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -436,7 +539,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-16T04:26:06.231Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -489,7 +592,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-11T02:46:29.197Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -566,7 +669,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-11T02:46:29.197Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -630,7 +733,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -688,7 +791,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -755,7 +858,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -801,7 +904,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -859,7 +962,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -907,7 +1010,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -957,7 +1060,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1007,7 +1110,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1058,7 +1161,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1099,7 +1202,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1140,7 +1243,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1189,7 +1292,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1242,7 +1345,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1285,7 +1388,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1334,7 +1437,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1387,7 +1490,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1447,7 +1550,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1499,7 +1602,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1540,7 +1643,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1585,7 +1688,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1644,7 +1747,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1692,7 +1795,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1745,7 +1848,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1790,7 +1893,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1852,7 +1955,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1894,7 +1997,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1938,7 +2041,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1981,7 +2084,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2026,7 +2129,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2067,7 +2170,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2110,7 +2213,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2163,7 +2266,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2208,7 +2311,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2258,7 +2361,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2302,7 +2405,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2346,7 +2449,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2396,7 +2499,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2446,7 +2549,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2500,7 +2603,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2566,7 +2669,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2620,7 +2723,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2679,7 +2782,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2727,7 +2830,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2781,7 +2884,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2845,7 +2948,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2893,7 +2996,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2960,7 +3063,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3023,7 +3126,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3087,7 +3190,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3132,7 +3235,7 @@
     "título sem \"estágio\"; tipo de contratação da fonte indica estágio"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3196,7 +3299,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3259,7 +3362,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3318,7 +3421,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3376,7 +3479,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3422,7 +3525,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3488,7 +3591,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3555,7 +3658,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3618,7 +3721,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3697,7 +3800,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3769,7 +3872,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3834,7 +3937,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3885,7 +3988,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:51.283Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3936,7 +4039,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:51.283Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3997,7 +4100,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:06.098Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4046,7 +4149,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:06.098Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4100,7 +4203,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4161,7 +4264,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4202,7 +4305,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4244,7 +4347,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4291,7 +4394,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4353,7 +4456,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-27T21:29:51.357Z",
+   "lastSeenAt": "2026-12-28T20:12:16.189Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0

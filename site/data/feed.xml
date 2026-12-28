@@ -2,9 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Nexora: estágios em tecnologia</title>
   <id>https://engsoftmarcelo.github.io/nexora/</id>
-  <updated>2026-12-27T21:29:51.357Z</updated>
+  <updated>2026-12-28T20:12:16.189Z</updated>
   <link href="https://engsoftmarcelo.github.io/nexora/"/>
   <link rel="self" href="https://engsoftmarcelo.github.io/nexora/data/feed.xml"/>
+  <entry>
+    <title>Pessoa Estagiária em Product Design | Inovação — C6 Bank</title>
+    <id>urn:nexora:greenhouse:c6bank:4766838005</id>
+    <link href="https://job-boards.greenhouse.io/c6bank/jobs/4766838005"/>
+    <updated>2026-12-28T20:12:16.189Z</updated>
+    <summary>São Paulo, SP · Produto e Experiência Técnica · Figma</summary>
+  </entry>
+  <entry>
+    <title>ESTAGIÁRIO (A) DE ATENDIMENTO (HELPDESK) — LIVVA</title>
+    <id>urn:nexora:solides:bh-remoto:971138</id>
+    <link href="https://livva.vagas.solides.com.br/vaga/971138?applicationSource=solides-mcp"/>
+    <updated>2026-12-28T20:12:16.189Z</updated>
+    <summary>Bauru, SP · Sustentação e Integrações</summary>
+  </entry>
   <entry>
     <title>Estágio em Dados e Soluções em Auditoria Interna — XP Inc.</title>
     <id>urn:nexora:greenhouse:xpinc:8934810002</id>
@@ -340,19 +354,5 @@
     <link href="https://shakersagencia.vagas.solides.com.br/vaga/387861?applicationSource=solides-mcp"/>
     <updated>2026-12-05T20:35:42.173Z</updated>
     <summary>São Paulo, SP · Desenvolvimento de Software e Web</summary>
-  </entry>
-  <entry>
-    <title>ESTÁGIO EM DESENVOLVIMENTO - NODES.JS — SL91 SALVADOR PARALELA - CONCEITO EM VENDAS LTDA</title>
-    <id>urn:nexora:solides:bh-remoto:751903</id>
-    <link href="https://sl91.vagas.solides.com.br/vaga/751903?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Salvador, BA · Desenvolvimento de Software e Web · JavaScript, Node.js</summary>
-  </entry>
-  <entry>
-    <title>ESTÁGIO DESENVOLVIMENTO ÊNFASE EM AGENTES DE IA E AUTOMAÇÃO — SL91 SALVADOR PARALELA - CONCEITO EM VENDAS LTDA</title>
-    <id>urn:nexora:solides:bh-remoto:624644</id>
-    <link href="https://sl91.vagas.solides.com.br/vaga/624644?applicationSource=solides-mcp"/>
-    <updated>2026-12-05T20:35:42.173Z</updated>
-    <summary>Salvador, BA · Desenvolvimento de Software e Web, Inteligência Artificial · Python, JavaScript</summary>
   </entry>
 </feed>
