@@ -14,13 +14,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12669579",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio em Agência | Contagem/MG (PA Av João César de Oliveira)",
-  "location": "Contagem, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13034010",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | Pedro Leopoldo / MG",
@@ -273,14 +266,14 @@
   "reason": "área não técnica no título (\"direito\")"
  },
  {
-  "id": "solides:bh-remoto:935704",
+  "id": "solides:bh-remoto:935716",
   "company": "ASSOCIACAO PAULO DE TARSO",
   "title": "Acadêmico de Enfermagem",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "solides:bh-remoto:935716",
+  "id": "solides:bh-remoto:935704",
   "company": "ASSOCIACAO PAULO DE TARSO",
   "title": "Acadêmico de Enfermagem",
   "location": "Belo Horizonte/MG",
@@ -550,13 +543,6 @@
   "company": "Bosch",
   "title": "ESTÁGIO SUPERIOR - AFIRMATIVA PARA MULHERES NEGRAS (36576)",
   "location": "Campinas, SP",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "smartrecruiters:BoschGroup:744000166214609",
-  "company": "Bosch",
-  "title": "ESTÁGIO SUPERIOR - BELO HORIZONTE (36221)",
-  "location": "Belo Horizonte, MG",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
@@ -1575,6 +1561,13 @@
   "reason": "área não técnica no título (\"comercial\")"
  },
  {
+  "id": "gupy:mg-remoto:12973574",
+  "company": "Grupo BAUMINAS",
+  "title": "Estagiário Administrativo - Engenharia e Projetos",
+  "location": "Cataguases, Minas Gerais",
+  "reason": "área não técnica no título (\"administrativo\")"
+ },
+ {
   "id": "solides:bh-remoto:950451",
   "company": "GRUPO BEL DE COMUNICAÇÃO",
   "title": "ESTAGIÁRIO - JORNALISMO",
@@ -1702,13 +1695,6 @@
  },
  {
   "id": "gupy:mg-remoto:13060997",
-  "company": "Grupo Orizonti",
-  "title": "ESTAGIARIO DE ENFERMAGEM - UNIDADE DE INTERNACAO",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
-  "id": "gupy:mg-remoto:12826332",
   "company": "Grupo Orizonti",
   "title": "ESTAGIARIO DE ENFERMAGEM - UNIDADE DE INTERNACAO",
   "location": "Belo Horizonte, Minas Gerais",
@@ -1855,6 +1841,13 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
+  "id": "gupy:mg-remoto:13052245",
+  "company": "Hospital Felício Rocho",
+  "title": "Estagiário Nível Superior - Recursos Humanos",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"recursos humanos\")"
+ },
+ {
   "id": "gupy:mg-remoto:12943352",
   "company": "Hospital Mater Dei S/a",
   "title": "ESTAGIÁRIO NÍVEL SUPERIOR - PATRIMONIO",
@@ -1937,13 +1930,6 @@
   "title": "Estagiário -CTI I - unidade Concórdia",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12398926",
-  "company": "Hospital São Francisco",
-  "title": "Estagiário -FARMACIA CENTRAL- unidade Concordia",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"farmácia\")"
  },
  {
   "id": "gupy:mg-remoto:13028182",
@@ -2702,6 +2688,13 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
+  "id": "solides:bh-remoto:971593",
+  "company": "OCULARE MEDICINA ESPECIALIZADA LTDA",
+  "title": "ESTÁGIO EM BIOMEDICINA",
+  "location": "Belo Horizonte/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "solides:bh-remoto:756046",
   "company": "OLIVEIRA MARQUES BENFICA ADVOCACIA",
   "title": "ESTAGIÁRIO TRABALHISTA",
@@ -3297,6 +3290,13 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
+  "id": "gupy:mg-remoto:13083562",
+  "company": "Rede Mário Penna",
+  "title": "ESTAGIÁRIO (A) - FARMÁCIA",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"farmácia\")"
+ },
+ {
   "id": "gupy:mg-remoto:12896621",
   "company": "Rede Mário Penna",
   "title": "ESTAGIÁRIO (A) ADMINISTRATIVO",
@@ -3500,6 +3500,20 @@
   "reason": "área não técnica no título (\"administrativo\")"
  },
  {
+  "id": "gupy:mg-remoto:13052671",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior Em Enfermagem - Alta Complexidade",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"enfermagem\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13070805",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior Em Enfermagem - Alta Complexidade",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"enfermagem\")"
+ },
+ {
   "id": "gupy:mg-remoto:13009231",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior em Enfermagem - Ambulatório Especializado",
@@ -3540,6 +3554,13 @@
   "title": "Estágio Nível Superior em Farmácia - Farmácia Clínica",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"farmácia\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13072665",
+  "company": "Santa Casa BH",
+  "title": "Estágio Nível Superior em Nutrição - Ambulatório de Reabilitação Autismo",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"nutrição\")"
  },
  {
   "id": "gupy:mg-remoto:12730334",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T03:47:20.902Z",
+ "generatedAt": "2026-12-29T17:26:12.131Z",
  "rulesVersion": "2026-12-05.2",
  "taxonomyVersion": "1.0",
  "postings": [
@@ -53,7 +53,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-28T20:12:16.189Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -101,7 +101,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-28T20:12:16.189Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -162,7 +162,7 @@
     "título mistura tecnologia com \"auditoria\""
    ],
    "firstSeenAt": "2026-12-23T22:00:02.221Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -208,7 +208,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-23T16:45:57.903Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -268,7 +268,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-22T16:59:30.952Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -319,7 +319,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-18T21:14:27.756Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -371,7 +371,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-16T19:31:49.365Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -424,7 +424,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-16T04:26:06.231Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -476,7 +476,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-16T04:26:06.231Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -539,7 +539,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-16T04:26:06.231Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -592,7 +592,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-11T02:46:29.197Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -669,7 +669,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-11T02:46:29.197Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -733,7 +733,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-10T00:14:17.000Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -791,7 +791,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -801,7 +801,7 @@
    "provider": "gupy",
    "tenant": "mg-remoto",
    "company": "aberttasaúde",
-   "title": "Estagiário de Sistemas",
+   "title": "Estagiário (a) de Sistemas",
    "url": "https://aberttasaude.gupy.io/job/eyJqb2JJZCI6MTI5OTE3MzEsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
    "kind": "vaga",
    "places": [
@@ -858,7 +858,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -904,7 +904,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -962,7 +962,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1010,7 +1010,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1060,7 +1060,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1110,7 +1110,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1161,7 +1161,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1202,7 +1202,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1243,7 +1243,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1292,7 +1292,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1345,7 +1345,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1388,7 +1388,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1437,7 +1437,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1490,7 +1490,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1550,7 +1550,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1602,7 +1602,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1643,7 +1643,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1688,7 +1688,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1747,7 +1747,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1795,7 +1795,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1848,7 +1848,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1893,7 +1893,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1955,7 +1955,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -1997,7 +1997,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2041,7 +2041,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2084,7 +2084,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2129,7 +2129,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2173,7 +2173,7 @@
    "lastSeenAt": "2026-12-29T03:47:20.902Z",
    "closedAt": null,
    "status": "aberta",
-   "missing": 0
+   "missing": 1
   },
   {
    "id": "gupy:mg-remoto:12952380",
@@ -2213,7 +2213,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2266,7 +2266,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2311,7 +2311,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2361,7 +2361,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2405,7 +2405,7 @@
     "área não identificada"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2449,7 +2449,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2499,7 +2499,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2549,7 +2549,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2603,7 +2603,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2669,7 +2669,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2723,7 +2723,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2782,7 +2782,7 @@
     "anúncio publicado há mais de um ano"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2830,7 +2830,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2884,7 +2884,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -2951,7 +2951,7 @@
    "lastSeenAt": "2026-12-29T03:47:20.902Z",
    "closedAt": null,
    "status": "aberta",
-   "missing": 0
+   "missing": 1
   },
   {
    "id": "solides:bh-remoto:938595",
@@ -2996,7 +2996,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3063,7 +3063,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3126,7 +3126,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3190,7 +3190,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3235,7 +3235,7 @@
     "título sem \"estágio\"; tipo de contratação da fonte indica estágio"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3299,7 +3299,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3362,7 +3362,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3421,7 +3421,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3479,7 +3479,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3525,7 +3525,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T20:35:42.173Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3591,7 +3591,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3658,7 +3658,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3721,7 +3721,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3800,7 +3800,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3872,7 +3872,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3937,7 +3937,58 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T19:44:33.658Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
+   "closedAt": null,
+   "status": "aberta",
+   "missing": 0
+  },
+  {
+   "id": "greenhouse:btgpactual:6188501004",
+   "provider": "greenhouse",
+   "tenant": "btgpactual",
+   "company": "BTG Pactual",
+   "title": "Estágio Short Job | Automation - Discovery (1 semestre de 2027)",
+   "url": "https://carreiras.btgpactual.com/vagas?gh_jid=6188501004",
+   "kind": "vaga",
+   "places": [
+    {
+     "label": "São Paulo, SP",
+     "city": "São Paulo",
+     "uf": "SP",
+     "country": "BR"
+    },
+    {
+     "label": "Rio de Janeiro, RJ",
+     "city": "Rio de Janeiro",
+     "uf": "RJ",
+     "country": "BR"
+    }
+   ],
+   "locationLabel": "São Paulo, SP · Rio de Janeiro, RJ",
+   "scope": "brasil",
+   "workplace": "presencial",
+   "areas": [
+    "software"
+   ],
+   "specializations": [],
+   "evidence": {
+    "software": [
+     "automation"
+    ]
+   },
+   "techs": [],
+   "english": null,
+   "lang": "pt",
+   "stipend": null,
+   "formacao": null,
+   "cursos": [],
+   "correlatos": true,
+   "deadline": null,
+   "postedAt": "2026-09-10T14:23:42-04:00",
+   "confidence": "media",
+   "review": [],
+   "firstSeenAt": "2026-12-05T15:38:51.283Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -3991,58 +4042,7 @@
    "lastSeenAt": "2026-12-29T03:47:20.902Z",
    "closedAt": null,
    "status": "aberta",
-   "missing": 0
-  },
-  {
-   "id": "greenhouse:btgpactual:6188501004",
-   "provider": "greenhouse",
-   "tenant": "btgpactual",
-   "company": "BTG Pactual",
-   "title": "Estágio Short Job | Automation - Discovery (1 semestre de 2027)",
-   "url": "https://carreiras.btgpactual.com/vagas?gh_jid=6188501004",
-   "kind": "vaga",
-   "places": [
-    {
-     "label": "São Paulo, SP",
-     "city": "São Paulo",
-     "uf": "SP",
-     "country": "BR"
-    },
-    {
-     "label": "Rio de Janeiro, RJ",
-     "city": "Rio de Janeiro",
-     "uf": "RJ",
-     "country": "BR"
-    }
-   ],
-   "locationLabel": "São Paulo, SP · Rio de Janeiro, RJ",
-   "scope": "brasil",
-   "workplace": "presencial",
-   "areas": [
-    "software"
-   ],
-   "specializations": [],
-   "evidence": {
-    "software": [
-     "automation"
-    ]
-   },
-   "techs": [],
-   "english": null,
-   "lang": "pt",
-   "stipend": null,
-   "formacao": null,
-   "cursos": [],
-   "correlatos": true,
-   "deadline": null,
-   "postedAt": "2026-09-10T14:23:42-04:00",
-   "confidence": "media",
-   "review": [],
-   "firstSeenAt": "2026-12-05T15:38:51.283Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
-   "closedAt": null,
-   "status": "aberta",
-   "missing": 0
+   "missing": 1
   },
   {
    "id": "greenhouse:btgpactual:6133390004",
@@ -4100,7 +4100,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:06.098Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4149,7 +4149,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:38:06.098Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4203,7 +4203,7 @@
    "confidence": "media",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4264,7 +4264,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4305,7 +4305,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4347,7 +4347,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4394,7 +4394,7 @@
     "programa sem área definida"
    ],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
@@ -4456,7 +4456,7 @@
    "confidence": "alta",
    "review": [],
    "firstSeenAt": "2026-12-05T15:35:32.748Z",
-   "lastSeenAt": "2026-12-29T03:47:20.902Z",
+   "lastSeenAt": "2026-12-29T17:26:12.131Z",
    "closedAt": null,
    "status": "aberta",
    "missing": 0
