@@ -21,13 +21,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:13028713",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio em Agência | Montes Claros / MG | PA Rua Padre Augusto",
-  "location": "Montes Claros, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13034010",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | Pedro Leopoldo / MG",
@@ -341,6 +334,13 @@
   "title": "ESTAGIÁRIO DE CIÊNCIAS CONTÁBEIS – FISCAL, CONTÁBIL E DEPARTAMENTO PESSOAL",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"contábil\")"
+ },
+ {
+  "id": "solides:bh-remoto:965859",
+  "company": "BAO ENERGY CONTABILIDADE LTDA",
+  "title": "ESTAGIÁRIO(A) DE LEGALIZAÇÃO",
+  "location": "Belo Horizonte/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "solides:bh-remoto:246769",
@@ -977,6 +977,13 @@
   "company": "Contrei",
   "title": "Estágio de Administração",
   "location": "Belo Horizonte/MG",
+  "reason": "área não técnica no título (\"administração\")"
+ },
+ {
+  "id": "solides:bh-remoto:971444",
+  "company": "Contrei",
+  "title": "Estágio em Administração",
+  "location": "Contagem/MG",
   "reason": "área não técnica no título (\"administração\")"
  },
  {
@@ -2924,13 +2931,6 @@
   "title": "Estagiário(a) de Suprimentos",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"suprimentos\")"
- },
- {
-  "id": "gupy:mg-remoto:12951273",
-  "company": "Pif Paf Alimentos Estágio",
-  "title": "Estagiário(a) em Auditoria",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"auditoria\")"
  },
  {
   "id": "gupy:mg-remoto:13041180",
