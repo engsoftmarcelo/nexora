@@ -1239,20 +1239,6 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
-  "id": "solides:bh-remoto:963416",
-  "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
-  "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
-  "location": "Volta Redonda/RJ",
-  "reason": "área não técnica no título (\"comercial\")"
- },
- {
-  "id": "solides:bh-remoto:963469",
-  "company": "EQUIPACARE SERVICOS ESPECIALIZADOS DE APOIO TECNICO LTDA",
-  "title": "ESTÁGIO DE ENGENHARIA | ENGENHARIA CLÍNICA (COMERCIAL)",
-  "location": "Volta Redonda/RJ",
-  "reason": "área não técnica no título (\"comercial\")"
- },
- {
   "id": "solides:bh-remoto:858317",
   "company": "ESCALA ENGENHARIA LTDA",
   "title": "Estágio em Engenharia Elétrica",
@@ -2331,6 +2317,13 @@
   "reason": "área não técnica no título (\"comercial\")"
  },
  {
+  "id": "gupy:mg-remoto:13088673",
+  "company": "LBCA - Lee, Brock, Camargo Advogados",
+  "title": "Estágio em Direito - Contencioso Cível (3° ao 5° Semestre)",
+  "location": "Brasil",
+  "reason": "área não técnica no título (\"direito\")"
+ },
+ {
   "id": "solides:bh-remoto:207624",
   "company": "LeadeRH",
   "title": "Estágio Engenharia",
@@ -2938,13 +2931,6 @@
   "title": "Estágio em Criação de Conteúdo e Redes Sociais l Petsko",
   "location": "Contagem, Minas Gerais",
   "reason": "área não técnica no título (\"redes sociais\")"
- },
- {
-  "id": "solides:bh-remoto:915740",
-  "company": "PMRA PORTO MIRANDA ROCHA ADVOGADOS",
-  "title": "Estágio em Direito - Compliance e LGPD",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"direito\")"
  },
  {
   "id": "solides:bh-remoto:971373",
