@@ -7,13 +7,6 @@
   "reason": "área não técnica no título (\"comercial\")"
  },
  {
-  "id": "gupy:mg-remoto:13034076",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio em Agência | Belo Horizonte / MG | PA São José",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13034010",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | Pedro Leopoldo / MG",
@@ -236,13 +229,6 @@
   "title": "DISC - GRUPO",
   "location": "Brasília/DF",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "solides:bh-remoto:949670",
-  "company": "ANGULO SOCIAL CONSULTORIA E PROJETOS SOCIOAMBIENTAIS LTDA",
-  "title": "Estagiário(a) Administrativo(a)",
-  "location": "Belo Horizonte/MG",
-  "reason": "área não técnica no título (\"administrativo\")"
  },
  {
   "id": "solides:bh-remoto:814825",
@@ -959,6 +945,13 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
+  "id": "solides:bh-remoto:971773",
+  "company": "Contrei",
+  "title": "Estagiário de Ergonomia",
+  "location": "Belo Horizonte/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "solides:bh-remoto:936069",
   "company": "Contrei",
   "title": "Estágio de Administração",
@@ -1004,6 +997,13 @@
   "id": "solides:bh-remoto:942731",
   "company": "DF+ ENGENHARIA GEOTECNICA E RECURSOS LTDA.",
   "title": "Estagiário de Geotecnia | Belo Horizonte | Híbrido",
+  "location": "Belo Horizonte/MG",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
+  "id": "solides:bh-remoto:963298",
+  "company": "DF+ ENGENHARIA GEOTECNICA E RECURSOS LTDA.",
+  "title": "Estagiário(a) de Engenharia – Saneamento",
   "location": "Belo Horizonte/MG",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
@@ -1272,13 +1272,6 @@
   "title": "Estágio em Engenharia Elétrica",
   "location": "São Paulo/SP",
   "reason": "área não técnica no título (\"elétrica\")"
- },
- {
-  "id": "gupy:mg-remoto:12835158",
-  "company": "Estágio EuroChem 2027",
-  "title": "Programa de Estágio EuroChem 2027 - Área de Vendas (Agronomia ou Engenharia Agronômica)",
-  "location": "Araguari, Minas Gerais",
-  "reason": "área não técnica no título (\"vendas\")"
  },
  {
   "id": "gupy:mg-remoto:12670790",
@@ -1848,6 +1841,13 @@
   "reason": "área não técnica no título (\"recursos humanos\")"
  },
  {
+  "id": "gupy:mg-remoto:11987969",
+  "company": "Hospital Felício Rocho",
+  "title": "Estagiário Nível Superior - Unidade de Internação (Clínica da Dor)",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "sem sinais de tecnologia no título nem na descrição"
+ },
+ {
   "id": "gupy:mg-remoto:12943352",
   "company": "Hospital Mater Dei S/a",
   "title": "ESTAGIÁRIO NÍVEL SUPERIOR - PATRIMONIO",
@@ -2198,13 +2198,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "greenhouse:inter:4759964005",
-  "company": "Inter",
-  "title": "INTERN | ONBOARDING OPERATIONS BR MG",
-  "location": "Belo Horizonte, MG",
-  "reason": "área não técnica no título (\"operations\")"
- },
- {
   "id": "greenhouse:inter:4760873005",
   "company": "Inter",
   "title": "INTERN | WHOLESALE COMMERCIAL STRATEGY MG",
@@ -2315,6 +2308,13 @@
   "title": "Estagiário de Técnico em Contabilidade e áreas correlatas.",
   "location": "Belo Horizonte/MG",
   "reason": "área não técnica no título (\"contabilidade\")"
+ },
+ {
+  "id": "solides:bh-remoto:870654",
+  "company": "LABORCLINICA ANALISES E PESQUISAS CLINICAS LTDA",
+  "title": "Estágio Administrativo - Estudante de Ensino Médio",
+  "location": "Betim/MG",
+  "reason": "área não técnica no título (\"administrativo\")"
  },
  {
   "id": "solides:bh-remoto:970034",
@@ -2773,13 +2773,6 @@
  },
  {
   "id": "gupy:mg-remoto:12848565",
-  "company": "Pampulha Iate Clube",
-  "title": "Estagiário Musculação",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12789053",
   "company": "Pampulha Iate Clube",
   "title": "Estagiário Musculação",
   "location": "Belo Horizonte, Minas Gerais",
@@ -3728,13 +3721,6 @@
   "company": "SHAKERS CONSULTORIA E-COMMERCE E MIDIA DIGITAL LTDA",
   "title": "Estágio em Setup",
   "location": "São Paulo/SP",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:13068629",
-  "company": "Sicoob Sarom",
-  "title": "Estágio | Pimenta MG",
-  "location": "Pimenta, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
