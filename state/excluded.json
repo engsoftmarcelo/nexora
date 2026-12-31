@@ -385,13 +385,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:13047900",
-  "company": "Belgo Arames",
-  "title": "Estagiário(a) de Processos",
-  "location": "Itaúna, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13065189",
   "company": "Belgo Arames",
   "title": "Estágio em Benefícios",
@@ -544,13 +537,6 @@
   "title": "ESTÁGIO SUPERIOR CONTROLADORIA - SOROCABA (36924) ",
   "location": "Sorocaba, SP",
   "reason": "área não técnica no título (\"controladoria\")"
- },
- {
-  "id": "smartrecruiters:BoschGroup:744000167033129",
-  "company": "Bosch",
-  "title": "ESTÁGIO SUPERIOR ENGENHARIA - SOROCABA (36480) ",
-  "location": "Sorocaba, SP",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "greenhouse:brex:8936631002",
@@ -1099,13 +1085,6 @@
   "reason": "área não técnica no título (\"nutrição\")"
  },
  {
-  "id": "gupy:mg-remoto:12590684",
-  "company": "Elite",
-  "title": "Elite 2026 | Estagiário Pedagógico Auxiliar/Mediador - Floresta (MG)",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:12904561",
   "company": "Elite",
   "title": "Elite 2027 | Estagiário Pedagógico Monitor de Física - Floresta (MG)",
@@ -1638,13 +1617,6 @@
   "reason": "área não técnica no título (\"medicina\")"
  },
  {
-  "id": "gupy:mg-remoto:12958387",
-  "company": "Grupo Orizonti",
-  "title": "ESTAGIARIO - SESMT",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13067583",
   "company": "Grupo Orizonti",
   "title": "ESTAGIARIO - UTI",
@@ -1694,13 +1666,6 @@
   "reason": "área não técnica no título (\"auditoria\")"
  },
  {
-  "id": "gupy:mg-remoto:12555137",
-  "company": "Grupo Partage",
-  "title": "Estagiário de Auditoria - Poços de Caldas/MG",
-  "location": "Poços de Caldas, Minas Gerais",
-  "reason": "área não técnica no título (\"auditoria\")"
- },
- {
   "id": "gupy:mg-remoto:12788394",
   "company": "Grupo Roma Brasil",
   "title": "ESTAGIARIO",
@@ -1741,13 +1706,6 @@
   "title": "Estágio em Engenharia Civil – Obras",
   "location": "Betim/MG",
   "reason": "área não técnica no título (\"civil\")"
- },
- {
-  "id": "gupy:mg-remoto:12054534",
-  "company": "Guabi Nutrição e Saúde Animal",
-  "title": "Estágio Administrativo (Fiscal)",
-  "location": "Além Paraíba, Minas Gerais",
-  "reason": "área não técnica no título (\"fiscal\")"
  },
  {
   "id": "solides:bh-remoto:962397",
@@ -1827,13 +1785,6 @@
   "reason": "área não técnica no título (\"recursos humanos\")"
  },
  {
-  "id": "gupy:mg-remoto:11987969",
-  "company": "Hospital Felício Rocho",
-  "title": "Estagiário Nível Superior - Unidade de Internação (Clínica da Dor)",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:12950940",
   "company": "Hospital Mater Dei S/a",
   "title": "Estágio Engenharia de Manutenção",
@@ -1902,6 +1853,13 @@
   "title": "ESTÁGIO PRONTO SOCORRO - GESTÃO DA QUALIDADE/GESTÃO HOSPITALAR - MATER DEI BETIM/CONTAGEM",
   "location": "Betim, Minas Gerais",
   "reason": "área não técnica no título (\"qualidade\")"
+ },
+ {
+  "id": "gupy:mg-remoto:13085946",
+  "company": "Hospital São Francisco",
+  "title": "Estagiário - Jurídico - unidade Concórdia",
+  "location": "Belo Horizonte, Minas Gerais",
+  "reason": "área não técnica no título (\"jurídico\")"
  },
  {
   "id": "gupy:mg-remoto:12999583",
@@ -2030,14 +1988,14 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "solides:bh-remoto:795132",
+  "id": "solides:bh-remoto:795143",
   "company": "Imports",
   "title": "Teste PCD",
   "location": "Salvador/BA",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "solides:bh-remoto:795143",
+  "id": "solides:bh-remoto:795132",
   "company": "Imports",
   "title": "Teste PCD",
   "location": "Salvador/BA",
@@ -2702,13 +2660,6 @@
   "reason": "área não técnica no título (\"marketing\")"
  },
  {
-  "id": "gupy:mg-remoto:12798532",
-  "company": "Opus Construtech",
-  "title": "121619 - ESTAGIÁRIO - ENGENHARIA DE SEGURANÇA DO TRABALHO/ENGENHARIA AMBIENTAL/ENGENHARIA DE PRODUÇÃO E/OU CIVIL",
-  "location": "Betim, Minas Gerais",
-  "reason": "área não técnica no título (\"produção\")"
- },
- {
   "id": "gupy:mg-remoto:12956470",
   "company": "Orguel",
   "title": "Estagiário de Suprimentos",
@@ -2896,13 +2847,6 @@
   "title": "Estagiário(a) de Produção de Campo",
   "location": "Patrocínio, Minas Gerais",
   "reason": "área não técnica no título (\"produção\")"
- },
- {
-  "id": "gupy:mg-remoto:13059845",
-  "company": "Pif Paf Alimentos Estágio",
-  "title": "Estagiário(a) de Suprimentos",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"suprimentos\")"
  },
  {
   "id": "gupy:mg-remoto:13041180",
@@ -3906,13 +3850,6 @@
   "reason": "área não técnica no título (\"comercial\")"
  },
  {
-  "id": "gupy:mg-remoto:12969229",
-  "company": "SolvePlan",
-  "title": "Programa de Estágio - Marketing",
-  "location": "Brasil",
-  "reason": "área não técnica no título (\"marketing\")"
- },
- {
   "id": "solides:bh-remoto:775632",
   "company": "SONHAR CONSTRUTORA LTDA",
   "title": "Programa de Estágio 2026",
@@ -4191,13 +4128,6 @@
   "title": "323322 - ESTAGIARIA OU ESTAGIARIO EM EXCELÊNCIA OPERACIONAL 6H",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:13020318",
-  "company": "VLI - portal de vagas externas",
-  "title": "330111 - ESTAGIARIA SUPERIOR 6H - PLANEJAMENTO E ENGENHARIA DE MANUTENÇÃO LOCOMOTIVA E DE VAGÕES - EXCLUSIVA MULHER",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"manutenção\")"
  },
  {
   "id": "solides:bh-remoto:931514",
