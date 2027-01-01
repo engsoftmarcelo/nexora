@@ -1,12 +1,5 @@
 [
  {
-  "id": "gupy:mg-remoto:13054446",
-  "company": "#QueroSerMercantil",
-  "title": "Estágio | Suporte Comercial e Operações - Correspondentes Bancários",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"comercial\")"
- },
- {
   "id": "gupy:mg-remoto:13034010",
   "company": "#QueroSerMercantil",
   "title": "Estágio em Agência | Pedro Leopoldo / MG",
@@ -266,13 +259,6 @@
   "reason": "área não técnica no título (\"financeiro\")"
  },
  {
-  "id": "gupy:mg-remoto:13003821",
-  "company": "Ativa GR",
-  "title": "Estagiário(a) de Direito",
-  "location": "Brasil",
-  "reason": "área não técnica no título (\"direito\")"
- },
- {
   "id": "solides:bh-remoto:651309",
   "company": "ATRACAO RH LTDA",
   "title": "Estágio em Marketing e Criação de Conteúdo",
@@ -341,13 +327,6 @@
   "title": "Estagiário EHS",
   "location": "Uberlândia, Minas Gerais",
   "reason": "área não técnica no título (\"ehs\")"
- },
- {
-  "id": "gupy:mg-remoto:12945330",
-  "company": "Baterias Moura",
-  "title": "Estágio - Montes Claros/MG",
-  "location": "Montes Claros, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:12974939",
@@ -663,13 +642,6 @@
   "title": "Estagiário(a) de Marketing",
   "location": "Recife/PE",
   "reason": "área não técnica no título (\"marketing\")"
- },
- {
-  "id": "gupy:mg-remoto:12871201",
-  "company": "Carreira Faculdade de Saúde Santa Casa BH",
-  "title": "Estágio Nível Médio - Técnico de Enfermagem - Posso Ajudar - Ambulatório De Terapia Antineoplasica Adulto",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
   "id": "solides:bh-remoto:861427",
@@ -1232,13 +1204,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12973276",
-  "company": "Estágio MTC",
-  "title": "Estágio de Artes | Espaço da Criança",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13069489",
   "company": "Estágio MTC",
   "title": "Estágio de Dança",
@@ -1249,13 +1214,6 @@
   "id": "gupy:mg-remoto:13064866",
   "company": "Estágio MTC",
   "title": "Estágio de Dança",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12862336",
-  "company": "Estágio MTC",
-  "title": "Estágio de Musculação",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
@@ -1652,20 +1610,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:12919530",
-  "company": "Grupo Orizonti",
-  "title": "ESTAGIARIO DE PSICOLOGIA - DESENVOLVIMENTO HUMANO ORGANIZACIONAL",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"psicologia\")"
- },
- {
-  "id": "gupy:mg-remoto:10700767",
-  "company": "Grupo Partage",
-  "title": "Estagiário de Auditoria - Betim/MG",
-  "location": "Betim, Minas Gerais",
-  "reason": "área não técnica no título (\"auditoria\")"
- },
- {
   "id": "gupy:mg-remoto:12788394",
   "company": "Grupo Roma Brasil",
   "title": "ESTAGIARIO",
@@ -1778,13 +1722,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:13052245",
-  "company": "Hospital Felício Rocho",
-  "title": "Estagiário Nível Superior - Recursos Humanos",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"recursos humanos\")"
- },
- {
   "id": "gupy:mg-remoto:12950940",
   "company": "Hospital Mater Dei S/a",
   "title": "Estágio Engenharia de Manutenção",
@@ -1874,20 +1811,6 @@
   "title": "Estagiário -Nutrição Clinica - unidade Concórdia",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"nutrição\")"
- },
- {
-  "id": "gupy:mg-remoto:10875779",
-  "company": "Hospital São Francisco",
-  "title": "Estagiário de Enfermagem - Unidade Concórdia",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
-  "id": "gupy:mg-remoto:9820856",
-  "company": "Hospital São Francisco",
-  "title": "Estágio em Engenharia Clinica - Unidade Concódia",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "solides:bh-remoto:139726",
@@ -2149,20 +2072,6 @@
   "reason": "área não técnica no título (\"qualidade\")"
  },
  {
-  "id": "gupy:mg-remoto:12865085",
-  "company": "IOBH - Instituto de Olhos de Belo Horizonte",
-  "title": "Estágio Administrativo",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"administrativo\")"
- },
- {
-  "id": "gupy:mg-remoto:12865131",
-  "company": "IOBH - Instituto de Olhos de Belo Horizonte",
-  "title": "Estagio Financeiro",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"financeiro\")"
- },
- {
   "id": "solides:bh-remoto:684066",
   "company": "ITERCELER LOGISTICA S/A",
   "title": "Estagiário (a)",
@@ -2373,13 +2282,6 @@
   "reason": "programa sem sinal de tecnologia (portal aberto)"
  },
  {
-  "id": "gupy:mg-remoto:12549037",
-  "company": "Metrô BH | Grupo Comporte",
-  "title": "Estágio em Engenharia Elétrica",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"elétrica\")"
- },
- {
   "id": "solides:bh-remoto:220372",
   "company": "MINAS TÊNIS CLUBE",
   "title": "Estagiário (a) - Espaço da Criança Minas I - 20h (1) manhã",
@@ -2574,13 +2476,6 @@
   "title": "Summer Undergraduate",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:13065186",
-  "company": "Novos Talentos",
-  "title": "Estágio Administrativo",
-  "location": "Brasil",
-  "reason": "área não técnica no título (\"administrativo\")"
  },
  {
   "id": "solides:bh-remoto:905352",
@@ -2975,13 +2870,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:11256067",
-  "company": "Programa de Estágio Santa Casa BH",
-  "title": "Estágio Nível Médio - Técnico de Farmácia - Farmácia Satélite",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"farmácia\")"
- },
- {
   "id": "gupy:mg-remoto:11987449",
   "company": "Programa de Estágio Santa Casa BH",
   "title": "Estágio Nível Superior - Serviço de Arquivo e Protocolo",
@@ -3001,20 +2889,6 @@
   "title": "Estágio Nível Superior em Enfermagem - Gerência de Cuidados Oncológicos",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
-  "id": "gupy:mg-remoto:12165598",
-  "company": "Programa de Estágio Santa Casa BH",
-  "title": "Estágio Nível Superior em Enfermagem - Núcleo de Segurança do Paciente",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
-  "id": "gupy:mg-remoto:12986381",
-  "company": "Programa de inicio de carreira Pharlab - Semeando Talentos",
-  "title": "Estágio Pharlab - Áreas Administrativas",
-  "location": "Lagoa da Prata, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:12952350",
@@ -3164,13 +3038,6 @@
   "reason": "área não técnica no título (\"enfermagem\")"
  },
  {
-  "id": "gupy:mg-remoto:12733203",
-  "company": "Rede D'Or",
-  "title": "Estagiário de Nutrição | Hospital Biocor",
-  "location": "Nova Lima, Minas Gerais",
-  "reason": "área não técnica no título (\"nutrição\")"
- },
- {
   "id": "gupy:mg-remoto:13017166",
   "company": "Rede D'Or",
   "title": "Estagiário de Psicologia | Hospital Biocor MG",
@@ -3290,13 +3157,6 @@
   "reason": "área não técnica no título (\"recrutamento\")"
  },
  {
-  "id": "gupy:mg-remoto:10971180",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Médio - Técnico de Farmácia - Farmácia Satélite",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"farmácia\")"
- },
- {
   "id": "gupy:mg-remoto:12913051",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior - Atração e Seleção",
@@ -3337,13 +3197,6 @@
   "title": "Estágio Nível Superior - CENTRO CIRÚRGICO - HSL",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12682390",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Superior - Comercial - São Lucas Hospital Particular e Convênios",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"comercial\")"
  },
  {
   "id": "gupy:mg-remoto:12943740",
@@ -3500,20 +3353,6 @@
   "reason": "área não técnica no título (\"nutrição\")"
  },
  {
-  "id": "gupy:mg-remoto:12730334",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Superior em Serviço Social - Faculdade de Saúde Santa Casa BH",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:12694729",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Superior Enfermagem - Especialidades Cirúrgicas",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
   "id": "gupy:mg-remoto:12977068",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior Farmácia - Centro de Distribuição",
@@ -3526,13 +3365,6 @@
   "title": "Estágio Nível Superior Farmácia - Farmácia Satélite",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"farmácia\")"
- },
- {
-  "id": "gupy:mg-remoto:12843196",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Superior Farmácia - Gerencia de Suprimentos",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"suprimentos\")"
  },
  {
   "id": "gupy:mg-remoto:12971620",
@@ -3617,13 +3449,6 @@
   "title": "Estagiário do RH",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"rh\")"
- },
- {
-  "id": "gupy:mg-remoto:13048427",
-  "company": "Sesc em Minas Gerais",
-  "title": "SPE- 1187-26 - ESTAGIÁRIO(A) EM EDUCAÇÃO FÍSICA - SESC UBERABA/ MG",
-  "location": "Uberaba, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
   "id": "gupy:mg-remoto:13030628",
@@ -3715,13 +3540,6 @@
   "title": "Estagiário(a) em Direito Societário – Belo Horizonte/MG",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"direito\")"
- },
- {
-  "id": "gupy:mg-remoto:12709766",
-  "company": "Skill Consultoria Empresarial",
-  "title": "Estágio Contabilidade - Belo Horizonte/MG",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"contabilidade\")"
  },
  {
   "id": "gupy:mg-remoto:12873398",
@@ -3988,13 +3806,6 @@
   "title": "Estagiário Ensino Médio",
   "location": "Juiz de Fora, Minas Gerais",
   "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
-  "id": "gupy:mg-remoto:13016481",
-  "company": "Unimed Juiz de Fora",
-  "title": "Estagiário Jurídico",
-  "location": "Juiz de Fora, Minas Gerais",
-  "reason": "área não técnica no título (\"jurídico\")"
  },
  {
   "id": "gupy:mg-remoto:12982841",
