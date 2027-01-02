@@ -70,13 +70,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12873570",
-  "company": "Adimax",
-  "title": "ESTÁGIO OBRIGATÓRIO MEDICINA VETERINÁRIA / ZOOTECNIA - (UBERLÂNDIA/MG)",
-  "location": "Uberlândia, Minas Gerais",
-  "reason": "área não técnica no título (\"veterinária\")"
- },
- {
   "id": "solides:bh-remoto:922706",
   "company": "ADLER PELZER PERNAMBUCO INDUSTRIA E COMERCIO DE PRODUTOS PLASTICOS LTDA.",
   "title": "Estagiário de Engenharia",
@@ -1799,13 +1792,6 @@
   "reason": "área não técnica no título (\"jurídico\")"
  },
  {
-  "id": "gupy:mg-remoto:12999583",
-  "company": "Hospital São Francisco",
-  "title": "Estagiário -CTI I - unidade Concórdia",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "sem sinais de tecnologia no título nem na descrição"
- },
- {
   "id": "gupy:mg-remoto:13028182",
   "company": "Hospital São Francisco",
   "title": "Estagiário -Nutrição Clinica - unidade Concórdia",
@@ -2877,20 +2863,6 @@
   "reason": "sem sinais de tecnologia no título nem na descrição"
  },
  {
-  "id": "gupy:mg-remoto:12200373",
-  "company": "Programa de Estágio Santa Casa BH",
-  "title": "Estágio Nível Superior em Enfermagem - Auditoria de contas - São Lucas Hospital Particular e Convênios",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"auditoria\")"
- },
- {
-  "id": "gupy:mg-remoto:11988582",
-  "company": "Programa de Estágio Santa Casa BH",
-  "title": "Estágio Nível Superior em Enfermagem - Gerência de Cuidados Oncológicos",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
   "id": "gupy:mg-remoto:12952350",
   "company": "Programas de Entrada Usiminas",
   "title": "Programa de Estágio Superior | Belo Horizonte/MG 1.2027",
@@ -3209,13 +3181,6 @@
   "id": "gupy:mg-remoto:12962717",
   "company": "Santa Casa BH",
   "title": "Estágio Nível Superior - Enfermagem - Especialidades Clínicas",
-  "location": "Belo Horizonte, Minas Gerais",
-  "reason": "área não técnica no título (\"enfermagem\")"
- },
- {
-  "id": "gupy:mg-remoto:12746948",
-  "company": "Santa Casa BH",
-  "title": "Estágio Nível Superior - Enfermagem - Especialidades Clínicas (TARDE)",
   "location": "Belo Horizonte, Minas Gerais",
   "reason": "área não técnica no título (\"enfermagem\")"
  },
